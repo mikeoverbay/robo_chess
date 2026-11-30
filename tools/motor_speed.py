@@ -422,7 +422,11 @@ def write_chain_motion(sc, ik, rng, mot):
         "move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that "
         "pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the "
         "lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its "
-        "torque allows ~460.")
+        "torque allows ~460. 2026-11-29 (Mike: 'make sure it's capable of making that speed' / 'fix their animation "
+        "speeds'): rerun on the corrected weigh-in (arm_mass.py counted the chain drives' moving parts twice and "
+        "missed J4's motor), 5.70 kg as printed + a king: J1 a 176 -> 168, J2 280 -> 267, cruise speeds unchanged. "
+        "These assume RATED current (2 A on the 48 / 60 mm motors): at a TMC2209's ~1.4 A the shoulder holds its "
+        "worst pose only x1.20 and the elbow x1.06 at a crawl.")
     dyn = mot.setdefault("dynamics", {})
     dyn.update(margin=MARGIN, g=G, base_i=base_i())
     bak = os.path.join(os.path.dirname(SCENE), "scene_before_chain_speeds_backup.json")

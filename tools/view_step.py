@@ -632,7 +632,7 @@ class FeaRunner:
         import fea
         importlib.reload(fea)                                   # fea.py edits show up without a server restart
         return {"parts": list(fea.RIGS), "material": fea.MATERIAL, "materials": fea.MATERIALS,
-                "cases": {k: {kk: v[kk] for kk in ("F", "M", "gravity", "note")} for k, v in fea.CASES.items()}}
+                "cases": {k: {kk: v.get(kk) for kk in ("part", "F", "M", "gravity", "note")} for k, v in fea.CASES.items()}}
 
     def running(self):
         return self.proc is not None and self.proc.poll() is None

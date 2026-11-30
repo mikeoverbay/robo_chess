@@ -1,0 +1,75 @@
+harmonic drive (strain wave) for the wrist, 31:1 - tools/harmonic_drive.py (Mike, 2026-11-29)
+module 0.8, pressure angle 30 deg; flexspline 62 teeth (pitch d 49.60), circular spline 64 (pitch d 51.20): 31:1, circular spline fixed, flexspline out (output turns against the input)
+  teeth 1.26 thick on the pitch line, 1.28 tall (flexspline); circular spline 1.44 deep; flexspline tip land 0.60; spline spaces 0.1 wider than the teeth
+  flexspline: root d 48.16, wall 1.2 under the teeth, bore d 45.76; pushed 0.72 out on the long axis by 4 x 624 at +-25 deg (centres r 16.865, 0.485 at the rollers)
+mesh (2D, every tooth moving with the flexing rim, 8 wave generator positions over one spline pitch):
+  z 10.0 (push 0.840): interference 0.0000 mm, smallest gap 0.0193 mm
+  z 14.0 (push 0.720): interference 0.0000 mm, smallest gap 0.0718 mm
+  z 18.0 (push 0.600): interference 0.0000 mm, smallest gap 0.0265 mm
+  (the cup bottom taken as rigid, so the open end pushes 0.840 and the inner end 0.600: the worst case)
+  backlash at the output (mid-face): +11.6 / -11.6 arcmin
+  teeth within 0.05 mm of touching once the backlash is taken up: 26 of 62 (they share the load)
+flexspline (nylon, E 1700): rim bending 5.3 MPa, cup wall 3.8 MPa (cup 24 long from the teeth to its bottom); nylon fatigue ~20 MPa. Holding it oval takes ~2 N per lobe
+
+checks
+  part volumes (cm3): motor_plate 20.73, housing 69.29, flexspline 7.87, output_hub 13.15, wave_generator 8.01, output_disc 15.92, retainer 11.77, motor_hub 6.85, dog_bone 1.59; flexspline as printed 7.85
+  part overlaps > 0.01 mm3: 28 (screw threads in their tap holes and inserts are meant; the rollers press the flexspline's bore)
+    motor_17HE08 x screw_M3x30_motor_2: 25.973 mm3
+    motor_17HE08 x screw_M3x30_motor_1: 25.973 mm3
+    motor_17HE08 x screw_M3x30_motor_4: 25.973 mm3
+    motor_17HE08 x screw_M3x30_motor_3: 25.973 mm3
+    motor_plate x insert_M3x4x5_plate_1: 19.394 mm3
+    motor_plate x insert_M3x4x5_plate_3: 19.394 mm3
+    motor_plate x insert_M3x4x5_plate_2: 19.394 mm3
+    output_disc x insert_M3x4x5_disc_3: 19.390 mm3
+    output_disc x insert_M3x4x5_disc_1: 19.390 mm3
+    output_disc x insert_M3x4x5_disc_2: 19.390 mm3
+    motor_hub x insert_M3x4x5_hub: 19.354 mm3
+    output_hub x screw_M3x10_disc_2: 13.676 mm3
+    output_hub x screw_M3x10_disc_3: 13.676 mm3
+    output_hub x screw_M3x10_disc_1: 13.676 mm3
+    output_hub x screw_M3x8_flexspline_5: 11.204 mm3
+    output_hub x screw_M3x8_flexspline_2: 11.204 mm3
+    output_hub x screw_M3x8_flexspline_1: 11.204 mm3
+    output_hub x screw_M3x8_flexspline_6: 11.204 mm3
+    output_hub x screw_M3x8_flexspline_4: 11.204 mm3
+    output_hub x screw_M3x8_flexspline_3: 11.204 mm3
+    wave_generator x screw_M4x10_roller_1: 8.728 mm3
+    wave_generator x screw_M4x10_roller_2: 8.728 mm3
+    wave_generator x screw_M4x10_roller_3: 8.728 mm3
+    wave_generator x screw_M4x10_roller_4: 8.728 mm3
+    flexspline x bearing_624_roller_3: 0.297 mm3
+    flexspline x bearing_624_roller_2: 0.297 mm3
+    flexspline x bearing_624_roller_1: 0.297 mm3
+    flexspline x bearing_624_roller_4: 0.297 mm3
+
+loads (calculated)
+  per N.m at the output: 40 N at the teeth in all; ~6.7 N per tooth if 6 carry -> bending 2.3 MPa (8 face, Lewis 0.45); safe ~6 N.m at 15 MPa in nylon
+  17HE08 pancake (0.115 N.m pull-out): 1.8 .. 2.5 N.m out at 50 .. 70 % (printed strain-wave drives)
+  17HS19 (0.40 N.m pull-out): 6.2 .. 8.7 N.m out at 50 .. 70 % (printed strain-wave drives)
+  speed: 31:1 -> at 250 rpm the wrist turns 48 deg/s (herringbone 286); 600 rpm 116 deg/s
+  NOT calculable here: the torque where the flexspline starts jumping teeth (ratcheting) - measure it on the bench
+
+hardware
+  1 x 6808 (40x52x7, output), 1 x 6800 (10x19x5, input shaft tip), 4 x 624 (4x13x5, wave generator rollers)
+  4 x M4 x 10 cap screws (roller axles, cut their own thread in the cam), 4 printed head spacers (4.3 x 6.0 x 1.5)
+  6 x M3 x 8 cap screws (flexspline to the output hub, heads inside the cup)
+  3 x M3 x 55 clamp bolts (retainer -> plate inserts), 3 x M3 x 10 (output disc), 4 x M3 x 30 (motor) + 8 x M3 nuts,
+  1 x M3 x 6 grub, 7 x M3 x 4 x 5 heat-set inserts (plate 3, output disc 3, motor hub 1)
+
+assembly
+  1 inserts: 3 into the plate's underside, 3 into the output disc, 1 into the motor hub
+  2 the 6800 into the output hub's boss from below
+  3 flexspline onto the output hub (the boss through the cup bottom); 6 x M3 x 8 from inside the cup into the flange
+  4 wave generator: a 624 on each nose, a head spacer, an M4 x 10 down into the cam (snug); push it into the cup -
+    the rollers push the cup oval - with its tip into the 6800
+  5 that unit into the housing from the motor end, hub first; turn it until the two oval lobes' teeth slide into
+    the circular spline; output 6808 onto the hub's collar from the top; output disc on (3 x M3 x 10); retainer on
+  6 motor and plate as the herringbone: screws through the plate, nut up in each pocket, gap gauges, motor, nut on
+    the motor face, gauges out; hub on the shaft (grub on the flat); dog bone in; plate on, turning the input until
+    the bone drops into the wave generator's socket; the 3 long bolts
+
+print
+  housing: motor end down (support only in the register recess). flexspline: NYLON, cup bottom down (teeth on top).
+  output hub: collar end down. wave generator: cam down (socket on the bed, noses up). head spacers: 4, flat.
+  plate, retainer, output disc, motor hub, dog bone, gauges: as the herringbone's prints

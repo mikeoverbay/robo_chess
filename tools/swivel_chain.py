@@ -90,10 +90,19 @@ DISC = (144.0, 150.0)                            # its top disc
 DISC_D = 156.0
 FORK = (150.0, 160.0)                            # the fork's base plate (link A's motor swings down to z 186 behind)
 FORK_X = 42.0
+YOKE_FLARE_R, YOKE_FOOT_R = 12.0, 4.0            # the cheeks' blends into the round plate: ends, sides
 FIN_H = 55.0                                     # the cheeks' outer fins: up from the plate, under the bosses' flanges
 FIN_T, FIN_N = 6.0, 6
 TUBE = (44.0, 30.0)                              # the platform's centre tube: the wires come up the spindle
-FOOT_R, FORK_R = 46.0, 32.0                      # M4s: platform -> turntable (between the fins), fork -> disc (on them)
+FOOT_R = 46.0                                    # M4s: platform -> turntable (between the fins)
+# the fork -> disc screws out on the rim (Mike 2026-11-29: "the counter or the hole I have selected to bolt the yoke to
+# the turntable. I'd like to move those holes to the outside perimeter, and I would like to use the same kind of bubble
+# type of thing we have on the base gearbox halves"): they were 6 x M4 at r 32 into the disc. Now 6 x M3 x 12 down
+# through the cover's bubbles stood on end: the half cone (head) on the fork plate's rim, the half capsule (M3 x 4 x 5
+# insert) under the disc's, axes at r 82.5. Between the fins (30 + 60 k), so each bubble hangs clear of one. 2.6 x the
+# old circle: the same moment pulls each screw 2.6 x less. Print the fork plate down and the platform disc down: both
+# bubbles then stand up, no support.
+YOKE_SCREW_A = tuple(30.0 + 60.0 * k for k in range(6))
 # the claw's servo on a shelf off the fork's -y cheek (Mike 2026-11-21: "move it up and add a bracket to mount it and
 # make it part of the base" / "a rectangular plate with a rectangular hole in it and a couple of gussets on it, so it
 # can't move up and down from flex when the arm is moving"): out there link A never comes (it stays inside |y| 51)
@@ -128,6 +137,23 @@ TOWER_GUS = (8, 3.0, 14.0, 30.0)                 # the bearing tower's gussets (
 HD = dict(clear=4.5, head_d=8.4, d=4.17, L=12.7, half=41.0)    # #8: clearance, head, shank, length, half the 82 deg csk
 HD_BACK = [(-104.0, 28.0), (-104.0, -18.0)]      # inside the cover: behind the belt, clear of the wire slot and gussets
 HD_LUG_A, HD_LUG_OUT, HD_LUG_W = (-75.0, -30.0, 30.0, 75.0), 8.0, 16.0   # the lugs: directions, hole past the wall, width
+# the cover in two halves (Mike 2026-11-29, relayed by the arm session: "The cover of the shoulder rotation is in one
+# piece. I'll never be able to put it on there if it's one piece. It needs to be split into two halves and put some
+# bubble places for screws" / "split it right center line with the turntable" / "recessed, kind of half cone shaped
+# things in it that are round on the end. And then on the other side of the split, we have a round and then a little
+# bubble type of thing, like a half a Tylenol for the screw" / "3mm screws because I have heat setting inserts"): the
+# roof's D111.7 hole can't pass the yoke's D156 disc above it or the 90T under it, so it splits on y 0 and each half
+# slides out sideways. Four M3 x 12 socket heads across the split, along y, front and back, low and high, on the walls'
+# outsides (inside, the 90T's tips run 2 from the wall): on the -y half a half cone (R 6 at the split to 4.8, a round
+# end) with the head sunk in it, on the +y half a half capsule with an M3 x 4 x 5 insert, as the yoke's. Both sit flat
+# on the wall, their axes 4.5 out. The front pair above z 27 (the board: nothing past X 106 under it). Taking it off
+# (the arm session's slide check, 2026-11-29): turn J0 so the servo shelf is over the -y side; the -y half then slides
+# 100 mm and lifts (the white board tray at 170), the +y half 55 mm and lifts (dock station v2 at 100).
+SPLIT_E, SPLIT_R0, SPLIT_R1, SPLIT_LC, SPLIT_CAP = 4.5, 6.0, 4.8, 8.0, 6.5   # axis out from the wall; the bubbles
+SPLIT_SEAT, SPLIT_CB, SPLIT_CLEAR, SPLIT_INS = 7.0, 6.2, 3.4, (4.2, 6.0)     # the head's seat, its bore; the insert's hole
+SPLIT_SCREW = (3.0, 12.0, 5.5, 3.0)                                          # M3 x 12 socket head: d, L, head d, head h
+SPLIT_Z = dict(front=(36.0, 79.0), back=(20.0, 79.0))
+SPLIT_SCREW_SIDE = -1                                                        # the heads on the -y half, the inserts +y
 
 
 def pd(n):
@@ -417,24 +443,37 @@ def yoke():
     for k in range(FIN_N):
         fin = xz_prism([(TUBE[0] / 2 - 1, PLAT[1] - 0.01), (PLATE[2] / 2 - 1, PLAT[1] - 0.01), (DISC_D / 2 - 2, DISC[0] + 0.01),
                         (TUBE[0] / 2 - 1, DISC[0] + 0.01)], -FIN_T / 2, FIN_T / 2)
-        fin = fin.fuse(cyl(11.0, DISC[0] - 8, DISC[0] + 0.01, FORK_R, 0))           # under the fork's insert
         pl = pl.fuse(fin.rotate(V(0, 0, 0), V(0, 0, 1), 360.0 * k / FIN_N))
     pl = pl.cut(cyl(TUBE[1], 0, 300))
     for k in range(FIN_N):
         a = math.radians(30 + 60 * k)
         fx, fy = FOOT_R * math.cos(a), FOOT_R * math.sin(a)
         pl = pl.cut(cyl(4.5, PLAT[0] - 1, PLAT[1] + 1, fx, fy)).cut(cyl(12.0, DISC[0] - 1, DISC[1] + 1, fx, fy))   # + key access
-        b = math.radians(60 * k)
-        pl = pl.cut(cyl(5.6, DISC[1] - 10, DISC[1] + 1, FORK_R * math.cos(b), FORK_R * math.sin(b)))         # M4 insert
+    for a in YOKE_SCREW_A:                                          # the fork's screws: insert bubbles under the rim
+        x, y = yoke_screw_xy(a)
+        pl = pl.fuse(rim_bubble(a, False)).cut(cyl(SPLIT_INS[0], FORK[0] - SPLIT_INS[1], FORK[0] + 1, x, y))
     # fork: the plate, the cheeks round J1, fins outside them
     yo = CHEEK_IN + CHEEK_T
-    plate = box(-FORK_X, FORK_X, -yo - 12, yo + 12, *FORK).intersect(cyl(DISC_D, FORK[0] - 1, FORK[1] + 1))
+    # the plate round, the full D156 of the platform's top disc it sits on, the cheeks' feet blended down into it
+    # (Mike 2026-11-29, relayed by the arm session: "I want to change the base of that yoke so it matches the top of
+    # the turntable, so it's round. You'll have to blend the uprights"): it was +-FORK_X cut to the disc
+    plate = cyl(DISC_D, *FORK)
     prof = hull2([(CHEEK_R * math.cos(math.radians(a)), Z_J1 + CHEEK_R * math.sin(math.radians(a))) for a in range(0, 360, 6)]
                  + [(-FORK_X, FORK[0]), (FORK_X, FORK[0])])
     fk = plate
+    zt = FORK[1] - 0.01
+
+    def cove(r, n=12):
+        """a concave fillet's section in its corner at (0, 0): out along u to r, up v to r"""
+        return [(-0.01, -0.01), (r, -0.01)] + [(r + r * math.cos(math.radians(270 - 90 * k / n)),
+                                                 r + r * math.sin(math.radians(270 - 90 * k / n))) for k in range(1, n + 1)] + [(-0.01, r)]
     for s in (1, -1):
         y0, y1 = sorted((s * CHEEK_IN, s * yo))
         fk = fk.fuse(xz_prism(prof, y0, y1))
+        for ex in (1, -1):                                          # the cheek's ends flare out onto the plate
+            fk = fk.fuse(xz_prism([(ex * (FORK_X + u), zt + v) for u, v in cove(YOKE_FLARE_R)], y0, y1))
+        for yf, out in ((s * yo, s), (s * CHEEK_IN, -s)):           # its outer and inner feet, the length of the cheek
+            fk = fk.fuse(yz_prism([(yf + out * u, zt + v) for u, v in cove(YOKE_FOOT_R)], -FORK_X, FORK_X))
         for fx in (-24.0, 24.0):
             tri = [(s * (yo - 0.01), FORK[1] - 0.01), (s * (yo + 12), FORK[1] - 0.01), (s * (yo - 0.01), FORK[1] + FIN_H)]
             fk = fk.fuse(yz_prism(tri, fx - FIN_T / 2, fx + FIN_T / 2))
@@ -445,10 +484,35 @@ def yoke():
             fk = fk.cut(cyl_y(INSERT_HOLE, i0, i1, x, z)).cut(cyl_y(3.2, p0, p1, x, z))
     fk = fk.cut(cyl(TUBE[1], FORK[0] - 1, FORK[1] + 1))
     fk = fk.fuse(servo_shelf()).cut(servo_shelf_cuts())
-    for k in range(FIN_N):
-        b = math.radians(60 * k)
-        fk = fk.cut(cyl(4.5, FORK[0] - 1, FORK[1] + 1, FORK_R * math.cos(b), FORK_R * math.sin(b)))
+    for a in YOKE_SCREW_A:                                          # its screws: down through head bubbles on the rim
+        x, y = yoke_screw_xy(a)
+        fk = fk.fuse(rim_bubble(a, True)).cut(cyl(SPLIT_CLEAR, FORK[0] - 1, FORK[0] + SPLIT_SEAT, x, y)).cut(
+            cyl(SPLIT_CB, FORK[0] + SPLIT_SEAT, FORK[0] + SPLIT_LC + SPLIT_R1 + 1.0, x, y))
     return one(pl.clean(), "platform"), one(fk.clean(), "fork")
+
+
+def yoke_screw_xy(a_deg):
+    r = DISC_D / 2 + SPLIT_E
+    return r * math.cos(math.radians(a_deg)), r * math.sin(math.radians(a_deg))
+
+
+def rim_bubble(a_deg, screw):
+    """the cover's split bubble stood on end on the yoke's rim at a: the fork plate's (the head's, up from z 150) or
+    the disc's (the insert's, down)"""
+    b = split_bubble(DISC_D / 2, 1, 0.0, 1 if screw else -1, screw)
+    return b.rotate(V(0, 0, 0), V(1, 0, 0), 90).translate(V(0, 0, FORK[0])).rotate(V(0, 0, 0), V(0, 0, 1), a_deg)
+
+
+def yoke_rim_hardware():
+    """the fork's M3 x 12s (heads in the plate's bubbles) and the disc's M3 x 4 x 5 inserts, flush at the split"""
+    d, L, hd, hh = SPLIT_SCREW
+    z0 = FORK[0]
+    sc, ins = [], []
+    for a in YOKE_SCREW_A:
+        x, y = yoke_screw_xy(a)
+        sc.append(cyl(d, z0 + SPLIT_SEAT - L, z0 + SPLIT_SEAT, x, y).fuse(cyl(hd, z0 + SPLIT_SEAT, z0 + SPLIT_SEAT + hh, x, y)))
+        ins.append(cyl(4.6, z0 - 4.0, z0, x, y).cut(cyl(3.0, z0 - 5.0, z0 + 1.0, x, y)))
+    return cq.Compound.makeCompound(sc), cq.Compound.makeCompound(ins)
 
 
 def mw_y():
@@ -530,6 +594,48 @@ def hd_screw(x, y):
     h = (HD["head_d"] - HD["d"]) / 2 / math.tan(math.radians(HD["half"]))
     return cq.Solid.makeCone(HD["d"] / 2, HD["head_d"] / 2, h, V(x, y, BASE_T - h), V(0, 0, 1)).fuse(
         cyl(HD["d"], BASE_T - HD["L"], BASE_T - h + 0.01, x, y))
+
+
+def split_bubble(xf, n, z, side, screw):
+    """one bubble on the wall whose outer face is at x = xf (outward n = +-1), on the half at side (+-1) of the split:
+    a body of revolution about the screw's axis (y) plus a slab filling it flat down onto the wall"""
+    xa = xf + n * SPLIT_E
+    r0, r1, lc = (SPLIT_R0, SPLIT_R1, SPLIT_LC) if screw else (SPLIT_R0, SPLIT_R0, SPLIT_CAP)
+    d = V(0, side, 0)
+    body = cq.Solid.makeCone(r0, r1, lc, V(xa, 0, z), d) if r0 != r1 else cq.Solid.makeCylinder(r0, lc, V(xa, 0, z), d)
+    body = body.fuse(cq.Solid.makeSphere(r1, V(xa, side * lc, z), angleDegrees1=-90, angleDegrees2=90))
+    ws = [(lc * k / 12, r0 + (r1 - r0) * k / 12) for k in range(13)]
+    ws += [(lc + r1 * math.sin(math.radians(5 * k)), r1 * math.cos(math.radians(5 * k))) for k in range(1, 19)]
+    ws = [(t, max(w - 0.1, 0.05)) for t, w in ws]            # 0.1 in from the round's silhouette: no tangent faces
+    plan = [(side * t, z + w) for t, w in ws] + [(side * t, z - w) for t, w in reversed(ws[:-1])]
+    return body.fuse(yz_prism(plan, xf - n * 1.5, xa))
+
+
+def cover_halves(cover, outer, inner):
+    """the cover split on y 0 (each half slides out sideways) with the screws' bubbles on the walls' outsides:
+    {side: half}, the M3 screws, the inserts, the screws' [(x, z, where)]"""
+    s_scr, s_ins = SPLIT_SCREW_SIDE, -SPLIT_SCREW_SIDE
+    half = {s: cover.intersect(box(-400.0, 400.0, *ys(s, 0.0, 400.0), -10.0, 200.0)) for s in (-1, 1)}
+    holes, screws, inserts, pts = {-1: [], 1: []}, [], [], []
+    d, L, hd, hh = SPLIT_SCREW
+    for where, xf, n in (("front", ray_out(outer, 0.0), 1), ("back", -ray_out(outer, math.pi), -1)):
+        for z in SPLIT_Z[where]:
+            xa = xf + n * SPLIT_E
+            half[s_scr] = half[s_scr].fuse(split_bubble(xf, n, z, s_scr, True))
+            half[s_ins] = half[s_ins].fuse(split_bubble(xf, n, z, s_ins, False))
+            holes[s_scr] += [cyl_y(SPLIT_CLEAR, *ys(s_scr, -1.0, SPLIT_SEAT), xa, z),
+                             cyl_y(SPLIT_CB, *ys(s_scr, SPLIT_SEAT, SPLIT_LC + SPLIT_R1 + 1.0), xa, z)]
+            holes[s_ins].append(cyl_y(SPLIT_INS[0], *ys(s_ins, -1.0, SPLIT_INS[1]), xa, z))
+            screws.append(cyl_y(d, *ys(s_scr, SPLIT_SEAT - L, SPLIT_SEAT), xa, z).fuse(
+                cyl_y(hd, *ys(s_scr, SPLIT_SEAT, SPLIT_SEAT + hh), xa, z)))
+            inserts.append(cyl_y(4.6, *ys(s_ins, 0.0, 4.0), xa, z).cut(cyl_y(3.0, -100, 100, xa, z)))
+            pts.append((xa, z, where))
+    cav = prism(inner, BASE_T - 1, COVER_IN).fuse(cyl(COVER_OPEN, COVER_IN - 1, COVER_TOP + 1))
+    for s in (-1, 1):
+        for h in holes[s]:
+            half[s] = half[s].cut(h)
+        half[s] = one(half[s].cut(cav).clean(), "cover half")
+    return half, cq.Compound.makeCompound(screws), cq.Compound.makeCompound(inserts), pts
 
 
 def cam_tube(T):
@@ -634,7 +740,13 @@ def build():
         cam_tube(T), LIGHT, "fixed")
     add("#4 x 3/4 sheet-metal screws (jackshaft clamp)", clamp_screws(T, ear_a), DARK, "fixed")
     cover = prism(outer, BASE_T, COVER_TOP).cut(prism(inner, BASE_T - 1, COVER_IN)).cut(cyl(COVER_OPEN, COVER_IN - 1, COVER_TOP + 1))
-    add("swivel cover (printed): walls and roof, lifts off", one(cover.clean(), "cover"), PRINT, "cover")
+    halves, sp_screws, sp_inserts, sp_pts = cover_halves(cover, outer, inner)
+    add("swivel cover -y half (printed, the motor side): walls and roof to the split at y 0; the M3 heads sink in its "
+        "half cones", halves[-1], PRINT, "cover")
+    add("swivel cover +y half (printed, the jackshaft side): walls and roof to the split at y 0; M3 x 4 x 5 inserts in "
+        "its bubbles", halves[1], PRINT, "cover")
+    add(f"M3 x {SPLIT_SCREW[1]:g} socket head screws (the cover's split, in from the -y half)", sp_screws, DARK, "cover")
+    add("M3 x 4 x 5 inserts (the cover's +y half)", sp_inserts, cq.Color(0.85, 0.65, 0.25), "cover")
 
     # bearings, shafts, motor
     for nm, zb in (("lower", Z_B1), ("upper", Z_B2)):
@@ -660,6 +772,9 @@ def build():
     plat, fork = yoke()
     add("yoke platform (printed): foot, fins, top disc; 6 x M4 into the turntable", plat, PRINT, "yoke")
     add("yoke fork (printed): plate and cheeks; the J1 bosses key into them", fork, PRINT, "yoke")
+    rs, ri = yoke_rim_hardware()
+    add(f"M3 x {SPLIT_SCREW[1]:g} socket head screws (the fork into the platform's disc, on the rim)", rs, DARK, "yoke")
+    add("M3 x 4 x 5 inserts (the platform disc's rim)", ri, cq.Color(0.85, 0.65, 0.25), "yoke")
     sv, hn, fit = servo_parts()
     add("MG996R servo on the yoke's shelf (the claw's cable)", sv, SV_GREY, "yoke")
     add("MG996R horn, one arm 15 (the claw's cable)", hn, cq.Color(0.95, 0.95, 0.95), "yoke")
@@ -694,7 +809,7 @@ def build():
     # --- the chain, link by link (it runs round as J0 turns)
     for i, s in enumerate(link_solids(pts)):
         add(f"#25 roller chain link {i + 1:02d} (swivel, {LINKS} links)", s, DARK, "chain")
-    return parts, dict(pts=pts, dense=dense, gap=gap, T=T, hd=hd_pts)
+    return parts, dict(pts=pts, dense=dense, gap=gap, T=T, hd=hd_pts, split=sp_pts)
 
 
 def check(parts):
@@ -706,7 +821,9 @@ def check(parts):
         ("#4 x 3/4" in a + b and "swivel base" in a + b) or("pulley" in a + b and ("jackshaft 8" in a + b or "end caps" in a + b)) or \
         ("sprocket (jackshaft)" in a + b and "jackshaft 8" in a + b) or ("GT2 belt" in a + b and "pulley" in a + b) or \
         ("6808" in a + b and ("swivel base" in a + b or "turntable" in a + b)) or ("collar" in a + b and "turntable" in a + b) or         ("yoke platform" in a + b and "turntable" in a + b) or ("yoke platform" in a + b and "yoke fork" in a + b) or         (("shoulder boss" in a + b or "M3 x" in a + b) and ("yoke fork" in a + b or "shoulder boss" in a + b)) or \
-        (("MG996R" in a + b or "PC4-M10" in a + b) and ("yoke fork" in a + b or "MG996R" in a + b))   # noqa: E731
+        (("MG996R" in a + b or "PC4-M10" in a + b) and ("yoke fork" in a + b or "MG996R" in a + b)) or \
+        ("inserts (the cover's" in a + b and "swivel cover +y" in a + b) or \
+        ("inserts (the platform disc's" in a + b and "yoke platform" in a + b)   # noqa: E731
     hits = []
 
     def ov(a, b):
@@ -844,14 +961,7 @@ def studio(parts, info):
                 j0["models"].append(names[g])
         d["gears"] = [g for g in d.get("gears", []) if g.get("by") != "swivel_chain.py"] + gears
         d["paths"] = [q for q in d.get("paths", []) if q.get("by") != "swivel_chain.py"] + paths
-        mine = [dict(match=r"^swivel chain \(fixed\) / swivel base", color="#b9bcc2", by="swivel_chain.py",
-                     why="Mike 2026-11-21: 'make it the same color as the rest of the body parts' ('motor plate' in its name "
-                         "hit the NEMA|motor rule)"),
-                dict(match=r"^swivel chain \(fixed\) / jackshaft eccentric", color="#e2e5e9", by="swivel_chain.py",
-                     why="Mike 2026-11-21: the cam tube and its tower lighter (the tower's faces are coloured in the STEP)"),
-                dict(match=r"^swivel chain yoke / MG996R servo", color="#8a8e95", by="swivel_chain.py", why="the servo grey"),
-                dict(match=r"^swivel chain yoke / MG996R horn", color="#eeeeee", by="swivel_chain.py")]
-        d["colors"] = mine + [c for c in d.get("colors", []) if c.get("by") != "swivel_chain.py"]   # first match wins
+        set_colors(d)
         hx, hy = sv_shaft()
         hz = sum(horn_z()) / 2
         d.setdefault("claw", {})["horn"] = dict(
@@ -862,6 +972,24 @@ def studio(parts, info):
         with open(sc, "w", encoding="utf-8") as fh:
             json.dump(d, fh, indent=1)
     print("wrote", ", ".join(files.values()), "in complete assembly/; studios updated")
+
+
+def set_colors(d):
+    """this file's colour rules at the top of a scene's list (first match wins), replacing its old ones"""
+    mine = [dict(match=r"^swivel chain \(fixed\) / swivel base", color="#b9bcc2", by="swivel_chain.py",
+                 why="Mike 2026-11-21: 'make it the same color as the rest of the body parts' ('motor plate' in its name "
+                     "hit the NEMA|motor rule)"),
+            dict(match=r"^swivel chain cover / swivel cover", color="#b9bcc2", by="swivel_chain.py",
+                 why="2026-11-29: the -y half rendered black ('the motor side' in its name hit the NEMA|motor rule)"),
+            dict(match=r"^swivel chain [^/]*/ M3 x 4 x 5 inserts", color="#c9a03a", by="swivel_chain.py",
+                 why="brass, as the herringbone's inserts"),
+            dict(match=r"^swivel chain [^/]*/ (M3 x .*screws|#8 x|#4 x)", color="#2a2c30", by="swivel_chain.py",
+                 why="black screws, as the herringbone's"),
+            dict(match=r"^swivel chain \(fixed\) / jackshaft eccentric", color="#e2e5e9", by="swivel_chain.py",
+                 why="Mike 2026-11-21: the cam tube and its tower lighter (the tower's faces are coloured in the STEP)"),
+            dict(match=r"^swivel chain yoke / MG996R servo", color="#8a8e95", by="swivel_chain.py", why="the servo grey"),
+            dict(match=r"^swivel chain yoke / MG996R horn", color="#eeeeee", by="swivel_chain.py")]
+    d["colors"] = mine + [c for c in d.get("colors", []) if c.get("by") != "swivel_chain.py"]
 
 
 def solve_layout():
@@ -902,6 +1030,10 @@ def main():
           f"{Y_WOOD:.1f}):")
     for x, y, where in info["hd"]:
         print(f"  ({x:8.2f}, {y:8.2f})  |  ({-x:8.2f}, {-y + AB.Z_MID:8.2f})  {where}")
+    print(f"cover split M3 x {SPLIT_SCREW[1]:g}s along y, heads at y {SPLIT_SCREW_SIDE * (SPLIT_SEAT + SPLIT_SCREW[3]):g} "
+          "(swivel X, Z | design x, y):")
+    for x, z, where in info["split"]:
+        print(f"  ({x:8.2f}, {z:6.2f})  |  ({-x:8.2f}, {Y_WOOD - z:7.2f})  {where}")
     if "--no-studio" not in sys.argv:
         studio(parts, info)
 

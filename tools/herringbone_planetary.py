@@ -8,7 +8,8 @@ M4 x 20 cap screw (head inside the planet, motor side; 2026-11-25, was two 3x6x2
 the screws thread into a spider whose planet bosses hang on spring blades that push every planet out into the ring (no
 slop at the ring) -> the spider is the output, in a second 6808 -> the sun's tip runs in a 6800 in the spider.
 The ring is split at the point of the herringbone V (it can't be assembled in one piece).
-2026-11-25 (Mike): the motor hangs 22.2 below the plate on four 8 mm standoff tubes (air between motor and plate), and
+2026-11-25 (Mike): the motor hangs 22.2 below the plate (air between motor and plate; 2026-11-27: held by M3 nuts, the
+8 mm printed tubes only set the gap), and
 drives through a dog bone: a printed hub covers the whole motor shaft, and a link with a crowned (ball-end) hex at each
 end drives a hex socket in the input shaft. The motor's bearings and the input 6808 no longer fight: the bone takes the
 tilt and offset between them, and the hub and bone are the replaceable parts.
@@ -21,7 +22,7 @@ Writes robo_chess/herringbone/:
   print/  every printed part as it sits on the bed (z = 0 on the bed)
   report.txt  gear sizes, mesh and overlap checks, loads, hardware, assembly order
 
-z stack (mm): -45.2 .. -22.2 motor (17HE08)     -22.2 .. 1.0 standoff tubes (tops in 1.0 pockets in the plate)
+z stack (mm): -45.2 .. -22.2 motor (17HE08)     -22.2 .. -19.8 nuts on the motor face, -1.4 .. 1.0 nuts in the plate pockets
               -19.7 .. 6.3   motor hub           -0.2 .. 13.7 dog bone (ball centres 2.8 and 10.7)
                 0.0 .. 5.2   motor plate         5.2 .. 7.2  its register boss (in half A's counterbore)
                 7.2 .. 14.2  input 6808 (outer race on the plate boss, inner race on the input shaft's disc)
@@ -99,6 +100,12 @@ SEAT_6808_IN = 39.9            # input/output shaft seats in the 6808 inner race
 POCKET_6808 = 52.0             # outer-race seats
 POCKET_6800 = 19.0
 POCKET_624 = 13.0              # the planet's press seat for its 624
+# Mike, 2026-11-27: 0.4 more at the bearing seats for support stock. On the plates no pocket prints over support (the
+# planets' 624 seats print open side up and are their axial locators, so they stay); the stock is on the input shaft's
+# shoulder (disc down) and the spider's (collar down), the ledges the 6808 inner rings stop on.
+POCKET_EXTRA = 0.4             # half B's output pocket, the spider's 6800 pocket, the input shaft's shoulder (a gap)
+RET_RECESS = 0.74              # Mike, 2026-11-27: the prototype's output 6808 stands 0.74 proud of half B (spider
+                               # shoulder stock): a 52.0 recess this deep in the retainer takes it
 # Mike, 2026-11-25: the lip moved to the motor side so the motor-side teeth sit on 4.0 of rim (over the 8.0 head pocket)
 # instead of 1.4 over a 13.2 one; the spider-side teeth sit over the steel 624. The 624 presses in from the spider side.
 LIP_T, LIP_HOLE = 1.0, 8.0     # on the 624's outer ring, clear of the inner ring; the same 8.0 bore is the head pocket
@@ -136,6 +143,10 @@ SPOKE_W = 4.0
 Z_MOTOR = -22.2                # motor face (was 0.0, on the plate): M3 x 30 screws, heads on z 4.0, 3.8 into the motor
 MOTOR_SCREW = 30
 STANDOFF_D, STANDOFF_POCKET = 8.0, 1.0   # tubes on the motor screws; their tops in 8.4 pockets 1.0 deep in the plate
+# Mike, 2026-11-27: PLA can't take the motor's heat, so the motor is held on M3 nuts: one up in each plate pocket, one on
+# the motor face. The printed tubes stay as GAUGES to set the 22.2 gap ("we still need those tubes so we can set that
+# distance"), then come out.
+NUT_M3 = dict(af=5.5, h=2.4)
 PLATE_HOLE = 24.0              # through the plate: the hub lifts out through it
 # Mike, 2026-11-25: "the root diameter of that coupling is ridiculously small" -> hex 10 -> 12, neck 7 -> 9 (2.1 x in
 # twist), hub 18 -> 20 (3.0 wall at the socket corners), plate hole 22 -> 24
@@ -396,8 +407,8 @@ def ring_half_b(rg, rot):
     cone = cq.Solid.makeCone(tips / 2, 25.0, tips / 2 - 25.0, V(0, 0, Z_RING_B1 - 0.01))   # 45 deg step in to the 50 bore
     cuts = [hole, cone,
             cyl(50.0, Z_LIP0 - Z_RING_B1 + 0.02, Z_RING_B1 - 0.01),            # spider zone
-            cyl(B6808["outer_id"], Z_OUT_BRG0 - Z_LIP0 + 0.02, Z_LIP0 - 0.01),   # lip under the outer race
-            cyl(POCKET_6808, Z_OUT_BRG1 - Z_OUT_BRG0 + 0.01, Z_OUT_BRG0)]      # output 6808 seat
+            cyl(B6808["outer_id"], Z_OUT_BRG0 - POCKET_EXTRA - Z_LIP0 + 0.02, Z_LIP0 - 0.01),   # lip under the race
+            cyl(POCKET_6808, Z_OUT_BRG1 - Z_OUT_BRG0 + POCKET_EXTRA + 0.01, Z_OUT_BRG0 - POCKET_EXTRA)]   # output 6808 seat
     cuts += bolt_holes(FIT_HOLE, z0, z1 - z0)
     return one(cut_all(b, cuts))
 
@@ -405,17 +416,18 @@ def ring_half_b(rg, rot):
 def retainer():
     z0 = Z_OUT_BRG1
     b = body(z0, RET_T)
-    cuts = [cyl(49.0, RET_T + 2, z0 - 1)] + bolt_holes(M3["clear"], z0, RET_T)
+    cuts = [cyl(49.0, RET_T + 2, z0 - 1), cyl(POCKET_6808, RET_RECESS + 0.01, z0 - 0.01)] + \
+        bolt_holes(M3["clear"], z0, RET_T)
     return one(cut_all(b, cuts))
 
 
 def input_shaft(sun_g):
     z0 = Z_SEAT
-    disc = cyl(SEAT_6808_IN, BRG_W, z0)
-    shoulder = cyl(42.0, Z_P0 - 0.7 - (z0 + BRG_W), z0 + BRG_W)            # on the inner race, 0.7 under the planets
+    disc = cyl(SEAT_6808_IN, BRG_W + POCKET_EXTRA, z0)                     # 0.4 over the inner race: shoulder stock
+    shoulder = cyl(42.0, Z_P0 - 0.7 - (z0 + BRG_W + POCKET_EXTRA), z0 + BRG_W + POCKET_EXTRA)   # 0.7 under the planets
     neck = cyl(10.0, 0.7 + 0.01, Z_P0 - 0.7)
     teeth = herring(sun_g, 0.0, +1, Z_P0, Z_P1)
-    journal = cyl(JOURNAL, Z_SP0 + B6800["w"] - 0.3 - Z_P1, Z_P1 - 0.01)
+    journal = cyl(JOURNAL, Z_SP0 + B6800["w"] + POCKET_EXTRA - 0.3 - Z_P1, Z_P1 - 0.01)   # follows the deeper 6800 pocket
     body = disc.fuse(shoulder).fuse(neck).fuse(teeth).fuse(journal).clean()
     # 2026-11-25: no motor shaft in here any more (solid sun); the dog bone's top hex drives a socket in the disc.
     # Three slots under the planets: the planet screws and their head spacers go in through them, before the input
@@ -449,9 +461,15 @@ def crowned_hex(zc):
     return b
 
 
+BONE_SCALE = (HEX_AF + 0.08) / HEX_AF   # Mike, 2026-11-27: the 12.0 bone was sloppy; printed 0.08 bigger (12.08 across
+                                        # flats) it fits his printed sockets. Whole bone scaled, as in Cura; sockets unchanged
+
+
 def dog_bone():
     b = crowned_hex(Z_BALL_LO).fuse(crowned_hex(Z_BALL_HI)).fuse(cyl(NECK_D, Z_BALL_HI - Z_BALL_LO, Z_BALL_LO))
-    return one(b.clean())
+    zc = (Z_BALL_LO + Z_BALL_HI) / 2
+    b = b.clean().translate(V(0, 0, -zc)).scale(BONE_SCALE).translate(V(0, 0, zc))
+    return one(b)
 
 
 def motor_hub():
@@ -467,7 +485,13 @@ def motor_hub():
 
 
 def standoff(x=0.0, y=0.0):
+    """the printed gap gauge (2026-11-27: not left in; the nuts hold the motor)"""
     return one(ring(STANDOFF_D, M3["clear"], STANDOFF_POCKET - Z_MOTOR, Z_MOTOR, x, y))
+
+
+def nut_m3(z0, x=0.0, y=0.0):
+    """ISO 4032 M3 nut, flats facing 0 / 60 ... deg, bore at the screw's modelled major (no overlap)"""
+    return one(hex_prism(NUT_M3["af"], NUT_M3["h"], z0).cut(cyl(3.0, NUT_M3["h"] + 2, z0 - 1)).translate(V(x, y, 0)))
 
 
 def sun_test(sun_g):
@@ -506,7 +530,8 @@ def spider(boss_r):
         piece = boss.fuse(blade).fuse(spoke).rotate(V(0, 0, 0), V(0, 0, 1), phi)
         body = body.fuse(piece)
     body = body.clean()
-    cuts = [cyl(POCKET_6800, B6800["w"] + 0.01, z0 - 0.01), cyl(14.5, 0.4, z0 + B6800["w"])]
+    cuts = [cyl(POCKET_6800, B6800["w"] + POCKET_EXTRA + 0.01, z0 - 0.01),
+            cyl(14.5, 0.4, z0 + B6800["w"] + POCKET_EXTRA)]
     for k in range(NP):
         phi = 2 * math.pi * k / NP
         x, y = boss_r * math.cos(phi), boss_r * math.sin(phi)
@@ -666,9 +691,14 @@ def main():
     spider_free = spider(boss_free)                              # as printed
     parts["output_disc"] = output_disc()
     coupling = {"motor_hub": motor_hub(), "dog_bone": dog_bone()}     # 2026-11-25: after the old parts (solid order)
+    # 2026-11-27: the motor hangs on nuts, not the PLA tubes. Solids 41-44 (were standoff_1..4) are the nuts up in the
+    # plate pockets; the nuts on the motor face go last (47-50), so every older index keeps its part
+    plate_nuts, face_nuts = {}, {}
     for sx in (-1, 1):
         for sy in (-1, 1):
-            coupling[f"standoff_{len(coupling) - 1}"] = standoff(sx * NEMA["screw"] / 2, sy * NEMA["screw"] / 2)
+            x, y = sx * NEMA["screw"] / 2, sy * NEMA["screw"] / 2
+            plate_nuts[f"nut_M3_plate_{len(plate_nuts) + 1}"] = nut_m3(STANDOFF_POCKET - NUT_M3["h"], x, y)
+            face_nuts[f"nut_M3_motor_face_{len(face_nuts) + 1}"] = nut_m3(Z_MOTOR, x, y)
     print("parts done", flush=True)
 
     bought = {}
@@ -734,7 +764,9 @@ def main():
         allp = dict(parts)
         allp.update(coupling)
         allp.update(bought)
+        allp.update(plate_nuts)
         allp.update(added)
+        allp.update(face_nuts)
         names = list(allp)
         bbs = {n: allp[n].BoundingBox() for n in names}
         hits = []
@@ -775,6 +807,9 @@ def main():
           f"tilt {math.degrees(math.atan(free['a flat'] / span)):.1f} deg")
         P(f"    free turn in a socket as drawn: +-{lo:.2f} deg per end -> +-{2 * lo / RATIO * 60:.0f} arcmin at the output "
           f"(both ends; printed sockets come out smaller, so less)")
+        P(f"    bone {HEX_AF * BONE_SCALE:.2f} across flats (x {BONE_SCALE:.4f}, Mike's fit 2026-11-27) in "
+          f"{HEX_AF + HEX_CLEAR:.2f} sockets; length {(Z_BALL_HI - Z_BALL_LO + BALL_L) * BONE_SCALE:.2f}, end gaps "
+          f"{END_GAP - (BONE_SCALE - 1) * (Z_BALL_HI - Z_BALL_LO + BALL_L) / 2:.2f}")
         P("")
 
     # ------------------------------------------------ loads
@@ -806,15 +841,17 @@ def main():
         bw = math.sqrt(4 * f * CROWN_R / (math.pi * 2.0 * estar))
         P(f"    {nm} {t} N.m: {f:.0f} N per flat -> contact {2 * f / (math.pi * bw * 2.0):.0f} MPa, neck twist "
           f"{16 * t * 1e3 / (math.pi * NECK_D ** 3):.1f} MPa (PLA yields ~60)")
-    tube_a = math.pi / 4 * (STANDOFF_D ** 2 - M3["clear"] ** 2)
-    P(f"  standoff tubes: snug the M3 x {MOTOR_SCREW}s (~300 N -> {300 / tube_a:.0f} MPa in a tube); full M3 torque "
-      f"(~1 kN, {1000 / tube_a:.0f} MPa) would creep the PLA")
+    nut_a = math.sqrt(3) / 2 * NUT_M3["af"] ** 2 - math.pi / 4 * M3["clear"] ** 2
+    P(f"  motor on M3 nuts (2026-11-27, PLA tubes can't take the heat): each plate nut bears {nut_a:.0f} mm2 on the "
+      f"pocket floor, ~300 N snug -> {300 / nut_a:.0f} MPa on PLA; fine cold, creeps if the plate runs hot (keep the "
+      f"motor case under ~45 C)")
     P("")
     P("arm fit (drops in where the spread cycloid sits: claw_adapter.py / mockup_link.py frame, z 0 = top of link C's plate)")
     P(f"  body {BODY_D} like the cycloid; output face z {Z_OUT_FACE} (spread cycloid: 59.2); 3 x M3 on r 15 at 0/120/240 (same)")
     P(f"  arm screws: 6 x #4 x 3/4\" wood screws on r {ARM_R} at " + ", ".join(f"{x:.2f}" for x in ARM_ANGLES) +
       f" deg, D{ARM_PILOT} pilots up to z {ARM_PILOT_TOP} (cycloid.py's ARM_SCREW_*): through the plate into half A")
-    P(f"  motor: face z {Z_MOTOR} on four {STANDOFF_D:g} mm standoff tubes, bottom z {Z_MOTOR - NEMA['body']:.1f} "
+    P(f"  motor: face z {Z_MOTOR} on M3 nuts (gap set with the {STANDOFF_D:g} mm tube gauges), bottom z "
+      f"{Z_MOTOR - NEMA['body']:.1f} "
       f"(was {-NEMA['body']:.1f}): through link C's 44 square opening in its 8 plate; the hub's grub at z {GRUB_Z:.1f}, "
       f"{-8.0 - GRUB_Z:.1f} under link C's plate")
     P(f"  clamp bolt heads on the retainer: top {Z_OUT_BRG1 + RET_T + M3['head_h']:.1f}, "
@@ -842,7 +879,8 @@ def main():
     P(f"  3 x M3 x {bolt_len:.0f} partly threaded, heads on the retainer, through half B and half A into 3 x M3 x 4 x 5")
     P("    heat-set inserts in the plate's underside (the bolt pulls each insert up into the plate)")
     P(f"  4 x M3 x {MOTOR_SCREW} motor screws (from inside the plate, heads 0.2 under the input 6808, down through the")
-    P(f"    standoff tubes, {MOTOR_SCREW - (Z_SEAT - 3.2 - Z_MOTOR):.1f} into the motor), 3 x M3 x 10 output disc screws")
+    P(f"    plate, {MOTOR_SCREW - (Z_SEAT - 3.2 - Z_MOTOR):.1f} into the motor) + 8 x M3 nuts (one up in each plate "
+      f"pocket, one on the motor face), 3 x M3 x 10 output disc screws")
     P("  1 x M3 x 6 grub + 1 x M3 x 4 x 5 heat-set insert in the motor hub (on the shaft's flat)")
     P("  3 x M3 x 4 x 5 heat-set inserts in the output disc (r 15, 0/120/240 deg: the old output circle)")
     P("")
@@ -856,21 +894,26 @@ def main():
     P("    the planet's 624 into the nose: its tip pulls the boss in the 0.6 as it starts its thread; snug, 3 mm key")
     P("  5 input 6808 pressed onto the input shaft's disc (it closes the slots); half A over the planets from the motor")
     P("    side (turning), the 6808 into its seat")
-    P("  6 insert into the motor hub, hub onto the motor shaft, grub on the flat; motor screwed to the plate through the")
-    P("    4 standoff tubes (heads inside the plate; snug: PLA tubes); dog bone into the hub; plate on, turning the output a")
+    P("  6 insert into the motor hub, hub onto the motor shaft, grub on the flat; the 4 motor screws down through the")
+    P("    plate (heads inside), a nut up into each pocket; the printed tube gauges on the screws, the motor on, a nut down")
+    P("    onto the motor face on each screw; tubes out (Mike, 2026-11-27); dog bone into the hub; plate on, turning the output a")
     P("    little until the bone's top hex drops into the input shaft's socket; the 3 long bolts down from the retainer")
     P("    into the plate's inserts. On the arm: link C's 6 wood screws up into the plate")
     P("  service (hub or bone): off the arm (6 wood screws), out with the 3 long bolts, lift the gearbox off the plate:")
-    P(f"    the bone pulls out; loosen the grub (from the side, between the standoffs) and the hub lifts off the shaft")
+    P(f"    the bone pulls out; loosen the grub (from the side, between the motor screws) and the hub lifts off the shaft")
     P(f"    through the plate's {PLATE_HOLE:g} hole. The motor stays on the plate.")
     P("")
     P("print")
-    P("  motor plate: motor side down. half A: motor end down. half B: V end down. retainer: flat. output disc: outer")
+    P(f"  bearing seats (2026-11-27): half B's output pocket and the spider's 6800 pocket {POCKET_EXTRA} deeper; the input")
+    P(f"  shaft's shoulder {POCKET_EXTRA} over the 6808's inner ring; the retainer has a {POCKET_6808:g} x {RET_RECESS} recess over")
+    P("  the output 6808's outer ring (the prototype's stood that proud). The planets' V holds the output axially.")
+    P("  motor plate: motor side down. half A: motor end down. half B: V end down. retainer: bolt-head face down")
+    P("  (recess up). output disc: outer")
     P("  face down (insert holes on the bed).")
     P("  input shaft: disc down. planets: motor face down (624 pocket up). sun tests: either face.")
     P("  spider: output face (collar end) down, boss noses up (Mike, 2026-11-26). Support under the back disc's rim and in")
     P("  the 1.0 gap under the blades and bosses: clear ALL of it out of that gap, or the blades can't flex.")
-    P("  motor hub: bore end down (socket up). dog bone: standing on end. standoff: print 4, standing.")
+    P("  motor hub: bore end down (socket up). dog bone: standing on end. standoff (gap gauge): print 4, standing.")
     P("  head spacer: print 3, flat.")
     text = "\n".join(rep)
     print(text)
@@ -894,7 +937,7 @@ def main():
     for n, s in coupling.items():
         assy.add(s, name=n, color=cq.Color(*{"motor_hub": (0.25, 0.45, 0.9), "dog_bone": (0.85, 0.25, 0.6)}.get(
             n, (0.55, 0.55, 0.58))))
-    for n, s in added.items():
+    for n, s in list(plate_nuts.items()) + list(added.items()) + list(face_nuts.items()):   # 41-44, 45-46, 47-50
         assy.add(s, name=n, color=cq.Color(0.75, 0.75, 0.78))
     assy.save(os.path.join(OUT, "step", "assembly.step"))
 
@@ -908,7 +951,7 @@ def main():
     printed.update(motor_hub=coupling["motor_hub"], dog_bone=coupling["dog_bone"], standoff=standoff(),
                    spacer_head=ring(SPACER_OD, SPACER_ID, HEAD_SPACER))
     for n, s in printed.items():
-        flip = n in ("output_disc", "spider")  # output disc outer face down; spider collar end down (noses up)
+        flip = n in ("output_disc", "spider", "retainer")  # outer face down; spider collar end down; retainer recess up
         exporters.export(cq.Workplane().add(to_bed(s, flip)), os.path.join(OUT, "print", f"{n}.step"))
     for i, bl in enumerate((0.0, 0.03, 0.06, 0.09, 0.12, 0.15)):
         sg, _, _, _ = make_gears(bl, a.ring_backlash)

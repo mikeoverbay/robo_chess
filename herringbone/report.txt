@@ -14,7 +14,7 @@ planet circle r 16.987; sun shift +0.424, planet -0.424
 spider (PLA): bosses printed at r 17.587, seated at r 16.987 -> 8.0 N out per planet; blades 1.60 thick x 10 high, 9.5 free; bending 26.4 MPa held; wind-up 1.3 arcmin per N.m out
 
 checks
-  part volumes (cm3): motor_plate 20.73, ring_half_a 22.57, ring_half_b 45.34, retainer 11.94, input_shaft 10.32, planet_1 2.21, planet_2 2.21, planet_3 2.21, spider 24.93, output_disc 15.92, motor_hub 6.85, dog_bone 1.56, standoff_1 0.96
+  part volumes (cm3): motor_plate 20.73, ring_half_a 22.57, ring_half_b 45.26, retainer 11.77, input_shaft 10.30, planet_1 2.21, planet_2 2.21, planet_3 2.21, spider 24.81, output_disc 15.92, motor_hub 6.85, dog_bone 1.59
   gear mesh (assembled, planets seated): worst overlap 0.0028 mm3
     sun turned   0.0 deg, planet 1: overlap with sun 0.0000, ring 0.0000 mm3
     sun turned   0.0 deg, planet 2: overlap with sun 0.0000, ring 0.0006 mm3
@@ -46,8 +46,9 @@ checks
     spider x screw_M3x10_disc_2: 13.676 mm3
     spider x screw_M3x10_disc_3: 13.676 mm3
     spider x screw_M3x10_disc_1: 13.676 mm3
-  dog bone: joint centres 7.9 apart; runs free with the motor off-centre up to 0.6 (toward a flat) / 0.6 (toward a corner), tilt 4.3 deg
-    free turn in a socket as drawn: +-1.15 deg per end -> +-26 arcmin at the output (both ends; printed sockets come out smaller, so less)
+  dog bone: joint centres 7.9 apart; runs free with the motor off-centre up to 0.4 (toward a flat) / 0.4 (toward a corner), tilt 2.9 deg
+    free turn in a socket as drawn: +-0.26 deg per end -> +-6 arcmin at the output (both ends; printed sockets come out smaller, so less)
+    bone 12.08 across flats (x 1.0067, Mike's fit 2026-11-27) in 12.10 sockets; length 13.99, end gaps 0.45
 
 loads per N.m at the output (load share 1.3, dynamic 1.2; PLA E 3.5 GPa)
   tooth force 12.8 N per mesh; bending sun 3.6, planet 4.2, ring 1.7 MPa; contact sun 25, ring 12 MPa (x sqrt of the torque)
@@ -60,12 +61,12 @@ loads per N.m at the output (load share 1.3, dynamic 1.2; PLA E 3.5 GPa)
   dog bone (PLA, hex 12 across flats, flats crowned R 15; 3 of the 6 flats carrying, 2 mm of contact each):
     17HE08 pull-out 0.115 N.m: 17 N per flat -> contact 19 MPa, neck twist 0.8 MPa (PLA yields ~60)
     17HS19 holding 0.59 N.m: 89 N per flat -> contact 43 MPa, neck twist 4.1 MPa (PLA yields ~60)
-  standoff tubes: snug the M3 x 30s (~300 N -> 7 MPa in a tube); full M3 torque (~1 kN, 24 MPa) would creep the PLA
+  motor on M3 nuts (2026-11-27, PLA tubes can't take the heat): each plate nut bears 17 mm2 on the pocket floor, ~300 N snug -> 18 MPa on PLA; fine cold, creeps if the plate runs hot (keep the motor case under ~45 C)
 
 arm fit (drops in where the spread cycloid sits: claw_adapter.py / mockup_link.py frame, z 0 = top of link C's plate)
   body 70.5 like the cycloid; output face z 59.2 (spread cycloid: 59.2); 3 x M3 on r 15 at 0/120/240 (same)
   arm screws: 6 x #4 x 3/4" wood screws on r 32.4 at 33.16, 90.00, 146.84, 213.16, 270.00, 326.84 deg, D2.4 pilots up to z 16.0 (cycloid.py's ARM_SCREW_*): through the plate into half A
-  motor: face z -22.2 on four 8 mm standoff tubes, bottom z -45.2 (was -23.0): through link C's 44 square opening in its 8 plate; the hub's grub at z -10.7, 2.7 under link C's plate
+  motor: face z -22.2 on M3 nuts (gap set with the 8 mm tube gauges), bottom z -45.2 (was -23.0): through link C's 44 square opening in its 8 plate; the hub's grub at z -10.7, 2.7 under link C's plate
   clamp bolt heads on the retainer: top 58.4, 0.8 under the claw cup
   grooved OD (spline lug-nut look): 12 grooves 6 wide x 3 deep at 15 + 30k deg, lips rounded 1.0; every screw on a land
     walls: arm pilots 1.65, clamp bolt holes 2.25, plate inserts to the OD 1.25; groove floor to the ring's tooth roots 3.51
@@ -78,7 +79,7 @@ hardware
   3 x M3 x 55 partly threaded, heads on the retainer, through half B and half A into 3 x M3 x 4 x 5
     heat-set inserts in the plate's underside (the bolt pulls each insert up into the plate)
   4 x M3 x 30 motor screws (from inside the plate, heads 0.2 under the input 6808, down through the
-    standoff tubes, 3.8 into the motor), 3 x M3 x 10 output disc screws
+    plate, 3.8 into the motor) + 8 x M3 nuts (one up in each plate pocket, one on the motor face), 3 x M3 x 10 output disc screws
   1 x M3 x 6 grub + 1 x M3 x 4 x 5 heat-set insert in the motor hub (on the shaft's flat)
   3 x M3 x 4 x 5 heat-set inserts in the output disc (r 15, 0/120/240 deg: the old output circle)
 
@@ -92,19 +93,24 @@ assembly
     the planet's 624 into the nose: its tip pulls the boss in the 0.6 as it starts its thread; snug, 3 mm key
   5 input 6808 pressed onto the input shaft's disc (it closes the slots); half A over the planets from the motor
     side (turning), the 6808 into its seat
-  6 insert into the motor hub, hub onto the motor shaft, grub on the flat; motor screwed to the plate through the
-    4 standoff tubes (heads inside the plate; snug: PLA tubes); dog bone into the hub; plate on, turning the output a
+  6 insert into the motor hub, hub onto the motor shaft, grub on the flat; the 4 motor screws down through the
+    plate (heads inside), a nut up into each pocket; the printed tube gauges on the screws, the motor on, a nut down
+    onto the motor face on each screw; tubes out (Mike, 2026-11-27); dog bone into the hub; plate on, turning the output a
     little until the bone's top hex drops into the input shaft's socket; the 3 long bolts down from the retainer
     into the plate's inserts. On the arm: link C's 6 wood screws up into the plate
   service (hub or bone): off the arm (6 wood screws), out with the 3 long bolts, lift the gearbox off the plate:
-    the bone pulls out; loosen the grub (from the side, between the standoffs) and the hub lifts off the shaft
+    the bone pulls out; loosen the grub (from the side, between the motor screws) and the hub lifts off the shaft
     through the plate's 24 hole. The motor stays on the plate.
 
 print
-  motor plate: motor side down. half A: motor end down. half B: V end down. retainer: flat. output disc: outer
+  bearing seats (2026-11-27): half B's output pocket and the spider's 6800 pocket 0.4 deeper; the input
+  shaft's shoulder 0.4 over the 6808's inner ring; the retainer has a 52 x 0.74 recess over
+  the output 6808's outer ring (the prototype's stood that proud). The planets' V holds the output axially.
+  motor plate: motor side down. half A: motor end down. half B: V end down. retainer: bolt-head face down
+  (recess up). output disc: outer
   face down (insert holes on the bed).
   input shaft: disc down. planets: motor face down (624 pocket up). sun tests: either face.
   spider: output face (collar end) down, boss noses up (Mike, 2026-11-26). Support under the back disc's rim and in
   the 1.0 gap under the blades and bosses: clear ALL of it out of that gap, or the blades can't flex.
-  motor hub: bore end down (socket up). dog bone: standing on end. standoff: print 4, standing.
+  motor hub: bore end down (socket up). dog bone: standing on end. standoff (gap gauge): print 4, standing.
   head spacer: print 3, flat.

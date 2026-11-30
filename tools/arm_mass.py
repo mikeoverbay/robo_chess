@@ -52,7 +52,9 @@ MOTOR_G = {"48 mm (17HS19-2004S1)": 390.0, "23 mm pancake (15.5 N.cm)": 200.0,
 BEARING_G = {"6808": 29.0, "6800": 5.5, "6801": 6.0, "6000": 19.0, "608": 12.0, "625": 5.0, "axk1024": 3.75,
              "3x6x2": 0.3}
 MOTOR_BY_NAME = {"nema 17 60 mm": "60 mm (73 N.cm, 2 A)", "nema 17 48 mm": "48 mm (17HS19-2004S1)",
-                 "nema 17 23 mm": "23 mm pancake (15.5 N.cm)"}
+                 "nema 17 23 mm": "23 mm pancake (15.5 N.cm)",
+                 "nema 17 x 23": "23 mm pancake (15.5 N.cm)"}   # j4_motor_scene.py's wrist motor (2026-11-24), in place
+#                                                                 of the herringbone's own block (solid 10, left out)
 # the chain-drive arm (2026-11-22, Mike: "the correct expected accel and decel we can get out of that at speeds"): main
 # shows each link's frame, motor and idlers; its screw, nut + carrier, motor pulley and chains move, so they are their
 # own models in the chaindrive studio - counted from there, with the link that carries them
@@ -186,8 +188,9 @@ def groups(sc):
                 parts += [(f"{mn}: {nm}", w, g, gp, at) for nm, w, g, gp, at in
                           tally(m["path"], m.get("solids"), off)]
         if chain and jn in MOVING_PREFIX:                  # the chain drive's moving parts, with their link
-            for cm in cd_models:
-                if cm["name"].startswith(MOVING_PREFIX[jn]):
+            for cm in cd_models:                           # - once: main's joints carry them too now (2026-11-29:
+                #                                            they were counted twice, 7.1 kg for the real 5.4)
+                if cm["name"].startswith(MOVING_PREFIX[jn]) and cm["name"] not in j["models"]:
                     parts += [(f"{cm['name']}: {nm}", w, g, gp, at) for nm, w, g, gp, at in
                               tally(cm["path"], cm.get("solids"), cm.get("offset", (0, 0, 0)))]
             parts.append((f"{jn}'s link: side covers, 4 mm both sides (ESTIMATE, not drawn yet)", "PLA",
@@ -342,7 +345,9 @@ def main():
                              "ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / "
                              "wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone "
                              "planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side "
-                             "with the claw.")
+                             "with the claw. 2026-11-29 (Mike: 'make sure it's capable of making that speed'): the "
+                             "chain drives' screws, nuts and chains counted once (main's joints carry them now; they "
+                             "were in twice, 7.1 kg) and J4's NEMA 17 x 23 counted (200 g): 5.70 kg as printed + a king.")
         dyn.setdefault("masses", {})["king"] = round(kg / 1000.0, 4)
         dyn["base_i"] = round(base_i, 5)
         bak = os.path.join(os.path.dirname(MS.SCENE), "scene_before_arm_bodies_backup.json")

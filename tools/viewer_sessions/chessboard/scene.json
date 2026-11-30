@@ -1,27 +1,36 @@
 {
  "models": [
   {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_link_plus.step",
-   "name": "link A"
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_base_sheet.step",
+   "name": "board base sheet",
+   "part_name": "board base sheet",
+   "color": "#d8c8a8",
+   "pick": false,
+   "by": "one_piece_board.py"
   },
   {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_link_plus.step",
-   "offset": [
-    -200,
-    0,
-    0
-   ],
-   "name": "link B"
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_top_layer.step",
+   "name": "board top layer",
+   "part_name": "board top layer",
+   "color": "#c99a5b",
+   "pick": false,
+   "by": "one_piece_board.py"
   },
   {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\arm_base_tube.step",
-   "name": "base (J1)"
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_tray_white.step",
+   "name": "board tray (white)",
+   "part_name": "board tray (white)",
+   "color": "#c99a5b",
+   "pick": false,
+   "by": "one_piece_board.py"
   },
   {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\chessboard\\board_layout.step",
-   "name": "board",
-   "color": "#5b3a24",
-   "pick": false
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_tray_black.step",
+   "name": "board tray (black)",
+   "part_name": "board tray (black)",
+   "color": "#c99a5b",
+   "pick": false,
+   "by": "one_piece_board.py"
   },
   {
    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_light.stl",
@@ -35,13 +44,6 @@
    "name": "board dark squares",
    "part_name": "board dark squares",
    "color": "#a8784f",
-   "pick": false
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_trays.stl",
-   "name": "capture trays",
-   "part_name": "capture trays",
-   "color": "#5b3a24",
    "pick": false
   },
   {
@@ -295,42 +297,6 @@
    "name": "swivel turntable"
   },
   {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_drive_spread.step",
-   "offset": [
-    -200,
-    0,
-    0
-   ],
-   "name": "drive J2 (x -200)"
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_drive_spread.step",
-   "offset": [
-    -400,
-    0,
-    0
-   ],
-   "name": "drive J3 (x -400)"
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_link_plus.step",
-   "offset": [
-    -400,
-    0,
-    0
-   ],
-   "name": "link C"
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\mockup_drive_spread_m23.step",
-   "offset": [
-    -600,
-    0,
-    0
-   ],
-   "name": "drive J4 (x -600)"
-  },
-  {
    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\gripper\\claw_on_wrist_spread.step",
    "offset": [
     -600,
@@ -342,113 +308,6 @@
   {
    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\servo_on_base.step",
    "name": "claw servo"
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\hall_on_link.step",
-   "name": "J2 Hall (link A)"
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\hall_on_link.step",
-   "name": "J3 Hall (link B)",
-   "offset": [
-    -200.0,
-    0,
-    0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\hall_on_link.step",
-   "name": "J4 Hall (link C)",
-   "offset": [
-    -400.0,
-    0,
-    0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\home_magnets_link.step",
-   "name": "J1 magnet (link A)",
-   "solids": [
-    0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\home_magnets_link.step",
-   "name": "J2 magnet (link B)",
-   "solids": [
-    1
-   ],
-   "offset": [
-    -200.0,
-    0,
-    0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\complete assembly\\mockups\\home_magnets_link.step",
-   "name": "J3 magnet (link C)",
-   "solids": [
-    1
-   ],
-   "offset": [
-    -400.0,
-    0,
-    0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_exploded_upright.step",
-   "name": "gearbox exploded",
-   "offset": [
-    380.0,
-    209.0,
-    0.0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_anim\\fixed.step",
-   "name": "gearbox anim: housing, ring pins, lid, motor",
-   "offset": [
-    260.0,
-    209.0,
-    0.0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_anim\\input.step",
-   "name": "gearbox anim: eccentric + motor shaft (motor speed)",
-   "offset": [
-    260.0,
-    209.0,
-    0.0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_anim\\disc1.step",
-   "name": "gearbox anim: disc 1 + its 6800",
-   "offset": [
-    260.0,
-    209.0,
-    0.0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_anim\\disc2.step",
-   "name": "gearbox anim: disc 2 + its 6800",
-   "offset": [
-    260.0,
-    209.0,
-    0.0
-   ]
-  },
-  {
-   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\gearbox_anim\\output.step",
-   "name": "gearbox anim: output (1/37 speed)",
-   "offset": [
-    260.0,
-    209.0,
-    0.0
-   ]
   },
   {
    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_bus_preview_cell.step",
@@ -1201,8 +1060,8 @@
     0,
     1
    ],
-   "min": -14,
-   "max": 180,
+   "min": 2.5,
+   "max": 147.3,
    "models": [
     "link A",
     "drive J2 (x -200)",
@@ -1211,7 +1070,8 @@
    ],
    "home": 135,
    "parent": "J0 swivel",
-   "note": "max 180 (2026-11-05): folded further back, link A meets the claw servo box on the column (9.5 mm clear at 180, touching past ~187)"
+   "note": "max 180 (2026-11-05): folded further back, link A meets the claw servo box on the column (9.5 mm clear at 180, touching past ~187)",
+   "limits_note": "2026-11-20 chain drive travel (gearbox session): J1 64 mm nut = 144.8 deg, mid-travel at 74.9 -> 2.5..147.3 (chess 7.6..142.2); J2/J3 48 mm = 108.6 deg, mid at -51.7 -> -106.0..+2.6 (chess -103.4..0)"
   },
   {
    "name": "J2 elbow",
@@ -1227,14 +1087,15 @@
    ],
    "parent": "J1 shoulder",
    "min": -104,
-   "max": 96,
+   "max": 4.6,
    "models": [
     "link B",
     "drive J3 (x -400)",
     "J3 Hall (link B)",
     "J2 magnet (link B)"
    ],
-   "home": -90
+   "home": -90,
+   "limits_note": "2026-11-20 chain drive nut travel (gearbox session): 48 mm = 108.6 deg, mid -49.7 -> -104.0..+4.6; chess uses -103.6..0 (viewer IK, every square / tray spot, 0..125 up)"
   },
   {
    "name": "J3",
@@ -1250,14 +1111,15 @@
    ],
    "parent": "J2 elbow",
    "min": -104,
-   "max": 104,
+   "max": 4.6,
    "models": [
     "link C",
     "drive J4 (x -600)",
     "J4 Hall (link C)",
     "J3 magnet (link C)"
    ],
-   "home": -90
+   "home": -90,
+   "limits_note": "2026-11-20 chain drive nut travel (gearbox session): 48 mm = 108.6 deg, mid -49.7 -> -104.0..+4.6; chess uses -103.6..0 (viewer IK, every square / tray spot, 0..125 up)"
   },
   {
    "name": "J4 wrist",
@@ -1365,42 +1227,120 @@
    0,
    30.6
   ],
-  "board_y": 232,
+  "board_y": 235.0,
   "grab": [
    "claw"
   ],
   "motion": {
    "why": "2026-11-05 (Mike: move as the motors really can, generous S-shaped speed-up / slow-down so nothing wobbles or skips). Joint output speeds deg/s and accelerations deg/s^2. A NEMA 17 keeps ~0.40 N.m at ~300 rpm (24 V, 2 A) = 48.6 deg/s through the 37:1 drive; loaded joints run well under that. Swivel: 4:1 bevel, limited by the arm's inertia (wobble), not torque. | 2026-11-05 (Mike: push the cruise rpm): tools/motor_speed.py - pull-out torque at 24 V vs the worst gravity load anywhere on the board, x1.5 margin, printed-cycloid input capped at 600 rpm until bench-tested: J2 80 deg/s (493 rpm), J3 / J4 95 (586 rpm), J1 45 (277 rpm: its margin at full reach is only x1.13 at ANY speed and the 60 mm motor's coil figures are estimated), swivel 90 (60 rpm at the motor; its ramps, not the motor, limit it). Accelerations unchanged. Measured on the seed-5 game: cruise alone buys ~0.1 min - the moves are short and J1's acceleration sets the pace.",
    "J0 swivel": {
-    "v": 90,
-    "a": 40,
-    "ratio": 4,
-    "mesh": 18
+    "v": 97.8,
+    "a": 110,
+    "ratio": 27.0,
+    "eff": 0.93,
+    "pullout": 0.3973,
+    "rotor": 9.1e-06,
+    "a_cap": 533.3,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J1 shoulder": {
-    "v": 45,
-    "a": 40,
-    "ratio": 37,
-    "mesh": 38
+    "v": 33.0,
+    "a": 168,
+    "ratio": 74.604,
+    "eff": 0.82,
+    "pullout": 0.4949,
+    "rotor": 1.496e-05,
+    "a_cap": 193.0,
+    "motor": "60 mm (73 N.cm, 2 A)"
    },
    "J2 elbow": {
-    "v": 80,
-    "a": 50,
-    "ratio": 37,
-    "mesh": 38
+    "v": 64.8,
+    "a": 267,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.4,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J3": {
-    "v": 95,
-    "a": 70,
-    "ratio": 37,
-    "mesh": 38
+    "v": 84.4,
+    "a": 361,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.2938,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J4 wrist": {
-    "v": 95,
-    "a": 90,
-    "ratio": 37,
-    "mesh": 38
-   }
+    "v": 285.7,
+    "a": 2742,
+    "ratio": 5.25,
+    "eff": 0.91,
+    "pullout": 0.1153,
+    "rotor": 9.38e-06,
+    "a_cap": 2742.9,
+    "motor": "23 mm pancake (15.5 N.cm)"
+   },
+   "dynamics": {
+    "why": "2026-11-07 Mike: 'speed up the acceleration ... takes forever to get up to speed'. tools/motor_speed.py --write. The viewer's planner times each move with the arm's own dynamics along its path: every joint's torque = sum of m (a - g) . dp/dq over the masses below (+ rotor J R^2 eff q''), kept under pullout x ratio x eff / margin at every sample of the move; a joint's acceleration is never held below its scalar a (today's) nor above a_cap (motor rev/s^2 cap). Masses kg: links as two points (their own m L^2/12), drives at the joints, claw half way down the tool, a king at the grip.",
+    "margin": 1.5,
+    "g": 9.81,
+    "masses": {
+     "link": 0.15,
+     "drive": 0.71,
+     "wrist_drive": 0.5,
+     "servo_on_b": 0.0,
+     "claw": 0.28,
+     "king": 0.0455
+    },
+    "base_i": 0.00349,
+    "bodies": [
+     {
+      "joint": 1,
+      "name": "J1 shoulder",
+      "m": 1.7384,
+      "at": [
+       75.5,
+       30.9
+      ],
+      "r": 59.9
+     },
+     {
+      "joint": 2,
+      "name": "J2 elbow",
+      "m": 1.6522,
+      "at": [
+       73.3,
+       29.2
+      ],
+      "r": 61.2
+     },
+     {
+      "joint": 3,
+      "name": "J3",
+      "m": 1.9781,
+      "at": [
+       95.1,
+       24.1
+      ],
+      "r": 75.3
+     },
+     {
+      "joint": 4,
+      "name": "J4 wrist",
+      "m": 0.3352,
+      "at": [
+       -5.6,
+       -53.1
+      ],
+      "r": 51.5
+     }
+    ],
+    "bodies_why": "2026-11-22 tools/arm_mass.py --write: every solid of the chain-drive arm at its own centre (main's parts + the chaindrive studio's screws, nuts, pulleys and chains; covers and cables ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side with the claw. 2026-11-29 (Mike: 'make sure it's capable of making that speed'): the chain drives' screws, nuts and chains counted once (main's joints carry them now; they were in twice, 7.1 kg) and J4's NEMA 17 x 23 counted (200 g): 5.70 kg as printed + a king."
+   },
+   "why_chain": "2026-11-22 (Mike: 'the correct expected accel and decel we can get out of that at speeds'): the chain-drive arm, tools/arm_mass.py --write then tools/motor_speed.py --write. Every part weighed (5.7 kg beyond the shoulder + a king); J1 74.6:1 (SFU1204 + 32T:60T), J2 / J3 39.8:1 (60T:60T), swivel 27:1; efficiency 0.82 ESTIMATED. 2026-11-23: J4 the herringbone planetary, 5.25:1 at ~0.91 (was the 37:1 cycloid at 0.65), the arm 5.5 kg. Each joint's cruise is the motor rpm that makes a typical move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its torque allows ~460. 2026-11-29 (Mike: 'make sure it's capable of making that speed' / 'fix their animation speeds'): rerun on the corrected weigh-in (arm_mass.py counted the chain drives' moving parts twice and missed J4's motor), 5.70 kg as printed + a king: J1 a 176 -> 168, J2 280 -> 267, cruise speeds unchanged. These assume RATED current (2 A on the 48 / 60 mm motors): at a TMC2209's ~1.4 A the shoulder holds its worst pose only x1.20 and the elbow x1.06 at a crawl."
   }
  },
  "moves": [
@@ -1411,12 +1351,12 @@
    "toSq": "a3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 10.0,
@@ -1436,12 +1376,12 @@
    "toSq": "b3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 10.0,
@@ -1460,12 +1400,12 @@
    "toSq": "c3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 10.0,
@@ -1483,12 +1423,12 @@
    "toSq": "d3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 10.0,
@@ -1507,12 +1447,12 @@
    "toSq": "e3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 10.0,
@@ -1531,12 +1471,12 @@
    "toSq": "f3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 10.0,
@@ -1555,12 +1495,12 @@
    "toSq": "g3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 10.0,
@@ -1579,12 +1519,12 @@
    "toSq": "h3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 10.0,
@@ -1603,12 +1543,12 @@
    "toSq": "h2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -1629,12 +1569,12 @@
    "toSq": "h7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 10.0,
@@ -1653,12 +1593,12 @@
    "toSq": "g2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -1679,12 +1619,12 @@
    "toSq": "g7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 10.0,
@@ -1703,12 +1643,12 @@
    "toSq": "f2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -1728,12 +1668,12 @@
    "toSq": "f7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 10.0,
@@ -1752,12 +1692,12 @@
    "toSq": "e2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -1778,12 +1718,12 @@
    "toSq": "e7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 10.0,
@@ -1801,12 +1741,12 @@
    "toSq": "d2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -1827,12 +1767,12 @@
    "toSq": "d7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 10.0,
@@ -1850,12 +1790,12 @@
    "toSq": "c2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -1876,12 +1816,12 @@
    "toSq": "c7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 10.0,
@@ -1900,12 +1840,12 @@
    "toSq": "b2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -1925,12 +1865,12 @@
    "toSq": "b7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 10.0,
@@ -1949,12 +1889,12 @@
    "toSq": "a2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -1975,12 +1915,12 @@
    "toSq": "a7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 10.0,
@@ -1999,12 +1939,12 @@
    "toSq": "a3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -2026,12 +1966,12 @@
    "toSq": "b3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -2054,12 +1994,12 @@
    "toSq": "c3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -2082,12 +2022,12 @@
    "toSq": "d3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -2110,12 +2050,12 @@
    "toSq": "e3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -2138,12 +2078,12 @@
    "toSq": "f3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -2166,12 +2106,12 @@
    "toSq": "g3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -2194,12 +2134,12 @@
    "toSq": "h3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -2222,12 +2162,12 @@
    "toSq": "h1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 73.5,
@@ -2251,12 +2191,12 @@
    "toSq": "h8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -2278,12 +2218,12 @@
    "toSq": "g1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 81.5,
@@ -2306,12 +2246,12 @@
    "toSq": "g8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -2333,12 +2273,12 @@
    "toSq": "f1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 88.5,
@@ -2361,12 +2301,12 @@
    "toSq": "f8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -2388,12 +2328,12 @@
    "toSq": "e1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 110.5,
@@ -2415,12 +2355,12 @@
    "toSq": "e8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -2441,12 +2381,12 @@
    "toSq": "d1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 98.5,
@@ -2469,12 +2409,12 @@
    "toSq": "d8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -2495,12 +2435,12 @@
    "toSq": "c1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 88.5,
@@ -2522,12 +2462,12 @@
    "toSq": "c8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -2549,12 +2489,12 @@
    "toSq": "b1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 81.5,
@@ -2577,12 +2517,12 @@
    "toSq": "b8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -2604,12 +2544,12 @@
    "toSq": "a1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 73.5,
@@ -2632,12 +2572,12 @@
    "toSq": "a8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -2659,12 +2599,12 @@
    "toSq": "a3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 10.0,
@@ -2684,12 +2624,12 @@
    "toSq": "b3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 10.0,
@@ -2708,12 +2648,12 @@
    "toSq": "c3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 10.0,
@@ -2731,12 +2671,12 @@
    "toSq": "d3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 10.0,
@@ -2755,12 +2695,12 @@
    "toSq": "e3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 10.0,
@@ -2779,12 +2719,12 @@
    "toSq": "f3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 10.0,
@@ -2803,12 +2743,12 @@
    "toSq": "g3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 10.0,
@@ -2827,12 +2767,12 @@
    "toSq": "h3",
    "from": [
     -512.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 10.0,
@@ -2851,12 +2791,12 @@
    "toSq": "h2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -2877,12 +2817,12 @@
    "toSq": "h7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 10.0,
@@ -2901,12 +2841,12 @@
    "toSq": "g2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -2927,12 +2867,12 @@
    "toSq": "g7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 10.0,
@@ -2951,12 +2891,12 @@
    "toSq": "f2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -2976,12 +2916,12 @@
    "toSq": "f7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 10.0,
@@ -3000,12 +2940,12 @@
    "toSq": "e2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -3026,12 +2966,12 @@
    "toSq": "e7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 10.0,
@@ -3049,12 +2989,12 @@
    "toSq": "d2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -3075,12 +3015,12 @@
    "toSq": "d7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 10.0,
@@ -3098,12 +3038,12 @@
    "toSq": "c2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -3124,12 +3064,12 @@
    "toSq": "c7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 10.0,
@@ -3148,12 +3088,12 @@
    "toSq": "b2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -3173,12 +3113,12 @@
    "toSq": "b7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 10.0,
@@ -3197,12 +3137,12 @@
    "toSq": "a2",
    "from": [
     -212.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -512.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -3223,12 +3163,12 @@
    "toSq": "a7",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -212.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 10.0,
@@ -3247,12 +3187,12 @@
    "toSq": "a3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -3274,12 +3214,12 @@
    "toSq": "b3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -3302,12 +3242,12 @@
    "toSq": "c3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -3330,12 +3270,12 @@
    "toSq": "d3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -3358,12 +3298,12 @@
    "toSq": "e3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -3386,12 +3326,12 @@
    "toSq": "f3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -3414,12 +3354,12 @@
    "toSq": "g3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -3442,12 +3382,12 @@
    "toSq": "h3",
    "from": [
     -572.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -3470,12 +3410,12 @@
    "toSq": "h1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 73.5,
@@ -3499,12 +3439,12 @@
    "toSq": "h8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "lift": 68.5,
@@ -3526,12 +3466,12 @@
    "toSq": "g1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 81.5,
@@ -3554,12 +3494,12 @@
    "toSq": "g8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "lift": 68.5,
@@ -3581,12 +3521,12 @@
    "toSq": "f1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 88.5,
@@ -3609,12 +3549,12 @@
    "toSq": "f8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "lift": 68.5,
@@ -3636,12 +3576,12 @@
    "toSq": "e1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 110.5,
@@ -3663,12 +3603,12 @@
    "toSq": "e8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     0.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     0.6
    ],
    "lift": 68.5,
@@ -3689,12 +3629,12 @@
    "toSq": "d1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 98.5,
@@ -3717,12 +3657,12 @@
    "toSq": "d8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     60.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     60.6
    ],
    "lift": 68.5,
@@ -3743,12 +3683,12 @@
    "toSq": "c1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 88.5,
@@ -3770,12 +3710,12 @@
    "toSq": "c8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     120.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     120.6
    ],
    "lift": 68.5,
@@ -3797,12 +3737,12 @@
    "toSq": "b1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 81.5,
@@ -3825,12 +3765,12 @@
    "toSq": "b8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     180.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     180.6
    ],
    "lift": 68.5,
@@ -3852,12 +3792,12 @@
    "toSq": "a1",
    "from": [
     -152.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -572.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 73.5,
@@ -3880,12 +3820,12 @@
    "toSq": "a8",
    "from": [
     -452.0,
-    232.0,
+    235.0,
     240.6
    ],
    "to": [
     -152.0,
-    232.0,
+    235.0,
     240.6
    ],
    "lift": 68.5,
@@ -4263,7 +4203,7 @@
    "part": "white rook a1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     240.6
    ],
    "yaw": 0.0
@@ -4272,7 +4212,7 @@
    "part": "white knight b1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     180.6
    ],
    "yaw": -90.0
@@ -4281,7 +4221,7 @@
    "part": "white bishop c1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     120.6
    ],
    "yaw": 0.0
@@ -4290,7 +4230,7 @@
    "part": "white queen d1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     60.6
    ],
    "yaw": 0.0
@@ -4299,7 +4239,7 @@
    "part": "white king e1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     0.6
    ],
    "yaw": 0.0
@@ -4308,7 +4248,7 @@
    "part": "white bishop f1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "yaw": 0.0
@@ -4317,7 +4257,7 @@
    "part": "white knight g1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "yaw": -90.0
@@ -4326,7 +4266,7 @@
    "part": "white rook h1",
    "at": [
     -572.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "yaw": 0.0
@@ -4335,7 +4275,7 @@
    "part": "white pawn a2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     240.6
    ],
    "yaw": 0.0
@@ -4344,7 +4284,7 @@
    "part": "white pawn b2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     180.6
    ],
    "yaw": 0.0
@@ -4353,7 +4293,7 @@
    "part": "white pawn c2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     120.6
    ],
    "yaw": 0.0
@@ -4362,7 +4302,7 @@
    "part": "white pawn d2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     60.6
    ],
    "yaw": 0.0
@@ -4371,7 +4311,7 @@
    "part": "white pawn e2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     0.6
    ],
    "yaw": 0.0
@@ -4380,7 +4320,7 @@
    "part": "white pawn f2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "yaw": 0.0
@@ -4389,7 +4329,7 @@
    "part": "white pawn g2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "yaw": 0.0
@@ -4398,7 +4338,7 @@
    "part": "white pawn h2",
    "at": [
     -512.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "yaw": 0.0
@@ -4406,9 +4346,9 @@
   {
    "part": "white queen spare",
    "at": [
-    28.0,
-    232.0,
-    325.6
+    -92.0,
+    235.0,
+    385.6
    ],
    "yaw": 0.0
   },
@@ -4416,7 +4356,7 @@
    "part": "black rook a8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     240.6
    ],
    "yaw": 0.0
@@ -4425,7 +4365,7 @@
    "part": "black knight b8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     180.6
    ],
    "yaw": 90.0
@@ -4434,7 +4374,7 @@
    "part": "black bishop c8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     120.6
    ],
    "yaw": 0.0
@@ -4443,7 +4383,7 @@
    "part": "black queen d8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     60.6
    ],
    "yaw": 0.0
@@ -4452,7 +4392,7 @@
    "part": "black king e8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     0.6
    ],
    "yaw": 0.0
@@ -4461,7 +4401,7 @@
    "part": "black bishop f8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "yaw": 0.0
@@ -4470,7 +4410,7 @@
    "part": "black knight g8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "yaw": 90.0
@@ -4479,7 +4419,7 @@
    "part": "black rook h8",
    "at": [
     -152.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "yaw": 0.0
@@ -4488,7 +4428,7 @@
    "part": "black pawn a7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     240.6
    ],
    "yaw": 0.0
@@ -4497,7 +4437,7 @@
    "part": "black pawn b7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     180.6
    ],
    "yaw": 0.0
@@ -4506,7 +4446,7 @@
    "part": "black pawn c7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     120.6
    ],
    "yaw": 0.0
@@ -4515,7 +4455,7 @@
    "part": "black pawn d7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     60.6
    ],
    "yaw": 0.0
@@ -4524,7 +4464,7 @@
    "part": "black pawn e7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     0.6
    ],
    "yaw": 0.0
@@ -4533,7 +4473,7 @@
    "part": "black pawn f7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     -59.4
    ],
    "yaw": 0.0
@@ -4542,7 +4482,7 @@
    "part": "black pawn g7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     -119.4
    ],
    "yaw": 0.0
@@ -4551,7 +4491,7 @@
    "part": "black pawn h7",
    "at": [
     -212.0,
-    232.0,
+    235.0,
     -179.4
    ],
    "yaw": 0.0
@@ -4559,9 +4499,9 @@
   {
    "part": "black queen spare",
    "at": [
-    28.0,
-    232.0,
-    -264.4
+    -92.0,
+    235.0,
+    -324.4
    ],
    "yaw": 0.0
   }
@@ -4580,12 +4520,12 @@
     "part": "white pawn e2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -4596,9 +4536,6 @@
     "toSq": "e4",
     "name": "1. e4  white pawn e2-e4",
     "ply": 1,
-    "info": "book",
-    "travel_over": [],
-    "leave": 64.0,
     "side": "white",
     "san": "1. e4",
     "msq": [
@@ -4608,26 +4545,29 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [],
+    "leave": 64.0
    },
    {
     "part": "black pawn c7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -4638,12 +4578,6 @@
     "toSq": "c5",
     "name": "1... c5  black pawn c7-c5",
     "ply": 2,
-    "info": "book",
-    "travel_over": [
-     "e4",
-     "c7"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "1... c5",
     "msq": [
@@ -4653,26 +4587,32 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "e4",
+     "c7"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white knight b1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 65.5,
@@ -4686,14 +4626,6 @@
     "toSq": "c3",
     "name": "2. Nc3  white knight b1-c3",
     "ply": 3,
-    "info": "book",
-    "travel_over": [
-     "c5",
-     "c2",
-     "b2",
-     "b1"
-    ],
-    "leave": 75.0,
     "side": "white",
     "san": "2. Nc3",
     "msq": [
@@ -4703,26 +4635,34 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "c5",
+     "c2",
+     "b2",
+     "b1"
+    ],
+    "leave": 75.0
    },
    {
     "part": "black knight b8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 65.5,
@@ -4735,14 +4675,6 @@
     "toSq": "c6",
     "name": "2... Nc6  black knight b8-c6",
     "ply": 4,
-    "info": "book",
-    "travel_over": [
-     "c3",
-     "c5",
-     "b7",
-     "b8"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "2... Nc6",
     "msq": [
@@ -4752,26 +4684,34 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "c3",
+     "c5",
+     "b7",
+     "b8"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn g2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -4782,15 +4722,6 @@
     "toSq": "g3",
     "name": "3. g3  white pawn g2-g3",
     "ply": 5,
-    "info": "book",
-    "travel_over": [
-     "c6",
-     "c5",
-     "e4",
-     "f2",
-     "g2"
-    ],
-    "leave": 37.0,
     "side": "white",
     "san": "3. g3",
     "msq": [
@@ -4800,26 +4731,35 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "c6",
+     "c5",
+     "e4",
+     "f2",
+     "g2"
+    ],
+    "leave": 37.0
    },
    {
     "part": "black pawn g7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -4830,12 +4770,6 @@
     "toSq": "g6",
     "name": "3... g6  black pawn g7-g6",
     "ply": 6,
-    "info": "book",
-    "travel_over": [
-     "g3",
-     "g7"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "3... g6",
     "msq": [
@@ -4845,26 +4779,32 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "g3",
+     "g7"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -512.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 70.0,
@@ -4878,14 +4818,6 @@
     "toSq": "g2",
     "name": "4. Bg2  white bishop f1-g2",
     "ply": 7,
-    "info": "book",
-    "travel_over": [
-     "g6",
-     "g3",
-     "f2",
-     "f1"
-    ],
-    "leave": 84.0,
     "side": "white",
     "san": "4. Bg2",
     "msq": [
@@ -4895,26 +4827,34 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -512.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "g6",
+     "g3",
+     "f2",
+     "f1"
+    ],
+    "leave": 84.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 23.0,
@@ -4927,15 +4867,6 @@
     "toSq": "g7",
     "name": "4... Bg7  black bishop f8-g7",
     "ply": 8,
-    "info": "book",
-    "travel_over": [
-     "g2",
-     "g3",
-     "g6",
-     "f7",
-     "f8"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "4... Bg7",
     "msq": [
@@ -4945,26 +4876,35 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "g2",
+     "g3",
+     "g6",
+     "f7",
+     "f8"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn d2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -4975,14 +4915,6 @@
     "toSq": "d3",
     "name": "5. d3  white pawn d2-d3",
     "ply": 9,
-    "info": "book",
-    "travel_over": [
-     "f7",
-     "g6",
-     "e4",
-     "d2"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "5. d3",
     "msq": [
@@ -4992,26 +4924,34 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "f7",
+     "g6",
+     "e4",
+     "d2"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black pawn d7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -5022,11 +4962,6 @@
     "toSq": "d6",
     "name": "5... d6  black pawn d7-d6",
     "ply": 10,
-    "info": "book",
-    "travel_over": [
-     "d7"
-    ],
-    "leave": 79.0,
     "side": "black",
     "san": "5... d6",
     "msq": [
@@ -5036,26 +4971,31 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "book",
+    "travel_over": [
+     "d7"
+    ],
+    "leave": 79.0
    },
    {
     "part": "white bishop c1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 29.0,
@@ -5068,16 +5008,6 @@
     "toSq": "f4",
     "name": "6. Bf4  white bishop c1-f4",
     "ply": 11,
-    "info": "micro-Max depth 4, +0.19, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d6",
-     "c5",
-     "d3",
-     "c3",
-     "c2"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "6. Bf4",
     "msq": [
@@ -5087,26 +5017,36 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.19, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d6",
+     "c5",
+     "d3",
+     "c3",
+     "c2"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black bishop c8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 24.0,
@@ -5120,15 +5060,6 @@
     "toSq": "e6",
     "name": "6... Be6  black bishop c8-e6",
     "ply": 12,
-    "info": "micro-Max depth 4, +0.19, 21121 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "f4",
-     "e4",
-     "d6",
-     "d8"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "6... Be6",
     "msq": [
@@ -5138,26 +5069,35 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.19, 21121 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "f4",
+     "e4",
+     "d6",
+     "d8"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white knight g1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 82.0,
@@ -5171,6 +5111,24 @@
     "toSq": "f3",
     "name": "7. Nf3  white knight g1-f3",
     "ply": 13,
+    "side": "white",
+    "san": "7. Nf3",
+    "msq": [
+     "g1",
+     "f3"
+    ],
+    "msq_at": [
+     [
+      -572.0,
+      235.0,
+      -119.4
+     ],
+     [
+      -452.0,
+      235.0,
+      -59.4
+     ]
+    ],
     "info": "micro-Max depth 4, +0.18, 6163 nodes, 8.8 s on the Mega",
     "think": 8.78,
     "travel_over": [
@@ -5182,36 +5140,18 @@
      "g2",
      "g1"
     ],
-    "leave": 96.0,
-    "side": "white",
-    "san": "7. Nf3",
-    "msq": [
-     "g1",
-     "f3"
-    ],
-    "msq_at": [
-     [
-      -572.0,
-      232.0,
-      -119.4
-     ],
-     [
-      -452.0,
-      232.0,
-      -59.4
-     ]
-    ]
+    "leave": 96.0
    },
    {
     "part": "black queen d8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 77.0,
@@ -5224,6 +5164,24 @@
     "toSq": "b6",
     "name": "7... Qb6  black queen d8-b6",
     "ply": 14,
+    "side": "black",
+    "san": "7... Qb6",
+    "msq": [
+     "d8",
+     "b6"
+    ],
+    "msq_at": [
+     [
+      -152.0,
+      235.0,
+      60.6
+     ],
+     [
+      -272.0,
+      235.0,
+      180.6
+     ]
+    ],
     "info": "micro-Max depth 3, +0.00, 4814 nodes, 6.9 s on the Mega",
     "think": 6.86,
     "travel_over": [
@@ -5234,36 +5192,18 @@
      "d6",
      "d8"
     ],
-    "leave": 92.0,
-    "side": "black",
-    "san": "7... Qb6",
-    "msq": [
-     "d8",
-     "b6"
-    ],
-    "msq_at": [
-     [
-      -152.0,
-      232.0,
-      60.6
-     ],
-     [
-      -272.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 92.0
    },
    {
     "part": "white queen d1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -5274,16 +5214,6 @@
     "toSq": "b1",
     "name": "8. Qb1  white queen d1-b1",
     "ply": 15,
-    "info": "micro-Max depth 4, +0.00, 19129 nodes, 27.2 s on the Mega",
-    "think": 27.25,
-    "travel_over": [
-     "b6",
-     "c5",
-     "c3",
-     "c2",
-     "d1"
-    ],
-    "leave": 108.0,
     "side": "white",
     "san": "8. Qb1",
     "msq": [
@@ -5293,26 +5223,36 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.00, 19129 nodes, 27.2 s on the Mega",
+    "think": 27.25,
+    "travel_over": [
+     "b6",
+     "c5",
+     "c3",
+     "c2",
+     "d1"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black king e8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -5323,6 +5263,24 @@
     "toSq": "c8",
     "name": "8... O-O-O  black king e8-c8 (1/2)",
     "ply": 16,
+    "side": "black",
+    "san": "8... O-O-O",
+    "msq": [
+     "e8",
+     "c8"
+    ],
+    "msq_at": [
+     [
+      -152.0,
+      235.0,
+      0.6
+     ],
+     [
+      -152.0,
+      235.0,
+      120.6
+     ]
+    ],
     "info": "micro-Max depth 3, +0.00, 5751 nodes, 8.1 s on the Mega",
     "think": 8.14,
     "travel_over": [
@@ -5335,36 +5293,18 @@
      "e7",
      "e8"
     ],
-    "leave": 71.0,
-    "side": "black",
-    "san": "8... O-O-O",
-    "msq": [
-     "e8",
-     "c8"
-    ],
-    "msq_at": [
-     [
-      -152.0,
-      232.0,
-      0.6
-     ],
-     [
-      -152.0,
-      232.0,
-      120.6
-     ]
-    ]
+    "leave": 71.0
    },
    {
     "part": "black rook a8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 110.5,
@@ -5378,11 +5318,6 @@
     "toSq": "d8",
     "name": "8... O-O-O  black rook a8-d8 (2/2)",
     "ply": 16,
-    "travel_over": [
-     "c8",
-     "a8"
-    ],
-    "leave": 71.0,
     "side": "black",
     "san": "8... O-O-O",
     "msq": [
@@ -5392,26 +5327,31 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "c8",
+     "a8"
+    ],
+    "leave": 71.0
    },
    {
     "part": "white king e1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -5422,15 +5362,6 @@
     "toSq": "g1",
     "name": "9. O-O  white king e1-g1 (1/2)",
     "ply": 17,
-    "info": "micro-Max depth 4, +0.26, 8077 nodes, 11.5 s on the Mega",
-    "think": 11.52,
-    "travel_over": [
-     "d8",
-     "d6",
-     "d3",
-     "e1"
-    ],
-    "leave": 71.0,
     "side": "white",
     "san": "9. O-O",
     "msq": [
@@ -5440,26 +5371,35 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.26, 8077 nodes, 11.5 s on the Mega",
+    "think": 11.52,
+    "travel_over": [
+     "d8",
+     "d6",
+     "d3",
+     "e1"
+    ],
+    "leave": 71.0
    },
    {
     "part": "white rook h1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 110.5,
@@ -5472,11 +5412,6 @@
     "toSq": "f1",
     "name": "9. O-O  white rook h1-f1 (2/2)",
     "ply": 17,
-    "travel_over": [
-     "g1",
-     "h1"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "9. O-O",
     "msq": [
@@ -5486,26 +5421,31 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "travel_over": [
+     "g1",
+     "h1"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black pawn h7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "lift": 10.0,
@@ -5516,6 +5456,24 @@
     "toSq": "h6",
     "name": "9... h6  black pawn h7-h6",
     "ply": 18,
+    "side": "black",
+    "san": "9... h6",
+    "msq": [
+     "h7",
+     "h6"
+    ],
+    "msq_at": [
+     [
+      -212.0,
+      235.0,
+      -179.4
+     ],
+     [
+      -272.0,
+      235.0,
+      -179.4
+     ]
+    ],
     "info": "micro-Max depth 4, +0.14, 18370 nodes, 26.2 s on the Mega",
     "think": 26.24,
     "travel_over": [
@@ -5527,36 +5485,18 @@
      "g3",
      "g6"
     ],
-    "leave": 76.0,
-    "side": "black",
-    "san": "9... h6",
-    "msq": [
-     "h7",
-     "h6"
-    ],
-    "msq_at": [
-     [
-      -212.0,
-      232.0,
-      -179.4
-     ],
-     [
-      -272.0,
-      232.0,
-      -179.4
-     ]
-    ]
+    "leave": 76.0
    },
    {
     "part": "white pawn a2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      240.6
     ],
     "lift": 10.0,
@@ -5567,6 +5507,24 @@
     "toSq": "a4",
     "name": "10. a4  white pawn a2-a4",
     "ply": 19,
+    "side": "white",
+    "san": "10. a4",
+    "msq": [
+     "a2",
+     "a4"
+    ],
+    "msq_at": [
+     [
+      -512.0,
+      235.0,
+      240.6
+     ],
+     [
+      -392.0,
+      235.0,
+      240.6
+     ]
+    ],
     "info": "micro-Max depth 4, -0.01, 9837 nodes, 14.0 s on the Mega",
     "think": 13.99,
     "travel_over": [
@@ -5579,36 +5537,18 @@
      "b2",
      "a2"
     ],
-    "leave": 96.0,
-    "side": "white",
-    "san": "10. a4",
-    "msq": [
-     "a2",
-     "a4"
-    ],
-    "msq_at": [
-     [
-      -512.0,
-      232.0,
-      240.6
-     ],
-     [
-      -392.0,
-      232.0,
-      240.6
-     ]
-    ]
+    "leave": 96.0
    },
    {
     "part": "black queen d8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -5619,12 +5559,6 @@
     "toSq": "b4",
     "name": "10... Qb4  black queen b6-b4",
     "ply": 20,
-    "info": "micro-Max depth 4, +0.24, 6186 nodes, 8.8 s on the Mega",
-    "think": 8.78,
-    "travel_over": [
-     "b6"
-    ],
-    "leave": 79.0,
     "side": "black",
     "san": "10... Qb4",
     "msq": [
@@ -5634,26 +5568,32 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.24, 6186 nodes, 8.8 s on the Mega",
+    "think": 8.78,
+    "travel_over": [
+     "b6"
+    ],
+    "leave": 79.0
    },
    {
     "part": "white knight b1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 65.5,
@@ -5666,12 +5606,6 @@
     "toSq": "d1",
     "name": "11. Nd1  white knight c3-d1",
     "ply": 21,
-    "info": "micro-Max depth 4, -0.12, 8324 nodes, 11.9 s on the Mega",
-    "think": 11.88,
-    "travel_over": [
-     "c3"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "11. Nd1",
     "msq": [
@@ -5681,26 +5615,32 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.12, 8324 nodes, 11.9 s on the Mega",
+    "think": 11.88,
+    "travel_over": [
+     "c3"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 19.0,
@@ -5713,16 +5653,6 @@
     "toSq": "f6",
     "name": "11... Bf6  black bishop g7-f6",
     "ply": 22,
-    "info": "micro-Max depth 4, +0.08, 6866 nodes, 9.8 s on the Mega",
-    "think": 9.78,
-    "travel_over": [
-     "d1",
-     "f3",
-     "e4",
-     "f4",
-     "g6"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "11... Bf6",
     "msq": [
@@ -5732,26 +5662,36 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.08, 6866 nodes, 9.8 s on the Mega",
+    "think": 9.78,
+    "travel_over": [
+     "d1",
+     "f3",
+     "e4",
+     "f4",
+     "g6"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -5762,16 +5702,6 @@
     "toSq": "c3",
     "name": "12. c3  white pawn c2-c3",
     "ply": 23,
-    "info": "micro-Max depth 4, +0.07, 6099 nodes, 8.7 s on the Mega",
-    "think": 8.69,
-    "travel_over": [
-     "f6",
-     "e6",
-     "e4",
-     "d3",
-     "c2"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "12. c3",
     "msq": [
@@ -5781,26 +5711,36 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.07, 6099 nodes, 8.7 s on the Mega",
+    "think": 8.69,
+    "travel_over": [
+     "f6",
+     "e6",
+     "e4",
+     "d3",
+     "c2"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black queen d8",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -5811,12 +5751,6 @@
     "toSq": "b6",
     "name": "12... Qb6  black queen b4-b6",
     "ply": 24,
-    "info": "micro-Max depth 4, -0.15, 21121 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "c3"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "12... Qb6",
     "msq": [
@@ -5826,26 +5760,32 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.15, 21121 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "c3"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white pawn h2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "lift": 10.0,
@@ -5856,6 +5796,24 @@
     "toSq": "h4",
     "name": "13. h4  white pawn h2-h4",
     "ply": 25,
+    "side": "white",
+    "san": "13. h4",
+    "msq": [
+     "h2",
+     "h4"
+    ],
+    "msq_at": [
+     [
+      -512.0,
+      235.0,
+      -179.4
+     ],
+     [
+      -392.0,
+      235.0,
+      -179.4
+     ]
+    ],
     "info": "micro-Max depth 4, +0.14, 8108 nodes, 11.5 s on the Mega",
     "think": 11.52,
     "travel_over": [
@@ -5869,36 +5827,18 @@
      "g2",
      "h2"
     ],
-    "leave": 81.0,
-    "side": "white",
-    "san": "13. h4",
-    "msq": [
-     "h2",
-     "h4"
-    ],
-    "msq_at": [
-     [
-      -512.0,
-      232.0,
-      -179.4
-     ],
-     [
-      -392.0,
-      232.0,
-      -179.4
-     ]
-    ]
+    "leave": 81.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 19.0,
@@ -5911,14 +5851,6 @@
     "toSq": "g7",
     "name": "13... Bg7  black bishop f6-g7",
     "ply": 26,
-    "info": "micro-Max depth 4, -0.08, 7206 nodes, 10.2 s on the Mega",
-    "think": 10.24,
-    "travel_over": [
-     "h4",
-     "g6",
-     "f6"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "13... Bg7",
     "msq": [
@@ -5928,26 +5860,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.08, 7206 nodes, 10.2 s on the Mega",
+    "think": 10.24,
+    "travel_over": [
+     "h4",
+     "g6",
+     "f6"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white knight b1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -5958,16 +5898,6 @@
     "toSq": "e3",
     "name": "14. Ne3  white knight d1-e3",
     "ply": 27,
-    "info": "micro-Max depth 4, -0.03, 5996 nodes, 8.5 s on the Mega",
-    "think": 8.5,
-    "travel_over": [
-     "g6",
-     "f4",
-     "e4",
-     "f3",
-     "d1"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "14. Ne3",
     "msq": [
@@ -5977,26 +5907,36 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.03, 5996 nodes, 8.5 s on the Mega",
+    "think": 8.5,
+    "travel_over": [
+     "g6",
+     "f4",
+     "e4",
+     "f3",
+     "d1"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black knight g8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 85.0,
@@ -6010,6 +5950,24 @@
     "toSq": "f6",
     "name": "14... Nf6  black knight g8-f6",
     "ply": 28,
+    "side": "black",
+    "san": "14... Nf6",
+    "msq": [
+     "g8",
+     "f6"
+    ],
+    "msq_at": [
+     [
+      -152.0,
+      235.0,
+      -119.4
+     ],
+     [
+      -272.0,
+      235.0,
+      -59.4
+     ]
+    ],
     "info": "micro-Max depth 4, +0.18, 21122 nodes, 30.1 s on the Mega",
     "think": 30.08,
     "travel_over": [
@@ -6022,36 +5980,18 @@
      "g7",
      "g8"
     ],
-    "leave": 86.0,
-    "side": "black",
-    "san": "14... Nf6",
-    "msq": [
-     "g8",
-     "f6"
-    ],
-    "msq_at": [
-     [
-      -152.0,
-      232.0,
-      -119.4
-     ],
-     [
-      -272.0,
-      232.0,
-      -59.4
-     ]
-    ]
+    "leave": 86.0
    },
    {
     "part": "white knight b1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 65.5,
@@ -6064,16 +6004,6 @@
     "toSq": "c4",
     "name": "15. Nc4  white knight e3-c4",
     "ply": 29,
-    "info": "micro-Max depth 4, -0.01, 17574 nodes, 25.1 s on the Mega",
-    "think": 25.05,
-    "travel_over": [
-     "f6",
-     "f4",
-     "e4",
-     "f3",
-     "e3"
-    ],
-    "leave": 79.0,
     "side": "white",
     "san": "15. Nc4",
     "msq": [
@@ -6083,26 +6013,36 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.01, 17574 nodes, 25.1 s on the Mega",
+    "think": 25.05,
+    "travel_over": [
+     "f6",
+     "f4",
+     "e4",
+     "f3",
+     "e3"
+    ],
+    "leave": 79.0
    },
    {
     "part": "black queen d8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      240.6
     ],
     "lift": 10.0,
@@ -6113,14 +6053,6 @@
     "toSq": "a6",
     "name": "15... Qa6  black queen b6-a6",
     "ply": 30,
-    "info": "micro-Max depth 4, -0.03, 21121 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "c4",
-     "c5",
-     "b6"
-    ],
-    "leave": 79.0,
     "side": "black",
     "san": "15... Qa6",
     "msq": [
@@ -6130,26 +6062,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       240.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.03, 21121 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "c4",
+     "c5",
+     "b6"
+    ],
+    "leave": 79.0
    },
    {
     "part": "white knight b1",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -512.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 65.5,
@@ -6163,14 +6103,6 @@
     "toSq": "d2",
     "name": "16. Ncd2  white knight c4-d2",
     "ply": 31,
-    "info": "micro-Max depth 4, -0.04, 11783 nodes, 16.8 s on the Mega",
-    "think": 16.82,
-    "travel_over": [
-     "a6",
-     "c5",
-     "c4"
-    ],
-    "leave": 75.0,
     "side": "white",
     "san": "16. Ncd2",
     "msq": [
@@ -6180,26 +6112,34 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -512.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.04, 11783 nodes, 16.8 s on the Mega",
+    "think": 16.82,
+    "travel_over": [
+     "a6",
+     "c5",
+     "c4"
+    ],
+    "leave": 75.0
    },
    {
     "part": "black knight g8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "lift": 65.5,
@@ -6212,16 +6152,6 @@
     "toSq": "h5",
     "name": "16... Nh5  black knight f6-h5",
     "ply": 32,
-    "info": "micro-Max depth 5, +0.08, 18332 nodes, 26.1 s on the Mega",
-    "think": 26.15,
-    "travel_over": [
-     "d2",
-     "d3",
-     "e4",
-     "f4",
-     "f6"
-    ],
-    "leave": 83.0,
     "side": "black",
     "san": "16... Nh5",
     "msq": [
@@ -6231,26 +6161,36 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       -179.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, +0.08, 18332 nodes, 26.1 s on the Mega",
+    "think": 26.15,
+    "travel_over": [
+     "d2",
+     "d3",
+     "e4",
+     "f4",
+     "f6"
+    ],
+    "leave": 83.0
    },
    {
     "part": "white bishop c1",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 71.0,
@@ -6263,13 +6203,6 @@
     "toSq": "e3",
     "name": "17. Be3  white bishop f4-e3",
     "ply": 33,
-    "info": "micro-Max depth 4, -0.18, 6875 nodes, 9.8 s on the Mega",
-    "think": 9.78,
-    "travel_over": [
-     "h5",
-     "f4"
-    ],
-    "leave": 78.0,
     "side": "white",
     "san": "17. Be3",
     "msq": [
@@ -6279,26 +6212,33 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.18, 6875 nodes, 9.8 s on the Mega",
+    "think": 9.78,
+    "travel_over": [
+     "h5",
+     "f4"
+    ],
+    "leave": 78.0
    },
    {
     "part": "black knight b8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 65.5,
@@ -6311,16 +6251,6 @@
     "toSq": "e5",
     "name": "17... Ne5  black knight c6-e5",
     "ply": 34,
-    "info": "micro-Max depth 4, +0.14, 15438 nodes, 22.0 s on the Mega",
-    "think": 22.03,
-    "travel_over": [
-     "e3",
-     "d3",
-     "e4",
-     "c5",
-     "c6"
-    ],
-    "leave": 76.0,
     "side": "black",
     "san": "17... Ne5",
     "msq": [
@@ -6330,26 +6260,36 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +0.14, 15438 nodes, 22.0 s on the Mega",
+    "think": 22.03,
+    "travel_over": [
+     "e3",
+     "d3",
+     "e4",
+     "c5",
+     "c6"
+    ],
+    "leave": 76.0
    },
    {
     "part": "white pawn d2",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -6360,15 +6300,6 @@
     "toSq": "d4",
     "name": "18. d4  white pawn d3-d4",
     "ply": 35,
-    "info": "micro-Max depth 3, -0.07, 6193 nodes, 8.8 s on the Mega",
-    "think": 8.78,
-    "travel_over": [
-     "e5",
-     "e4",
-     "e3",
-     "d3"
-    ],
-    "leave": 72.0,
     "side": "white",
     "san": "18. d4",
     "msq": [
@@ -6378,26 +6309,35 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -0.07, 6193 nodes, 8.8 s on the Mega",
+    "think": 8.78,
+    "travel_over": [
+     "e5",
+     "e4",
+     "e3",
+     "d3"
+    ],
+    "leave": 72.0
    },
    {
     "part": "black knight b8",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 65.5,
@@ -6411,14 +6351,6 @@
     "toSq": "d3",
     "name": "18... Nd3  black knight e5-d3",
     "ply": 36,
-    "info": "micro-Max depth 2, -0.04, 21123 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d4",
-     "e4",
-     "e5"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "18... Nd3",
     "msq": [
@@ -6428,26 +6360,34 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 2, -0.04, 21123 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d4",
+     "e4",
+     "e5"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn b2",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -6458,15 +6398,6 @@
     "toSq": "b4",
     "name": "19. b4  white pawn b2-b4",
     "ply": 37,
-    "info": "micro-Max depth 3, -0.03, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d3",
-     "d2",
-     "c3",
-     "b2"
-    ],
-    "leave": 10.0,
     "side": "white",
     "san": "19. b4",
     "msq": [
@@ -6476,29 +6407,38 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -0.03, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d3",
+     "d2",
+     "c3",
+     "b2"
+    ],
+    "leave": 10.0
    },
    {
     "part": "white pawn b2",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
-     -32.0,
-     232.0,
+     -92.0,
+     235.0,
      325.6
     ],
-    "lift": 97.5,
+    "lift": 98.5,
     "travel": 10.0,
     "over": [
      "a6",
@@ -6506,13 +6446,9 @@
     ],
     "what": "white pawn off to the tray",
     "fromSq": "b4",
-    "toSq": "white tray 2",
+    "toSq": "white tray 1",
     "name": "19... cxb4  white pawn off to the tray (1/2)",
     "ply": 38,
-    "info": "micro-Max depth 3, -0.03, 8953 nodes, 12.7 s on the Mega",
-    "think": 12.71,
-    "travel_over": [],
-    "leave": 66.0,
     "side": "black",
     "san": "19... cxb4",
     "msq": [
@@ -6522,26 +6458,30 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -0.03, 8953 nodes, 12.7 s on the Mega",
+    "think": 12.71,
+    "travel_over": [],
+    "leave": 66.0
    },
    {
     "part": "black pawn c7",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -6552,13 +6492,6 @@
     "toSq": "b4",
     "name": "19... cxb4  black pawn c5-b4 (2/2)",
     "ply": 38,
-    "travel_over": [
-     "white tray 2",
-     "a7",
-     "b7",
-     "c5"
-    ],
-    "leave": 10.0,
     "side": "black",
     "san": "19... cxb4",
     "msq": [
@@ -6568,26 +6501,33 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 1",
+     "a7",
+     "b7",
+     "c5"
+    ],
+    "leave": 10.0
    },
    {
     "part": "black pawn c7",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
-     -32.0,
-     232.0,
+     -92.0,
+     235.0,
      -264.4
     ],
     "lift": 88.5,
@@ -6595,19 +6535,15 @@
     "over": [
      "d6",
      "e6",
-     "e7",
      "f7",
+     "g7",
      "h8"
     ],
     "what": "black pawn off to the tray",
     "fromSq": "b4",
-    "toSq": "black tray 2",
+    "toSq": "black tray 1",
     "name": "20. cxb4  black pawn off to the tray (1/2)",
     "ply": 39,
-    "info": "micro-Max depth 4, -0.26, 11624 nodes, 16.5 s on the Mega",
-    "think": 16.55,
-    "travel_over": [],
-    "leave": 86.0,
     "side": "white",
     "san": "20. cxb4",
     "msq": [
@@ -6617,40 +6553,63 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -0.26, 11624 nodes, 16.5 s on the Mega",
+    "think": 16.55,
+    "travel_over": [],
+    "leave": 78.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
-    "travel": 86.0,
+    "travel": 78.0,
     "over": [],
     "what": "white pawn c3-b4",
     "fromSq": "c3",
     "toSq": "b4",
     "name": "20. cxb4  white pawn c3-b4 (2/2)",
     "ply": 39,
+    "side": "white",
+    "san": "20. cxb4",
+    "msq": [
+     "c3",
+     "b4"
+    ],
+    "msq_at": [
+     [
+      -452.0,
+      235.0,
+      120.6
+     ],
+     [
+      -392.0,
+      235.0,
+      180.6
+     ]
+    ],
     "travel_over": [
-     "black tray 2",
+     "black tray 1",
      "h8",
      "g7",
+     "g6",
      "f7",
      "e6",
      "e4",
@@ -6658,36 +6617,18 @@
      "d3",
      "c3"
     ],
-    "leave": 77.0,
-    "side": "white",
-    "san": "20. cxb4",
-    "msq": [
-     "c3",
-     "b4"
-    ],
-    "msq_at": [
-     [
-      -452.0,
-      232.0,
-      120.6
-     ],
-     [
-      -392.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 77.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 19.0,
@@ -6700,16 +6641,6 @@
     "toSq": "f6",
     "name": "20... Bf6  black bishop g7-f6",
     "ply": 40,
-    "info": "micro-Max depth 3, +0.09, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "b4",
-     "d6",
-     "e6",
-     "f7",
-     "g7"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "20... Bf6",
     "msq": [
@@ -6719,26 +6650,36 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, +0.09, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "b4",
+     "d6",
+     "e6",
+     "f7",
+     "g7"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -6749,15 +6690,6 @@
     "toSq": "b5",
     "name": "21. b5  white pawn b4-b5",
     "ply": 41,
-    "info": "micro-Max depth 4, +3.49, 9317 nodes, 13.3 s on the Mega",
-    "think": 13.26,
-    "travel_over": [
-     "f6",
-     "e6",
-     "d4",
-     "b4"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "21. b5",
     "msq": [
@@ -6767,26 +6699,35 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +3.49, 9317 nodes, 13.3 s on the Mega",
+    "think": 13.26,
+    "travel_over": [
+     "f6",
+     "e6",
+     "d4",
+     "b4"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black queen d8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -6797,13 +6738,6 @@
     "toSq": "b6",
     "name": "21... Qb6  black queen a6-b6",
     "ply": 42,
-    "info": "micro-Max depth 4, -3.50, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "b5",
-     "a6"
-    ],
-    "leave": 79.0,
     "side": "black",
     "san": "21... Qb6",
     "msq": [
@@ -6813,50 +6747,48 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -3.50, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "b5",
+     "a6"
+    ],
+    "leave": 79.0
    },
    {
     "part": "black knight b8",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -92.0,
-     232.0,
+     -152.0,
+     235.0,
      -264.4
     ],
-    "lift": 81.0,
+    "lift": 68.5,
     "travel": 79.0,
     "over": [
      "e3",
      "e4",
-     "f6",
      "g6",
-     "h8"
+     "h6"
     ],
     "what": "black knight off to the tray",
     "fromSq": "d3",
-    "toSq": "black tray 3",
+    "toSq": "black tray 2",
     "name": "22. Qxd3  black knight off to the tray (1/2)",
     "ply": 43,
-    "info": "micro-Max depth 4, +3.50, 10453 nodes, 14.9 s on the Mega",
-    "think": 14.9,
-    "travel_over": [
-     "b5",
-     "d4",
-     "d3"
-    ],
-    "leave": 93.0,
     "side": "white",
     "san": "22. Qxd3",
     "msq": [
@@ -6866,30 +6798,38 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +3.50, 10453 nodes, 14.9 s on the Mega",
+    "think": 14.9,
+    "travel_over": [
+     "b5",
+     "d4",
+     "d3"
+    ],
+    "leave": 94.0
    },
    {
     "part": "white queen d1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 72.0,
-    "travel": 93.0,
+    "travel": 94.0,
     "over": [
      "d2"
     ],
@@ -6898,18 +6838,6 @@
     "toSq": "d3",
     "name": "22. Qxd3  white queen b1-d3 (2/2)",
     "ply": 43,
-    "travel_over": [
-     "black tray 3",
-     "h8",
-     "g6",
-     "f6",
-     "e4",
-     "d4",
-     "e3",
-     "d2",
-     "b1"
-    ],
-    "leave": 94.0,
     "side": "white",
     "san": "22. Qxd3",
     "msq": [
@@ -6919,26 +6847,37 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 2",
+     "h6",
+     "g6",
+     "f6",
+     "e4",
+     "e3",
+     "d2",
+     "b1"
+    ],
+    "leave": 94.0
    },
    {
     "part": "black queen d8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -6949,14 +6888,6 @@
     "toSq": "c7",
     "name": "22... Qc7  black queen b6-c7",
     "ply": 44,
-    "info": "micro-Max depth 3, -3.50, 21123 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d3",
-     "d4",
-     "b5"
-    ],
-    "leave": 96.0,
     "side": "black",
     "san": "22... Qc7",
     "msq": [
@@ -6966,26 +6897,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -3.50, 21123 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d3",
+     "d4",
+     "b5"
+    ],
+    "leave": 96.0
    },
    {
     "part": "white rook a1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -6996,13 +6935,6 @@
     "toSq": "c1",
     "name": "23. Rac1  white rook a1-c1",
     "ply": 45,
-    "info": "micro-Max depth 4, +7.55, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "c7",
-     "b5"
-    ],
-    "leave": 71.0,
     "side": "white",
     "san": "23. Rac1",
     "msq": [
@@ -7012,26 +6944,33 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +7.55, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "c7",
+     "b5"
+    ],
+    "leave": 71.0
    },
    {
     "part": "black rook a8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -7042,16 +6981,6 @@
     "toSq": "d7",
     "name": "23... Rd7  black rook d8-d7",
     "ply": 46,
-    "info": "micro-Max depth 4, -9.00, 15877 nodes, 22.7 s on the Mega",
-    "think": 22.67,
-    "travel_over": [
-     "d3",
-     "d4",
-     "d6",
-     "c7",
-     "d8"
-    ],
-    "leave": 96.0,
     "side": "black",
     "san": "23... Rd7",
     "msq": [
@@ -7061,26 +6990,36 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -9.00, 15877 nodes, 22.7 s on the Mega",
+    "think": 22.67,
+    "travel_over": [
+     "d3",
+     "d4",
+     "d6",
+     "c7",
+     "d8"
+    ],
+    "leave": 96.0
    },
    {
     "part": "black queen d8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
-     -152.0,
-     232.0,
+     -212.0,
+     235.0,
      -264.4
     ],
     "lift": 73.5,
@@ -7088,21 +7027,13 @@
     "over": [
      "d7",
      "e7",
-     "f7",
-     "h8"
+     "f7"
     ],
     "what": "black queen off to the tray",
     "fromSq": "c7",
-    "toSq": "black tray 4",
+    "toSq": "black tray 3",
     "name": "24. Rxc7+  black queen off to the tray (1/2)",
     "ply": 47,
-    "info": "micro-Max depth 4, +9.00, 21123 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d7",
-     "c7"
-    ],
-    "leave": 94.0,
     "side": "white",
     "san": "24. Rxc7+",
     "msq": [
@@ -7112,26 +7043,33 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +9.00, 21123 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d7",
+     "c7"
+    ],
+    "leave": 94.0
    },
    {
     "part": "white rook a1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -7142,18 +7080,6 @@
     "toSq": "c7",
     "name": "24. Rxc7+  white rook c1-c7 (2/2)",
     "ply": 47,
-    "travel_over": [
-     "black tray 4",
-     "h6",
-     "g6",
-     "e4",
-     "f3",
-     "e3",
-     "d3",
-     "d2",
-     "c1"
-    ],
-    "leave": 10.0,
     "side": "white",
     "san": "24. Rxc7+",
     "msq": [
@@ -7163,42 +7089,52 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 3",
+     "h6",
+     "h5",
+     "g6",
+     "f3",
+     "e4",
+     "e3",
+     "d3",
+     "d2",
+     "c1"
+    ],
+    "leave": 10.0
    },
    {
     "part": "white rook a1",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
-     -92.0,
-     232.0,
+     -152.0,
+     235.0,
      325.6
     ],
-    "lift": 37.0,
+    "lift": 68.5,
     "travel": 10.0,
     "over": [
-     "b7"
+     "b7",
+     "a7"
     ],
     "what": "white rook off to the tray",
     "fromSq": "c7",
-    "toSq": "white tray 3",
+    "toSq": "white tray 2",
     "name": "24... Rxc7  white rook off to the tray (1/2)",
     "ply": 48,
-    "info": "micro-Max depth 4, -9.00, 10245 nodes, 14.6 s on the Mega",
-    "think": 14.63,
-    "travel_over": [],
-    "leave": 108.0,
     "side": "black",
     "san": "24... Rxc7",
     "msq": [
@@ -7208,43 +7144,40 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -9.00, 10245 nodes, 14.6 s on the Mega",
+    "think": 14.63,
+    "travel_over": [],
+    "leave": 104.0
    },
    {
     "part": "black rook a8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
-    "travel": 108.0,
+    "travel": 104.0,
     "over": [],
     "what": "black rook d7-c7",
     "fromSq": "d7",
     "toSq": "c7",
     "name": "24... Rxc7  black rook d7-c7 (2/2)",
     "ply": 48,
-    "travel_over": [
-     "white tray 3",
-     "b7",
-     "c8",
-     "d7"
-    ],
-    "leave": 71.0,
     "side": "black",
     "san": "24... Rxc7",
     "msq": [
@@ -7254,26 +7187,34 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 2",
+     "a7",
+     "b7",
+     "c8",
+     "d7"
+    ],
+    "leave": 71.0
    },
    {
     "part": "white queen d1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      240.6
     ],
     "lift": 10.0,
@@ -7284,14 +7225,6 @@
     "toSq": "a3",
     "name": "25. Qa3  white queen d3-a3",
     "ply": 49,
-    "info": "micro-Max depth 4, +9.00, 8074 nodes, 11.5 s on the Mega",
-    "think": 11.52,
-    "travel_over": [
-     "c7",
-     "d4",
-     "d3"
-    ],
-    "leave": 93.0,
     "side": "white",
     "san": "25. Qa3",
     "msq": [
@@ -7301,26 +7234,34 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       240.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +9.00, 8074 nodes, 11.5 s on the Mega",
+    "think": 11.52,
+    "travel_over": [
+     "c7",
+     "d4",
+     "d3"
+    ],
+    "leave": 93.0
    },
    {
     "part": "black rook h8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "lift": 10.0,
@@ -7331,6 +7272,24 @@
     "toSq": "h7",
     "name": "25... Rh7  black rook h8-h7",
     "ply": 50,
+    "side": "black",
+    "san": "25... Rh7",
+    "msq": [
+     "h8",
+     "h7"
+    ],
+    "msq_at": [
+     [
+      -152.0,
+      235.0,
+      -179.4
+     ],
+     [
+      -212.0,
+      235.0,
+      -179.4
+     ]
+    ],
     "info": "micro-Max depth 3, -9.00, 5857 nodes, 8.3 s on the Mega",
     "think": 8.32,
     "travel_over": [
@@ -7342,36 +7301,18 @@
      "f7",
      "h8"
     ],
-    "leave": 86.0,
-    "side": "black",
-    "san": "25... Rh7",
-    "msq": [
-     "h8",
-     "h7"
-    ],
-    "msq_at": [
-     [
-      -152.0,
-      232.0,
-      -179.4
-     ],
-     [
-      -212.0,
-      232.0,
-      -179.4
-     ]
-    ]
+    "leave": 86.0
    },
    {
     "part": "white rook h1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -7382,6 +7323,24 @@
     "toSq": "c1",
     "name": "26. Rc1  white rook f1-c1",
     "ply": 51,
+    "side": "white",
+    "san": "26. Rc1",
+    "msq": [
+     "f1",
+     "c1"
+    ],
+    "msq_at": [
+     [
+      -572.0,
+      235.0,
+      -59.4
+     ],
+     [
+      -572.0,
+      235.0,
+      120.6
+     ]
+    ],
     "info": "micro-Max depth 4, +9.16, 11584 nodes, 16.5 s on the Mega",
     "think": 16.55,
     "travel_over": [
@@ -7396,52 +7355,31 @@
      "g1",
      "f1"
     ],
-    "leave": 10.0,
-    "side": "white",
-    "san": "26. Rc1",
-    "msq": [
-     "f1",
-     "c1"
-    ],
-    "msq_at": [
-     [
-      -572.0,
-      232.0,
-      -59.4
-     ],
-     [
-      -572.0,
-      232.0,
-      120.6
-     ]
-    ]
+    "leave": 10.0
    },
    {
     "part": "white rook h1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
-     -152.0,
-     232.0,
+     -212.0,
+     235.0,
      325.6
     ],
-    "lift": 65.0,
+    "lift": 68.5,
     "travel": 10.0,
     "over": [
+     "a3",
      "a4"
     ],
     "what": "white rook off to the tray",
     "fromSq": "c1",
-    "toSq": "white tray 4",
+    "toSq": "white tray 3",
     "name": "26... Rxc1+  white rook off to the tray (1/2)",
     "ply": 52,
-    "info": "micro-Max depth 3, -9.18, 5609 nodes, 8.0 s on the Mega",
-    "think": 7.95,
-    "travel_over": [],
-    "leave": 71.0,
     "side": "black",
     "san": "26... Rxc1+",
     "msq": [
@@ -7451,26 +7389,30 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -9.18, 5609 nodes, 8.0 s on the Mega",
+    "think": 7.95,
+    "travel_over": [],
+    "leave": 71.0
    },
    {
     "part": "black rook a8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -7481,13 +7423,6 @@
     "toSq": "c1",
     "name": "26... Rxc1+  black rook c7-c1 (2/2)",
     "ply": 52,
-    "travel_over": [
-     "white tray 4",
-     "a7",
-     "b7",
-     "c7"
-    ],
-    "leave": 10.0,
     "side": "black",
     "san": "26... Rxc1+",
     "msq": [
@@ -7497,26 +7432,32 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 3",
+     "a7",
+     "b7"
+    ],
+    "leave": 10.0
    },
    {
     "part": "black rook a8",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
-     -212.0,
-     232.0,
+     -272.0,
+     235.0,
      -264.4
     ],
     "lift": 88.5,
@@ -7525,18 +7466,13 @@
      "d2",
      "e3",
      "f3",
-     "h5",
-     "h6"
+     "h5"
     ],
     "what": "black rook off to the tray",
     "fromSq": "c1",
-    "toSq": "black tray 5",
+    "toSq": "black tray 4",
     "name": "27. Qxc1+  black rook off to the tray (1/2)",
     "ply": 53,
-    "info": "micro-Max depth 2, +9.18, 21121 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [],
-    "leave": 94.0,
     "side": "white",
     "san": "27. Qxc1+",
     "msq": [
@@ -7546,47 +7482,40 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 2, +9.18, 21121 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [],
+    "leave": 96.0
    },
    {
     "part": "white queen d1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
-    "travel": 94.0,
+    "travel": 96.0,
     "over": [],
     "what": "white queen a3-c1",
     "fromSq": "a3",
     "toSq": "c1",
     "name": "27. Qxc1+  white queen a3-c1 (2/2)",
     "ply": 53,
-    "travel_over": [
-     "black tray 5",
-     "h7",
-     "h6",
-     "g6",
-     "f6",
-     "e4",
-     "d4",
-     "a3"
-    ],
-    "leave": 97.0,
     "side": "white",
     "san": "27. Qxc1+",
     "msq": [
@@ -7596,26 +7525,36 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 4",
+     "h6",
+     "h5",
+     "g6",
+     "e4",
+     "d4",
+     "a3"
+    ],
+    "leave": 97.0
    },
    {
     "part": "black king e8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -7626,13 +7565,6 @@
     "toSq": "d7",
     "name": "27... Kd7  black king c8-d7",
     "ply": 54,
-    "info": "micro-Max depth 2, -9.19, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "c1",
-     "c8"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "27... Kd7",
     "msq": [
@@ -7642,26 +7574,33 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 2, -9.19, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "c1",
+     "c8"
+    ],
+    "leave": 108.0
    },
    {
     "part": "white pawn d2",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -7672,13 +7611,6 @@
     "toSq": "d5",
     "name": "28. d5  white pawn d4-d5",
     "ply": 55,
-    "info": "micro-Max depth 3, +9.68, 13718 nodes, 19.6 s on the Mega",
-    "think": 19.57,
-    "travel_over": [
-     "d7",
-     "d6"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "28. d5",
     "msq": [
@@ -7688,26 +7620,33 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, +9.68, 13718 nodes, 19.6 s on the Mega",
+    "think": 19.57,
+    "travel_over": [
+     "d7",
+     "d6"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black bishop c8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -7718,14 +7657,6 @@
     "toSq": "g4",
     "name": "28... Bg4  black bishop e6-g4",
     "ply": 56,
-    "info": "micro-Max depth 4, -9.76, 5681 nodes, 8.0 s on the Mega",
-    "think": 8.04,
-    "travel_over": [
-     "d5",
-     "d6",
-     "e6"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "28... Bg4",
     "msq": [
@@ -7735,44 +7666,70 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -9.76, 5681 nodes, 8.0 s on the Mega",
+    "think": 8.04,
+    "travel_over": [
+     "d5",
+     "d6",
+     "e6"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black pawn a7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
-     -272.0,
-     232.0,
+     -332.0,
+     235.0,
      -264.4
     ],
-    "lift": 110.5,
+    "lift": 88.5,
     "travel": 86.0,
     "over": [
      "b7",
      "d7",
-     "e7",
-     "f7",
+     "d6",
      "f6",
      "g6",
-     "h6"
+     "h6",
+     "h5"
     ],
     "what": "black pawn off to the tray",
     "fromSq": "a7",
-    "toSq": "black tray 6",
+    "toSq": "black tray 5",
     "name": "29. Bxa7  black pawn off to the tray (1/2)",
     "ply": 57,
+    "side": "white",
+    "san": "29. Bxa7",
+    "msq": [
+     "e3",
+     "a7"
+    ],
+    "msq_at": [
+     [
+      -452.0,
+      235.0,
+      0.6
+     ],
+     [
+      -212.0,
+      235.0,
+      240.6
+     ]
+    ],
     "info": "micro-Max depth 4, +10.30, 12106 nodes, 17.3 s on the Mega",
     "think": 17.28,
     "travel_over": [
@@ -7783,36 +7740,18 @@
      "b7",
      "a7"
     ],
-    "leave": 86.0,
-    "side": "white",
-    "san": "29. Bxa7",
-    "msq": [
-     "e3",
-     "a7"
-    ],
-    "msq_at": [
-     [
-      -452.0,
-      232.0,
-      0.6
-     ],
-     [
-      -212.0,
-      232.0,
-      240.6
-     ]
-    ]
+    "leave": 86.0
    },
    {
     "part": "white bishop c1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      240.6
     ],
     "lift": 24.0,
@@ -7826,16 +7765,6 @@
     "toSq": "a7",
     "name": "29. Bxa7  white bishop e3-a7 (2/2)",
     "ply": 57,
-    "travel_over": [
-     "black tray 6",
-     "h6",
-     "h5",
-     "g4",
-     "f3",
-     "e4",
-     "e3"
-    ],
-    "leave": 79.0,
     "side": "white",
     "san": "29. Bxa7",
     "msq": [
@@ -7845,51 +7774,49 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       240.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 5",
+     "h5",
+     "h4",
+     "g4",
+     "f3",
+     "e4",
+     "e3"
+    ],
+    "leave": 79.0
    },
    {
     "part": "white knight g1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
-     -212.0,
-     232.0,
+     -272.0,
+     235.0,
      325.6
     ],
     "lift": 68.5,
     "travel": 79.0,
     "over": [
      "e4",
-     "d5",
-     "b5",
-     "a7"
+     "b5"
     ],
     "what": "white knight off to the tray",
     "fromSq": "f3",
-    "toSq": "white tray 5",
+    "toSq": "white tray 4",
     "name": "29... Bxf3  white knight off to the tray (1/2)",
     "ply": 58,
-    "info": "micro-Max depth 3, -10.58, 8254 nodes, 11.7 s on the Mega",
-    "think": 11.7,
-    "travel_over": [
-     "a7",
-     "b7",
-     "d5",
-     "e4",
-     "f3"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "29... Bxf3",
     "msq": [
@@ -7899,26 +7826,36 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 3, -10.58, 8254 nodes, 11.7 s on the Mega",
+    "think": 11.7,
+    "travel_over": [
+     "a7",
+     "b7",
+     "d5",
+     "e4",
+     "f3"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black bishop c8",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 16.0,
@@ -7931,16 +7868,6 @@
     "toSq": "f3",
     "name": "29... Bxf3  black bishop g4-f3 (2/2)",
     "ply": 58,
-    "travel_over": [
-     "white tray 5",
-     "a7",
-     "b7",
-     "d6",
-     "d5",
-     "e4",
-     "g4"
-    ],
-    "leave": 10.0,
     "side": "black",
     "san": "29... Bxf3",
     "msq": [
@@ -7950,44 +7877,47 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 4",
+     "b5",
+     "d5",
+     "e4",
+     "g4"
+    ],
+    "leave": 10.0
    },
    {
     "part": "black bishop c8",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
-     -332.0,
-     232.0,
+     -392.0,
+     235.0,
      -264.4
     ],
-    "lift": 71.0,
+    "lift": 68.5,
     "travel": 10.0,
     "over": [
      "g3",
-     "h4",
-     "h5"
+     "h4"
     ],
     "what": "black bishop off to the tray",
     "fromSq": "f3",
-    "toSq": "black tray 7",
+    "toSq": "black tray 6",
     "name": "30. Bxf3  black bishop off to the tray (1/2)",
     "ply": 59,
-    "info": "micro-Max depth 5, +11.41, 11654 nodes, 16.6 s on the Mega",
-    "think": 16.64,
-    "travel_over": [],
-    "leave": 86.0,
     "side": "white",
     "san": "30. Bxf3",
     "msq": [
@@ -7997,26 +7927,30 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, +11.41, 11654 nodes, 16.6 s on the Mega",
+    "think": 16.64,
+    "travel_over": [],
+    "leave": 86.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 24.0,
@@ -8029,13 +7963,6 @@
     "toSq": "f3",
     "name": "30. Bxf3  white bishop g2-f3 (2/2)",
     "ply": 59,
-    "travel_over": [
-     "black tray 7",
-     "h4",
-     "g3",
-     "g2"
-    ],
-    "leave": 75.0,
     "side": "white",
     "san": "30. Bxf3",
     "msq": [
@@ -8045,26 +7972,33 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -452.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 6",
+     "h4",
+     "g3",
+     "g2"
+    ],
+    "leave": 75.0
    },
    {
     "part": "black pawn e7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -8075,14 +8009,6 @@
     "toSq": "e6",
     "name": "30... e6  black pawn e7-e6",
     "ply": 60,
-    "info": "micro-Max depth 5, -11.26, 15338 nodes, 21.9 s on the Mega",
-    "think": 21.85,
-    "travel_over": [
-     "e4",
-     "f6",
-     "e7"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "30... e6",
     "msq": [
@@ -8092,26 +8018,34 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, -11.26, 15338 nodes, 21.9 s on the Mega",
+    "think": 21.85,
+    "travel_over": [
+     "e4",
+     "f6",
+     "e7"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -8122,15 +8056,6 @@
     "toSq": "b6",
     "name": "31. b6  white pawn b5-b6",
     "ply": 61,
-    "info": "micro-Max depth 4, +11.26, 5244 nodes, 7.4 s on the Mega",
-    "think": 7.41,
-    "travel_over": [
-     "e6",
-     "d6",
-     "d5",
-     "b5"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "31. b6",
     "msq": [
@@ -8140,46 +8065,45 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +11.26, 5244 nodes, 7.4 s on the Mega",
+    "think": 7.41,
+    "travel_over": [
+     "e6",
+     "d6",
+     "d5",
+     "b5"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn d2",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -272.0,
-     232.0,
+     -332.0,
+     235.0,
      325.6
     ],
-    "lift": 65.0,
+    "lift": 10.0,
     "travel": 66.0,
-    "over": [
-     "b6"
-    ],
+    "over": [],
     "what": "white pawn off to the tray",
     "fromSq": "d5",
-    "toSq": "white tray 6",
+    "toSq": "white tray 5",
     "name": "31... exd5  white pawn off to the tray (1/2)",
     "ply": 62,
-    "info": "micro-Max depth 4, -11.47, 9687 nodes, 13.8 s on the Mega",
-    "think": 13.8,
-    "travel_over": [
-     "b6",
-     "d6",
-     "d5"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "31... exd5",
     "msq": [
@@ -8189,26 +8113,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -11.47, 9687 nodes, 13.8 s on the Mega",
+    "think": 13.8,
+    "travel_over": [
+     "b6",
+     "d6",
+     "d5"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black pawn e7",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -8219,13 +8151,6 @@
     "toSq": "d5",
     "name": "31... exd5  black pawn e6-d5 (2/2)",
     "ply": 62,
-    "travel_over": [
-     "white tray 6",
-     "b6",
-     "d6",
-     "e6"
-    ],
-    "leave": 76.0,
     "side": "black",
     "san": "31... exd5",
     "msq": [
@@ -8235,26 +8160,33 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 5",
+     "b6",
+     "d6",
+     "e6"
+    ],
+    "leave": 76.0
    },
    {
     "part": "white queen d1",
     "from": [
      -572.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -8265,14 +8197,6 @@
     "toSq": "c7",
     "name": "32. Qc7+  white queen c1-c7",
     "ply": 63,
-    "info": "micro-Max depth 4, +12.65, 21121 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d5",
-     "d2",
-     "c1"
-    ],
-    "leave": 96.0,
     "side": "white",
     "san": "32. Qc7+",
     "msq": [
@@ -8282,26 +8206,34 @@
     "msq_at": [
      [
       -572.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +12.65, 21121 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d5",
+     "d2",
+     "c1"
+    ],
+    "leave": 96.0
    },
    {
     "part": "black king e8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -8312,13 +8244,6 @@
     "toSq": "e8",
     "name": "32... Ke8  black king d7-e8",
     "ply": 64,
-    "info": "micro-Max depth 4, -12.66, 11791 nodes, 16.8 s on the Mega",
-    "think": 16.82,
-    "travel_over": [
-     "c7",
-     "d7"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "32... Ke8",
     "msq": [
@@ -8328,94 +8253,91 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -12.66, 11791 nodes, 16.8 s on the Mega",
+    "think": 16.82,
+    "travel_over": [
+     "c7",
+     "d7"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black pawn d7",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -392.0,
-     232.0,
+     -452.0,
+     235.0,
      -264.4
     ],
-    "lift": 78.5,
+    "lift": 68.5,
     "travel": 108.0,
     "over": [
-     "f6",
-     "h5",
      "h4"
     ],
     "what": "black pawn off to the tray",
     "fromSq": "d6",
-    "toSq": "black tray 8",
+    "toSq": "black tray 7",
     "name": "33. Qxd6  black pawn off to the tray (1/2)",
     "ply": 65,
+    "side": "white",
+    "san": "33. Qxd6",
+    "msq": [
+     "c7",
+     "d6"
+    ],
+    "msq_at": [
+     [
+      -212.0,
+      235.0,
+      120.6
+     ],
+     [
+      -272.0,
+      235.0,
+      60.6
+     ]
+    ],
     "info": "micro-Max depth 4, +12.32, 7678 nodes, 10.9 s on the Mega",
     "think": 10.88,
     "travel_over": [
      "e8",
      "d6"
     ],
-    "leave": 86.0,
-    "side": "white",
-    "san": "33. Qxd6",
-    "msq": [
-     "c7",
-     "d6"
-    ],
-    "msq_at": [
-     [
-      -212.0,
-      232.0,
-      120.6
-     ],
-     [
-      -272.0,
-      232.0,
-      60.6
-     ]
-    ]
+    "leave": 66.0
    },
    {
     "part": "white queen d1",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
-    "travel": 86.0,
+    "travel": 66.0,
     "over": [],
     "what": "white queen c7-d6",
     "fromSq": "c7",
     "toSq": "d6",
     "name": "33. Qxd6  white queen c7-d6 (2/2)",
     "ply": 65,
-    "travel_over": [
-     "black tray 8",
-     "h4",
-     "h5",
-     "f6",
-     "c7"
-    ],
-    "leave": 94.0,
     "side": "white",
     "san": "33. Qxd6",
     "msq": [
@@ -8425,26 +8347,33 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 7",
+     "h4",
+     "f6",
+     "c7"
+    ],
+    "leave": 94.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -8455,13 +8384,6 @@
     "toSq": "e7",
     "name": "33... Be7  black bishop f6-e7",
     "ply": 66,
-    "info": "micro-Max depth 4, -12.49, 5884 nodes, 8.3 s on the Mega",
-    "think": 8.32,
-    "travel_over": [
-     "d6",
-     "f6"
-    ],
-    "leave": 95.0,
     "side": "black",
     "san": "33... Be7",
     "msq": [
@@ -8471,26 +8393,33 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -12.49, 5884 nodes, 8.3 s on the Mega",
+    "think": 8.32,
+    "travel_over": [
+     "d6",
+     "f6"
+    ],
+    "leave": 95.0
    },
    {
     "part": "white queen d1",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -8501,13 +8430,6 @@
     "toSq": "b8",
     "name": "34. Qb8+  white queen d6-b8",
     "ply": 67,
-    "info": "micro-Max depth 4, +12.49, 5042 nodes, 7.1 s on the Mega",
-    "think": 7.13,
-    "travel_over": [
-     "e7",
-     "d6"
-    ],
-    "leave": 96.0,
     "side": "white",
     "san": "34. Qb8+",
     "msq": [
@@ -8517,26 +8439,33 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +12.49, 5042 nodes, 7.1 s on the Mega",
+    "think": 7.13,
+    "travel_over": [
+     "e7",
+     "d6"
+    ],
+    "leave": 96.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -8547,13 +8476,6 @@
     "toSq": "d8",
     "name": "34... Bd8  black bishop e7-d8",
     "ply": 68,
-    "info": "micro-Max depth 4, -13.14, 7011 nodes, 10.0 s on the Mega",
-    "think": 9.96,
-    "travel_over": [
-     "b8",
-     "e7"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "34... Bd8",
     "msq": [
@@ -8563,93 +8485,92 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -13.14, 7011 nodes, 10.0 s on the Mega",
+    "think": 9.96,
+    "travel_over": [
+     "b8",
+     "e7"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black pawn e7",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -452.0,
-     232.0,
+     -512.0,
+     235.0,
      -264.4
     ],
-    "lift": 65.5,
+    "lift": 68.5,
     "travel": 86.0,
     "over": [
      "e4",
-     "h4"
+     "g3"
     ],
     "what": "black pawn off to the tray",
     "fromSq": "d5",
-    "toSq": "black tray 9",
+    "toSq": "black tray 8",
     "name": "35. exd5  black pawn off to the tray (1/2)",
     "ply": 69,
+    "side": "white",
+    "san": "35. exd5",
+    "msq": [
+     "e4",
+     "d5"
+    ],
+    "msq_at": [
+     [
+      -392.0,
+      235.0,
+      0.6
+     ],
+     [
+      -332.0,
+      235.0,
+      60.6
+     ]
+    ],
     "info": "micro-Max depth 5, +13.78, 11797 nodes, 16.8 s on the Mega",
     "think": 16.82,
     "travel_over": [
      "d8",
      "d5"
     ],
-    "leave": 75.0,
-    "side": "white",
-    "san": "35. exd5",
-    "msq": [
-     "e4",
-     "d5"
-    ],
-    "msq_at": [
-     [
-      -392.0,
-      232.0,
-      0.6
-     ],
-     [
-      -332.0,
-      232.0,
-      60.6
-     ]
-    ]
+    "leave": 86.0
    },
    {
     "part": "white pawn e2",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
-    "travel": 75.0,
+    "travel": 86.0,
     "over": [],
     "what": "white pawn e4-d5",
     "fromSq": "e4",
     "toSq": "d5",
     "name": "35. exd5  white pawn e4-d5 (2/2)",
     "ply": 69,
-    "travel_over": [
-     "black tray 9",
-     "h4",
-     "g3",
-     "f3",
-     "e4"
-    ],
-    "leave": 66.0,
     "side": "white",
     "san": "35. exd5",
     "msq": [
@@ -8659,26 +8580,32 @@
     "msq_at": [
      [
       -392.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 8",
+     "g3",
+     "f3"
+    ],
+    "leave": 66.0
    },
    {
     "part": "black pawn f7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 10.0,
@@ -8689,12 +8616,6 @@
     "toSq": "f5",
     "name": "35... f5  black pawn f7-f5",
     "ply": 70,
-    "info": "micro-Max depth 5, -13.86, 13536 nodes, 19.3 s on the Mega",
-    "think": 19.29,
-    "travel_over": [
-     "d5"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "35... f5",
     "msq": [
@@ -8704,26 +8625,32 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, -13.86, 13536 nodes, 19.3 s on the Mega",
+    "think": 19.29,
+    "travel_over": [
+     "d5"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn e2",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -8734,13 +8661,6 @@
     "toSq": "d6",
     "name": "36. d6  white pawn d5-d6",
     "ply": 71,
-    "info": "micro-Max depth 5, +13.89, 16586 nodes, 23.7 s on the Mega",
-    "think": 23.68,
-    "travel_over": [
-     "f5",
-     "d5"
-    ],
-    "leave": 79.0,
     "side": "white",
     "san": "36. d6",
     "msq": [
@@ -8750,26 +8670,33 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, +13.89, 16586 nodes, 23.7 s on the Mega",
+    "think": 23.68,
+    "travel_over": [
+     "f5",
+     "d5"
+    ],
+    "leave": 79.0
    },
    {
     "part": "black knight g8",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 65.5,
@@ -8782,15 +8709,6 @@
     "toSq": "f6",
     "name": "36... Nf6  black knight h5-f6",
     "ply": 72,
-    "info": "micro-Max depth 4, -13.99, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d6",
-     "f5",
-     "g6",
-     "h5"
-    ],
-    "leave": 79.0,
     "side": "black",
     "san": "36... Nf6",
     "msq": [
@@ -8800,40 +8718,67 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       -179.4
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -13.99, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d6",
+     "f5",
+     "g6",
+     "h5"
+    ],
+    "leave": 79.0
    },
    {
     "part": "black pawn b7",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
-     -512.0,
-     232.0,
-     -264.4
+     -152.0,
+     235.0,
+     -324.4
     ],
-    "lift": 68.5,
+    "lift": 93.0,
     "travel": 79.0,
     "over": [
-     "d6",
-     "f5",
-     "g3"
+     "e8",
+     "h7",
+     "black tray 2"
     ],
     "what": "black pawn off to the tray",
     "fromSq": "b7",
     "toSq": "black tray 10",
     "name": "37. Bxb7  black pawn off to the tray (1/2)",
     "ply": 73,
+    "side": "white",
+    "san": "37. Bxb7",
+    "msq": [
+     "f3",
+     "b7"
+    ],
+    "msq_at": [
+     [
+      -452.0,
+      235.0,
+      -59.4
+     ],
+     [
+      -212.0,
+      235.0,
+      180.6
+     ]
+    ],
     "info": "micro-Max depth 5, +14.23, 8484 nodes, 12.1 s on the Mega",
     "think": 12.07,
     "travel_over": [
@@ -8841,51 +8786,28 @@
      "d6",
      "b7"
     ],
-    "leave": 66.0,
-    "side": "white",
-    "san": "37. Bxb7",
-    "msq": [
-     "f3",
-     "b7"
-    ],
-    "msq_at": [
-     [
-      -452.0,
-      232.0,
-      -59.4
-     ],
-     [
-      -212.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 86.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -452.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
-    "travel": 66.0,
+    "travel": 86.0,
     "over": [],
     "what": "white bishop f3-b7",
     "fromSq": "f3",
     "toSq": "b7",
     "name": "37. Bxb7  white bishop f3-b7 (2/2)",
     "ply": 73,
-    "travel_over": [
-     "black tray 10",
-     "g3"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "37. Bxb7",
     "msq": [
@@ -8895,26 +8817,37 @@
     "msq_at": [
      [
       -452.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 10",
+     "black tray 2",
+     "black tray 3",
+     "black tray 4",
+     "h6",
+     "h4",
+     "g3",
+     "f3"
+    ],
+    "leave": 86.0
    },
    {
     "part": "black knight g8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -8925,14 +8858,6 @@
     "toSq": "d7",
     "name": "37... Nd7  black knight f6-d7",
     "ply": 74,
-    "info": "micro-Max depth 5, -15.26, 11400 nodes, 16.3 s on the Mega",
-    "think": 16.27,
-    "travel_over": [
-     "b7",
-     "d6",
-     "f6"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "37... Nd7",
     "msq": [
@@ -8942,26 +8867,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, -15.26, 11400 nodes, 16.3 s on the Mega",
+    "think": 16.27,
+    "travel_over": [
+     "b7",
+     "d6",
+     "f6"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -8972,13 +8905,6 @@
     "toSq": "c6",
     "name": "38. Bc6  white bishop b7-c6",
     "ply": 75,
-    "info": "micro-Max depth 6, +15.26, 14519 nodes, 20.7 s on the Mega",
-    "think": 20.66,
-    "travel_over": [
-     "d7",
-     "b7"
-    ],
-    "leave": 85.0,
     "side": "white",
     "san": "38. Bc6",
     "msq": [
@@ -8988,26 +8914,33 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 6, +15.26, 14519 nodes, 20.7 s on the Mega",
+    "think": 20.66,
+    "travel_over": [
+     "d7",
+     "b7"
+    ],
+    "leave": 85.0
    },
    {
     "part": "black pawn g7",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -9018,14 +8951,6 @@
     "toSq": "g5",
     "name": "38... g5  black pawn g6-g5",
     "ply": 76,
-    "info": "micro-Max depth 5, -15.15, 12650 nodes, 18.0 s on the Mega",
-    "think": 18.01,
-    "travel_over": [
-     "c6",
-     "d6",
-     "g6"
-    ],
-    "leave": 66.0,
     "side": "black",
     "san": "38... g5",
     "msq": [
@@ -9035,26 +8960,34 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, -15.15, 12650 nodes, 18.0 s on the Mega",
+    "think": 18.01,
+    "travel_over": [
+     "c6",
+     "d6",
+     "g6"
+    ],
+    "leave": 66.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -9065,16 +8998,6 @@
     "toSq": "b7",
     "name": "39. b7  white pawn b6-b7",
     "ply": 77,
-    "info": "micro-Max depth 5, +16.51, 11790 nodes, 16.8 s on the Mega",
-    "think": 16.82,
-    "travel_over": [
-     "g5",
-     "f5",
-     "d6",
-     "c6",
-     "b6"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "39. b7",
     "msq": [
@@ -9084,36 +9007,66 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, +16.51, 11790 nodes, 16.8 s on the Mega",
+    "think": 16.82,
+    "travel_over": [
+     "g5",
+     "f5",
+     "d6",
+     "c6",
+     "b6"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white pawn h2",
     "from": [
      -392.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
-     -332.0,
-     232.0,
+     -392.0,
+     235.0,
      325.6
     ],
-    "lift": 10.0,
+    "lift": 68.5,
     "travel": 86.0,
-    "over": [],
+    "over": [
+     "a4"
+    ],
     "what": "white pawn off to the tray",
     "fromSq": "h4",
-    "toSq": "white tray 7",
+    "toSq": "white tray 6",
     "name": "39... gxh4  white pawn off to the tray (1/2)",
     "ply": 78,
+    "side": "black",
+    "san": "39... gxh4",
+    "msq": [
+     "g5",
+     "h4"
+    ],
+    "msq_at": [
+     [
+      -332.0,
+      235.0,
+      -119.4
+     ],
+     [
+      -392.0,
+      235.0,
+      -179.4
+     ]
+    ],
     "info": "micro-Max depth 4, -16.53, 5743 nodes, 8.1 s on the Mega",
     "think": 8.14,
     "travel_over": [
@@ -9125,36 +9078,18 @@
      "g5",
      "h4"
     ],
-    "leave": 66.0,
-    "side": "black",
-    "san": "39... gxh4",
-    "msq": [
-     "g5",
-     "h4"
-    ],
-    "msq_at": [
-     [
-      -332.0,
-      232.0,
-      -119.4
-     ],
-     [
-      -392.0,
-      232.0,
-      -179.4
-     ]
-    ]
+    "leave": 66.0
    },
    {
     "part": "black pawn g7",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "lift": 10.0,
@@ -9165,12 +9100,6 @@
     "toSq": "h4",
     "name": "39... gxh4  black pawn g5-h4 (2/2)",
     "ply": 78,
-    "travel_over": [
-     "white tray 7",
-     "f5",
-     "g5"
-    ],
-    "leave": 86.0,
     "side": "black",
     "san": "39... gxh4",
     "msq": [
@@ -9180,26 +9109,33 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       -179.4
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 6",
+     "a4",
+     "f5",
+     "g5"
+    ],
+    "leave": 86.0
    },
    {
     "part": "white bishop c1",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 24.0,
@@ -9212,6 +9148,24 @@
     "toSq": "b6",
     "name": "40. Bb6  white bishop a7-b6",
     "ply": 79,
+    "side": "white",
+    "san": "40. Bb6",
+    "msq": [
+     "a7",
+     "b6"
+    ],
+    "msq_at": [
+     [
+      -212.0,
+      235.0,
+      240.6
+     ],
+     [
+      -272.0,
+      235.0,
+      180.6
+     ]
+    ],
     "info": "micro-Max depth 5, +18.27, 6097 nodes, 8.7 s on the Mega",
     "think": 8.69,
     "travel_over": [
@@ -9222,36 +9176,18 @@
      "b7",
      "a7"
     ],
-    "leave": 95.0,
-    "side": "white",
-    "san": "40. Bb6",
-    "msq": [
-     "a7",
-     "b6"
-    ],
-    "msq_at": [
-     [
-      -212.0,
-      232.0,
-      240.6
-     ],
-     [
-      -272.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 95.0
    },
    {
     "part": "black king e8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "lift": 10.0,
@@ -9262,16 +9198,6 @@
     "toSq": "f7",
     "name": "40... Kf7  black king e8-f7",
     "ply": 80,
-    "info": "micro-Max depth 5, -19.23, 11330 nodes, 16.2 s on the Mega",
-    "think": 16.18,
-    "travel_over": [
-     "b6",
-     "c6",
-     "d6",
-     "d7",
-     "e8"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "40... Kf7",
     "msq": [
@@ -9281,42 +9207,70 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       -59.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 5, -19.23, 11330 nodes, 16.2 s on the Mega",
+    "think": 16.18,
+    "travel_over": [
+     "b6",
+     "c6",
+     "d6",
+     "d7",
+     "e8"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black bishop f8",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     28.0,
-     232.0,
+     -212.0,
+     235.0,
      -324.4
     ],
-    "lift": 110.5,
+    "lift": 95.5,
     "travel": 108.0,
     "over": [
+     "d7",
      "f7",
-     "h7",
+     "h6",
      "black tray 4",
-     "black tray 3",
-     "black tray 2"
+     "black tray 3"
     ],
     "what": "black bishop off to the tray",
     "fromSq": "d8",
     "toSq": "black tray 11",
     "name": "41. Qxd8  black bishop off to the tray (1/2)",
     "ply": 81,
+    "side": "white",
+    "san": "41. Qxd8",
+    "msq": [
+     "b8",
+     "d8"
+    ],
+    "msq_at": [
+     [
+      -152.0,
+      235.0,
+      180.6
+     ],
+     [
+      -152.0,
+      235.0,
+      60.6
+     ]
+    ],
     "info": "micro-Max depth 5, +20.82, 10560 nodes, 15.1 s on the Mega",
     "think": 15.09,
     "travel_over": [
@@ -9324,61 +9278,28 @@
      "d7",
      "d8"
     ],
-    "leave": 96.0,
-    "side": "white",
-    "san": "41. Qxd8",
-    "msq": [
-     "b8",
-     "d8"
-    ],
-    "msq_at": [
-     [
-      -152.0,
-      232.0,
-      180.6
-     ],
-     [
-      -152.0,
-      232.0,
-      60.6
-     ]
-    ]
+    "leave": 108.0
    },
    {
     "part": "white queen d1",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
-    "travel": 96.0,
+    "travel": 108.0,
     "over": [],
     "what": "white queen b8-d8",
     "fromSq": "b8",
     "toSq": "d8",
     "name": "41. Qxd8  white queen b8-d8 (2/2)",
     "ply": 81,
-    "travel_over": [
-     "black tray 11",
-     "black tray 2",
-     "black tray 3",
-     "black tray 4",
-     "h7",
-     "h6",
-     "f7",
-     "d6",
-     "d7",
-     "c6",
-     "b7",
-     "b8"
-    ],
-    "leave": 108.0,
     "side": "white",
     "san": "41. Qxd8",
     "msq": [
@@ -9388,26 +9309,35 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 11",
+     "black tray 3",
+     "h7",
+     "f7",
+     "d7",
+     "b8"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black king e8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -59.4
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -9418,14 +9348,6 @@
     "toSq": "e6",
     "name": "41... Ke6  black king f7-e6",
     "ply": 82,
-    "info": "micro-Max depth 4, -20.85, 21123 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d8",
-     "d7",
-     "f7"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "41... Ke6",
     "msq": [
@@ -9435,47 +9357,48 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -59.4
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -20.85, 21123 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d8",
+     "d7",
+     "f7"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black knight g8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -32.0,
-     232.0,
+     -272.0,
+     235.0,
      -324.4
     ],
-    "lift": 78.0,
+    "lift": 73.5,
     "travel": 108.0,
     "over": [
-     "black tray 3",
-     "black tray 2"
+     "h7",
+     "h6",
+     "black tray 4"
     ],
     "what": "black knight off to the tray",
     "fromSq": "d7",
     "toSq": "black tray 12",
     "name": "42. Bxd7+  black knight off to the tray (1/2)",
     "ply": 83,
-    "info": "micro-Max depth 4, +24.57, 5266 nodes, 7.5 s on the Mega",
-    "think": 7.5,
-    "travel_over": [
-     "e6",
-     "d6",
-     "d7"
-    ],
-    "leave": 86.0,
     "side": "white",
     "san": "42. Bxd7+",
     "msq": [
@@ -9485,30 +9408,38 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +24.57, 5266 nodes, 7.5 s on the Mega",
+    "think": 7.5,
+    "travel_over": [
+     "e6",
+     "d6",
+     "d7"
+    ],
+    "leave": 97.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      120.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 24.0,
-    "travel": 86.0,
+    "travel": 97.0,
     "over": [
      "d6"
     ],
@@ -9517,14 +9448,6 @@
     "toSq": "d7",
     "name": "42. Bxd7+  white bishop c6-d7 (2/2)",
     "ply": 83,
-    "travel_over": [
-     "black tray 12",
-     "black tray 2",
-     "black tray 3",
-     "d6",
-     "c6"
-    ],
-    "leave": 10.0,
     "side": "white",
     "san": "42. Bxd7+",
     "msq": [
@@ -9534,42 +9457,49 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       120.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 12",
+     "black tray 4",
+     "h6",
+     "e6",
+     "d6",
+     "c6"
+    ],
+    "leave": 10.0
    },
    {
     "part": "white bishop f1",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     -392.0,
-     232.0,
+     -452.0,
+     235.0,
      325.6
     ],
-    "lift": 88.5,
+    "lift": 68.5,
     "travel": 10.0,
     "over": [
-     "b6"
+     "d6",
+     "b6",
+     "a4"
     ],
     "what": "white bishop off to the tray",
     "fromSq": "d7",
-    "toSq": "white tray 8",
+    "toSq": "white tray 7",
     "name": "42... Rxd7  white bishop off to the tray (1/2)",
     "ply": 84,
-    "info": "micro-Max depth 4, -25.47, 5307 nodes, 7.5 s on the Mega",
-    "think": 7.5,
-    "travel_over": [],
-    "leave": 96.0,
     "side": "black",
     "san": "42... Rxd7",
     "msq": [
@@ -9579,44 +9509,40 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -179.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -25.47, 5307 nodes, 7.5 s on the Mega",
+    "think": 7.5,
+    "travel_over": [],
+    "leave": 108.0
    },
    {
     "part": "black rook h8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -179.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
-    "travel": 96.0,
+    "travel": 108.0,
     "over": [],
     "what": "black rook h7-d7",
     "fromSq": "h7",
     "toSq": "d7",
     "name": "42... Rxd7  black rook h7-d7 (2/2)",
     "ply": 84,
-    "travel_over": [
-     "white tray 8",
-     "a4",
-     "d6",
-     "e6",
-     "h7"
-    ],
-    "leave": 96.0,
     "side": "black",
     "san": "42... Rxd7",
     "msq": [
@@ -9626,26 +9552,34 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -179.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 7",
+     "a4",
+     "d6",
+     "e6",
+     "h7"
+    ],
+    "leave": 96.0
    },
    {
     "part": "white queen d1",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      0.6
     ],
     "lift": 10.0,
@@ -9656,13 +9590,6 @@
     "toSq": "e8",
     "name": "43. Qe8+  white queen d8-e8",
     "ply": 85,
-    "info": "micro-Max depth 4, +25.50, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "d7",
-     "d8"
-    ],
-    "leave": 96.0,
     "side": "white",
     "san": "43. Qe8+",
     "msq": [
@@ -9672,26 +9599,33 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       0.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +25.50, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "d7",
+     "d8"
+    ],
+    "leave": 96.0
    },
    {
     "part": "black king e8",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      0.6
     ],
     "to": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -9702,13 +9636,6 @@
     "toSq": "d5",
     "name": "43... Kd5  black king e6-d5",
     "ply": 86,
-    "info": "micro-Max depth 4, -25.51, 5840 nodes, 8.3 s on the Mega",
-    "think": 8.32,
-    "travel_over": [
-     "e8",
-     "e6"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "43... Kd5",
     "msq": [
@@ -9718,26 +9645,33 @@
     "msq_at": [
      [
       -272.0,
-      232.0,
+      235.0,
       0.6
      ],
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -25.51, 5840 nodes, 8.3 s on the Mega",
+    "think": 8.32,
+    "travel_over": [
+     "e8",
+     "e6"
+    ],
+    "leave": 108.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -9748,6 +9682,24 @@
     "toSq": "b8",
     "name": "44. b8=Q  white pawn b7-b8 (1/3)",
     "ply": 87,
+    "side": "white",
+    "san": "44. b8=Q",
+    "msq": [
+     "b7",
+     "b8"
+    ],
+    "msq_at": [
+     [
+      -212.0,
+      235.0,
+      180.6
+     ],
+     [
+      -152.0,
+      235.0,
+      180.6
+     ]
+    ],
     "info": "micro-Max depth 5, +27.18, 12167 nodes, 17.4 s on the Mega",
     "think": 17.37,
     "travel_over": [
@@ -9756,50 +9708,32 @@
      "b6",
      "b7"
     ],
-    "leave": 10.0,
-    "side": "white",
-    "san": "44. b8=Q",
-    "msq": [
-     "b7",
-     "b8"
-    ],
-    "msq_at": [
-     [
-      -212.0,
-      232.0,
-      180.6
-     ],
-     [
-      -152.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 10.0
    },
    {
     "part": "white pawn c2",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
-     -452.0,
-     232.0,
+     -512.0,
+     235.0,
      325.6
     ],
-    "lift": 85.0,
+    "lift": 85.5,
     "travel": 10.0,
     "over": [
-     "white tray 8"
+     "a4",
+     "white tray 6",
+     "white tray 7"
     ],
     "what": "white pawn off to the tray",
     "fromSq": "b8",
-    "toSq": "white tray 9",
+    "toSq": "white tray 8",
     "name": "44. b8=Q  white pawn off to the tray (2/3)",
     "ply": 87,
-    "travel_over": [],
-    "leave": 93.0,
     "side": "white",
     "san": "44. b8=Q",
     "msq": [
@@ -9809,40 +9743,60 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "travel_over": [],
+    "leave": 86.0
    },
    {
     "part": "white queen spare",
     "from": [
-     28.0,
-     232.0,
-     325.6
+     -92.0,
+     235.0,
+     385.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
-    "lift": 33.0,
-    "travel": 93.0,
+    "lift": 70.0,
+    "travel": 86.0,
     "over": [
+     "white tray 1",
      "white tray 2"
     ],
     "what": "white queen in as the new queen",
-    "fromSq": "white tray 1",
+    "fromSq": "white tray 9",
     "toSq": "b8",
     "name": "44. b8=Q  white queen in as the new queen (3/3)",
     "ply": 87,
+    "side": "white",
+    "san": "44. b8=Q",
+    "msq": [
+     "b7",
+     "b8"
+    ],
+    "msq_at": [
+     [
+      -212.0,
+      235.0,
+      180.6
+     ],
+     [
+      -152.0,
+      235.0,
+      180.6
+     ]
+    ],
     "travel_over": [
-     "white tray 9",
      "white tray 8",
      "white tray 7",
      "white tray 6",
@@ -9850,38 +9804,20 @@
      "white tray 4",
      "white tray 3",
      "white tray 2",
-     "white tray 1"
+     "white tray 9"
     ],
-    "leave": 94.0,
-    "side": "white",
-    "san": "44. b8=Q",
-    "msq": [
-     "b7",
-     "b8"
-    ],
-    "msq_at": [
-     [
-      -212.0,
-      232.0,
-      180.6
-     ],
-     [
-      -152.0,
-      232.0,
-      180.6
-     ]
-    ]
+    "leave": 94.0
    },
    {
     "part": "black rook h8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "lift": 10.0,
@@ -9892,13 +9828,6 @@
     "toSq": "g7",
     "name": "44... Rg7  black rook d7-g7",
     "ply": 88,
-    "info": "micro-Max depth 4, -27.35, 21122 nodes, 30.1 s on the Mega",
-    "think": 30.08,
-    "travel_over": [
-     "b8",
-     "d7"
-    ],
-    "leave": 96.0,
     "side": "black",
     "san": "44... Rg7",
     "msq": [
@@ -9908,26 +9837,33 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, -27.35, 21122 nodes, 30.1 s on the Mega",
+    "think": 30.08,
+    "travel_over": [
+     "b8",
+     "d7"
+    ],
+    "leave": 96.0
    },
    {
     "part": "white queen spare",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
      -152.0,
-     232.0,
+     235.0,
      240.6
     ],
     "lift": 10.0,
@@ -9938,14 +9874,6 @@
     "toSq": "a8",
     "name": "45. Qa8+  white queen b8-a8",
     "ply": 89,
-    "info": "micro-Max depth 4, +31.69, 6575 nodes, 9.3 s on the Mega",
-    "think": 9.32,
-    "travel_over": [
-     "g7",
-     "e8",
-     "b8"
-    ],
-    "leave": 96.0,
     "side": "white",
     "san": "45. Qa8+",
     "msq": [
@@ -9955,26 +9883,34 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       180.6
      ],
      [
       -152.0,
-      232.0,
+      235.0,
       240.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 4, +31.69, 6575 nodes, 9.3 s on the Mega",
+    "think": 9.32,
+    "travel_over": [
+     "g7",
+     "e8",
+     "b8"
+    ],
+    "leave": 96.0
    },
    {
     "part": "black rook h8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      -119.4
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
@@ -9985,14 +9921,6 @@
     "toSq": "b7",
     "name": "45... Rb7  black rook g7-b7",
     "ply": 90,
-    "info": "micro-Max depth 97, -108.08, 8646 nodes, 12.3 s on the Mega",
-    "think": 12.34,
-    "travel_over": [
-     "a8",
-     "e8",
-     "g7"
-    ],
-    "leave": 10.0,
     "side": "black",
     "san": "45... Rb7",
     "msq": [
@@ -10002,44 +9930,48 @@
     "msq_at": [
      [
       -212.0,
-      232.0,
+      235.0,
       -119.4
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 97, -108.08, 8646 nodes, 12.3 s on the Mega",
+    "think": 12.34,
+    "travel_over": [
+     "a8",
+     "e8",
+     "g7"
+    ],
+    "leave": 10.0
    },
    {
     "part": "black rook h8",
     "from": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "to": [
-     -92.0,
-     232.0,
+     -332.0,
+     235.0,
      -324.4
     ],
-    "lift": 97.5,
+    "lift": 68.5,
     "travel": 10.0,
     "over": [
-     "e8",
-     "black tray 4",
-     "black tray 3"
+     "d6",
+     "h6",
+     "black tray 5"
     ],
     "what": "black rook off to the tray",
     "fromSq": "b7",
     "toSq": "black tray 13",
     "name": "46. Qxb7+  black rook off to the tray (1/2)",
     "ply": 91,
-    "info": "micro-Max depth 97, +108.08, 5121 nodes, 7.3 s on the Mega",
-    "think": 7.31,
-    "travel_over": [],
-    "leave": 107.0,
     "side": "white",
     "san": "46. Qxb7+",
     "msq": [
@@ -10049,49 +9981,40 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 97, +108.08, 5121 nodes, 7.3 s on the Mega",
+    "think": 7.31,
+    "travel_over": [],
+    "leave": 96.0
    },
    {
     "part": "white queen spare",
     "from": [
      -152.0,
-     232.0,
+     235.0,
      240.6
     ],
     "to": [
      -212.0,
-     232.0,
+     235.0,
      180.6
     ],
     "lift": 10.0,
-    "travel": 107.0,
+    "travel": 96.0,
     "over": [],
     "what": "white queen a8-b7",
     "fromSq": "a8",
     "toSq": "b7",
     "name": "46. Qxb7+  white queen a8-b7 (2/2)",
     "ply": 91,
-    "travel_over": [
-     "black tray 13",
-     "black tray 3",
-     "black tray 4",
-     "black tray 5",
-     "h6",
-     "f5",
-     "d5",
-     "d6",
-     "b6",
-     "a8"
-    ],
-    "leave": 94.0,
     "side": "white",
     "san": "46. Qxb7+",
     "msq": [
@@ -10101,45 +10024,48 @@
     "msq_at": [
      [
       -152.0,
-      232.0,
+      235.0,
       240.6
      ],
      [
       -212.0,
-      232.0,
+      235.0,
       180.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "black tray 13",
+     "black tray 5",
+     "black tray 4",
+     "h6",
+     "a8"
+    ],
+    "leave": 94.0
    },
    {
     "part": "white pawn e2",
     "from": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
-     28.0,
-     232.0,
-     325.6
+     -92.0,
+     235.0,
+     385.6
     ],
-    "lift": 28.0,
+    "lift": 98.5,
     "travel": 94.0,
     "over": [
-     "white tray 2"
+     "b7",
+     "white tray 2",
+     "white tray 1"
     ],
     "what": "white pawn off to the tray",
     "fromSq": "d6",
-    "toSq": "white tray 1",
+    "toSq": "white tray 9",
     "name": "46... Kxd6  white pawn off to the tray (1/2)",
     "ply": 92,
-    "info": "micro-Max depth 97, -108.09, 501 nodes, 0.6 s on the Mega",
-    "think": 0.64,
-    "travel_over": [
-     "b7",
-     "d6"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "46... Kxd6",
     "msq": [
@@ -10149,26 +10075,33 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 97, -108.09, 501 nodes, 0.6 s on the Mega",
+    "think": 0.64,
+    "travel_over": [
+     "b7",
+     "d6"
+    ],
+    "leave": 108.0
    },
    {
     "part": "black king e8",
     "from": [
      -332.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -272.0,
-     232.0,
+     235.0,
      60.6
     ],
     "lift": 10.0,
@@ -10179,13 +10112,6 @@
     "toSq": "d6",
     "name": "46... Kxd6  black king d5-d6 (2/2)",
     "ply": 92,
-    "travel_over": [
-     "white tray 1",
-     "white tray 2",
-     "b7",
-     "d5"
-    ],
-    "leave": 108.0,
     "side": "black",
     "san": "46... Kxd6",
     "msq": [
@@ -10195,26 +10121,35 @@
     "msq_at": [
      [
       -332.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -272.0,
-      232.0,
+      235.0,
       60.6
      ]
-    ]
+    ],
+    "travel_over": [
+     "white tray 9",
+     "white tray 1",
+     "white tray 2",
+     "b7",
+     "b6",
+     "d5"
+    ],
+    "leave": 108.0
    },
    {
     "part": "white knight b1",
     "from": [
      -512.0,
-     232.0,
+     235.0,
      60.6
     ],
     "to": [
      -392.0,
-     232.0,
+     235.0,
      120.6
     ],
     "lift": 10.0,
@@ -10225,13 +10160,6 @@
     "toSq": "c4",
     "name": "47. Nc4#  white knight d2-c4",
     "ply": 93,
-    "info": "micro-Max depth 97, +108.09, 399 nodes, 0.5 s on the Mega",
-    "think": 0.55,
-    "travel_over": [
-     "d6",
-     "d2"
-    ],
-    "leave": 108.0,
     "side": "white",
     "san": "47. Nc4#",
     "msq": [
@@ -10241,21 +10169,28 @@
     "msq_at": [
      [
       -512.0,
-      232.0,
+      235.0,
       60.6
      ],
      [
       -392.0,
-      232.0,
+      235.0,
       120.6
      ]
-    ]
+    ],
+    "info": "micro-Max depth 97, +108.09, 399 nodes, 0.5 s on the Mega",
+    "think": 0.55,
+    "travel_over": [
+     "d6",
+     "d2"
+    ],
+    "leave": 108.0
    }
   ],
   "reach_ok": true
  },
  "homing": {
-  "why": "2026-11-05 Mike: the Home button runs a CNC-style homing cycle. tools/hall_homing.py: each switch's Hall point and magnet carry a sphere, radius trip/2 - touching = the Hall is made (trip = the distance at which a DRV5032FB, ~4.8 mT, switches over a 6 x 2 magnet). Joints without a switch yet go straight to their home angle first; then each switch: seek (dir) at seek deg/s until it reads made, back off at back until it reads clear + pull_off deg, creep back on at creep: where it reads made is home. The Hall reads the field sample_hz times a second, so it reports up to 1/sample_hz late. Then the arm goes to its home pose. Switches home in list order: shoulder, elbow, J3, wrist, then the turntable.",
+  "why": "2026-11-05 Mike: the Home button runs a CNC-style homing cycle. tools/hall_homing.py: each switch's Hall point and magnet carry a sphere, radius trip/2 - touching = the Hall is made (trip = the distance at which a DRV5032FB, ~4.8 mT, switches over a 6 x 2 magnet). Joints without a switch yet go straight to their home angle first; then each switch: seek (dir) at seek deg/s until it reads made, back off at back (back_slow from just before first contact) until it reads clear + pull_off deg, in again at back_slow and creep back on at creep: where it reads made is home. The Hall reads the field sample_hz times a second, so it reports up to 1/sample_hz late. Then the arm goes to its home pose. Switches home in list order: shoulder, elbow, J3, wrist, then the turntable.",
   "sample_hz": 5.0,
   "park_first": [],
   "switches": [
@@ -10286,12 +10221,13 @@
     "trips_at_deg": 124.989,
     "seek": 45,
     "back": 11.25,
+    "back_slow": 3.82,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 224.0
    },
    {
     "joint": "J2 elbow",
@@ -10320,12 +10256,13 @@
     "trips_at_deg": -79.989,
     "seek": 36.92,
     "back": 9.23,
+    "back_slow": 3.46,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 230.0
    },
    {
     "joint": "J3",
@@ -10352,14 +10289,15 @@
     "dir": -1,
     "centre_deg": -90,
     "trips_at_deg": -79.989,
-    "seek": 42.01,
-    "back": 10.5,
+    "seek": 71.69,
+    "back": 17.92,
+    "back_slow": 4.82,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 238.0
    },
    {
     "joint": "J4 wrist",
@@ -10388,12 +10326,13 @@
     "trips_at_deg": 80.019,
     "seek": 79.85,
     "back": 19.96,
+    "back_slow": 5.09,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 192.0
    },
    {
     "joint": "J0 swivel",
@@ -10422,12 +10361,13 @@
     "trips_at_deg": 89.956,
     "seek": 43.72,
     "back": 10.93,
+    "back_slow": 3.06,
     "creep": 0.2138,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 60.3,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 370.0
    }
   ]
  },
@@ -792468,5 +792408,733 @@
    ],
    "why": "gearbox_anim.py: the 37:1 cycloid (spread 14, steel dowels) - Mike 2026-11-06 'animate it ... slice it while it's animating, or hide parts of it'"
   }
- ]
+ ],
+ "board_cells": {
+  "why": "2026-11-24 Robot arm control and kinematics: the light buckets' centres (board_pieces.py, design frame), for the studio's lit rims - from green, to red during Play game and the demo, as on the website",
+  "squares": {
+   "a1": [
+    -572.0,
+    235.0,
+    240.6
+   ],
+   "a2": [
+    -512.0,
+    235.0,
+    240.6
+   ],
+   "a3": [
+    -452.0,
+    235.0,
+    240.6
+   ],
+   "a4": [
+    -392.0,
+    235.0,
+    240.6
+   ],
+   "a5": [
+    -332.0,
+    235.0,
+    240.6
+   ],
+   "a6": [
+    -272.0,
+    235.0,
+    240.6
+   ],
+   "a7": [
+    -212.0,
+    235.0,
+    240.6
+   ],
+   "a8": [
+    -152.0,
+    235.0,
+    240.6
+   ],
+   "b1": [
+    -572.0,
+    235.0,
+    180.6
+   ],
+   "b2": [
+    -512.0,
+    235.0,
+    180.6
+   ],
+   "b3": [
+    -452.0,
+    235.0,
+    180.6
+   ],
+   "b4": [
+    -392.0,
+    235.0,
+    180.6
+   ],
+   "b5": [
+    -332.0,
+    235.0,
+    180.6
+   ],
+   "b6": [
+    -272.0,
+    235.0,
+    180.6
+   ],
+   "b7": [
+    -212.0,
+    235.0,
+    180.6
+   ],
+   "b8": [
+    -152.0,
+    235.0,
+    180.6
+   ],
+   "c1": [
+    -572.0,
+    235.0,
+    120.6
+   ],
+   "c2": [
+    -512.0,
+    235.0,
+    120.6
+   ],
+   "c3": [
+    -452.0,
+    235.0,
+    120.6
+   ],
+   "c4": [
+    -392.0,
+    235.0,
+    120.6
+   ],
+   "c5": [
+    -332.0,
+    235.0,
+    120.6
+   ],
+   "c6": [
+    -272.0,
+    235.0,
+    120.6
+   ],
+   "c7": [
+    -212.0,
+    235.0,
+    120.6
+   ],
+   "c8": [
+    -152.0,
+    235.0,
+    120.6
+   ],
+   "d1": [
+    -572.0,
+    235.0,
+    60.6
+   ],
+   "d2": [
+    -512.0,
+    235.0,
+    60.6
+   ],
+   "d3": [
+    -452.0,
+    235.0,
+    60.6
+   ],
+   "d4": [
+    -392.0,
+    235.0,
+    60.6
+   ],
+   "d5": [
+    -332.0,
+    235.0,
+    60.6
+   ],
+   "d6": [
+    -272.0,
+    235.0,
+    60.6
+   ],
+   "d7": [
+    -212.0,
+    235.0,
+    60.6
+   ],
+   "d8": [
+    -152.0,
+    235.0,
+    60.6
+   ],
+   "e1": [
+    -572.0,
+    235.0,
+    0.6
+   ],
+   "e2": [
+    -512.0,
+    235.0,
+    0.6
+   ],
+   "e3": [
+    -452.0,
+    235.0,
+    0.6
+   ],
+   "e4": [
+    -392.0,
+    235.0,
+    0.6
+   ],
+   "e5": [
+    -332.0,
+    235.0,
+    0.6
+   ],
+   "e6": [
+    -272.0,
+    235.0,
+    0.6
+   ],
+   "e7": [
+    -212.0,
+    235.0,
+    0.6
+   ],
+   "e8": [
+    -152.0,
+    235.0,
+    0.6
+   ],
+   "f1": [
+    -572.0,
+    235.0,
+    -59.4
+   ],
+   "f2": [
+    -512.0,
+    235.0,
+    -59.4
+   ],
+   "f3": [
+    -452.0,
+    235.0,
+    -59.4
+   ],
+   "f4": [
+    -392.0,
+    235.0,
+    -59.4
+   ],
+   "f5": [
+    -332.0,
+    235.0,
+    -59.4
+   ],
+   "f6": [
+    -272.0,
+    235.0,
+    -59.4
+   ],
+   "f7": [
+    -212.0,
+    235.0,
+    -59.4
+   ],
+   "f8": [
+    -152.0,
+    235.0,
+    -59.4
+   ],
+   "g1": [
+    -572.0,
+    235.0,
+    -119.4
+   ],
+   "g2": [
+    -512.0,
+    235.0,
+    -119.4
+   ],
+   "g3": [
+    -452.0,
+    235.0,
+    -119.4
+   ],
+   "g4": [
+    -392.0,
+    235.0,
+    -119.4
+   ],
+   "g5": [
+    -332.0,
+    235.0,
+    -119.4
+   ],
+   "g6": [
+    -272.0,
+    235.0,
+    -119.4
+   ],
+   "g7": [
+    -212.0,
+    235.0,
+    -119.4
+   ],
+   "g8": [
+    -152.0,
+    235.0,
+    -119.4
+   ],
+   "h1": [
+    -572.0,
+    235.0,
+    -179.4
+   ],
+   "h2": [
+    -512.0,
+    235.0,
+    -179.4
+   ],
+   "h3": [
+    -452.0,
+    235.0,
+    -179.4
+   ],
+   "h4": [
+    -392.0,
+    235.0,
+    -179.4
+   ],
+   "h5": [
+    -332.0,
+    235.0,
+    -179.4
+   ],
+   "h6": [
+    -272.0,
+    235.0,
+    -179.4
+   ],
+   "h7": [
+    -212.0,
+    235.0,
+    -179.4
+   ],
+   "h8": [
+    -152.0,
+    235.0,
+    -179.4
+   ]
+  },
+  "half": 30.0,
+  "trays": {
+   "white": [
+    [
+     -92.0,
+     235.0,
+     325.6
+    ],
+    [
+     -152.0,
+     235.0,
+     325.6
+    ],
+    [
+     -212.0,
+     235.0,
+     325.6
+    ],
+    [
+     -272.0,
+     235.0,
+     325.6
+    ],
+    [
+     -332.0,
+     235.0,
+     325.6
+    ],
+    [
+     -392.0,
+     235.0,
+     325.6
+    ],
+    [
+     -452.0,
+     235.0,
+     325.6
+    ],
+    [
+     -512.0,
+     235.0,
+     325.6
+    ],
+    [
+     -92.0,
+     235.0,
+     385.6
+    ],
+    [
+     -152.0,
+     235.0,
+     385.6
+    ],
+    [
+     -212.0,
+     235.0,
+     385.6
+    ],
+    [
+     -272.0,
+     235.0,
+     385.6
+    ],
+    [
+     -332.0,
+     235.0,
+     385.6
+    ],
+    [
+     -392.0,
+     235.0,
+     385.6
+    ],
+    [
+     -452.0,
+     235.0,
+     385.6
+    ],
+    [
+     -512.0,
+     235.0,
+     385.6
+    ],
+    [
+     -572.0,
+     235.0,
+     325.6
+    ]
+   ],
+   "black": [
+    [
+     -92.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -152.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -212.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -272.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -332.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -392.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -452.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -512.0,
+     235.0,
+     -264.4
+    ],
+    [
+     -92.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -152.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -212.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -272.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -332.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -392.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -452.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -512.0,
+     235.0,
+     -324.4
+    ],
+    [
+     -572.0,
+     235.0,
+     -264.4
+    ]
+   ]
+  },
+  "trays_unused": {
+   "white": [
+    [
+     -572.0,
+     235.0,
+     385.6
+    ]
+   ],
+   "black": [
+    [
+     -572.0,
+     235.0,
+     -324.4
+    ]
+   ]
+  }
+ },
+ "trays": {
+  "white": [
+   [
+    -92.0,
+    235.0,
+    325.6
+   ],
+   [
+    -152.0,
+    235.0,
+    325.6
+   ],
+   [
+    -212.0,
+    235.0,
+    325.6
+   ],
+   [
+    -272.0,
+    235.0,
+    325.6
+   ],
+   [
+    -332.0,
+    235.0,
+    325.6
+   ],
+   [
+    -392.0,
+    235.0,
+    325.6
+   ],
+   [
+    -452.0,
+    235.0,
+    325.6
+   ],
+   [
+    -512.0,
+    235.0,
+    325.6
+   ],
+   [
+    -92.0,
+    235.0,
+    385.6
+   ],
+   [
+    -152.0,
+    235.0,
+    385.6
+   ],
+   [
+    -212.0,
+    235.0,
+    385.6
+   ],
+   [
+    -272.0,
+    235.0,
+    385.6
+   ],
+   [
+    -332.0,
+    235.0,
+    385.6
+   ],
+   [
+    -392.0,
+    235.0,
+    385.6
+   ],
+   [
+    -452.0,
+    235.0,
+    385.6
+   ],
+   [
+    -512.0,
+    235.0,
+    385.6
+   ],
+   [
+    -572.0,
+    235.0,
+    325.6
+   ]
+  ],
+  "black": [
+   [
+    -92.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -152.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -212.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -272.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -332.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -392.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -452.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -512.0,
+    235.0,
+    -264.4
+   ],
+   [
+    -92.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -152.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -212.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -272.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -332.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -392.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -452.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -512.0,
+    235.0,
+    -324.4
+   ],
+   [
+    -572.0,
+    235.0,
+    -264.4
+   ]
+  ]
+ },
+ "trays_unused": {
+  "white": [
+   [
+    -572.0,
+    235.0,
+    385.6
+   ]
+  ],
+  "black": [
+   [
+    -572.0,
+    235.0,
+    -324.4
+   ]
+  ]
+ },
+ "replaced_models": {
+  "why": "Robo chessboard design 2026-11-29: the one-piece board (one_piece_board.py, as in the main studio, board_y 235) replaced the separate board and trays; put these back in models to see them again",
+  "models": [
+   {
+    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\chessboard\\board_layout.step",
+    "name": "board",
+    "color": "#5b3a24",
+    "pick": false
+   },
+   {
+    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\tools\\viewer_session\\board_trays.stl",
+    "name": "capture trays",
+    "part_name": "capture trays",
+    "color": "#5b3a24",
+    "pick": false
+   }
+  ]
+ }
 }

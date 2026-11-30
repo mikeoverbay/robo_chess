@@ -333,9 +333,13 @@
     43,
     44,
     45,
-    46
+    46,
+    47,
+    48,
+    49,
+    50
    ],
-   "note": "tools/herringbone_planetary.py (2026-11-23): sun 8 / 3 planets 13 / ring 34 = 5.25:1, carrier out; same frame as the spread cycloid (z 0 = top of link C's plate), so the same x -600. 'solids' are the file's order (0 motor_plate .. 46 insert_M3x4x5_hub): re-check them if the file is rebuilt with other parts; this one: housing, sun, motor, bearings and bolts (ride link C); 2026-11-25 (gearbox session, Mike's change: motor on standoffs, dog-bone coupling): 39 motor_hub, 40 dog_bone, 41-44 standoffs, 45 grub screw, 46 hub insert added here (ride link C, like 4 input_shaft); 10 the motor block stays out (j4_motor_scene.py's NEMA 17 stands in for it)"
+   "note": "tools/herringbone_planetary.py (2026-11-23): sun 8 / 3 planets 13 / ring 34 = 5.25:1, carrier out; same frame as the spread cycloid (z 0 = top of link C's plate), so the same x -600. 'solids' are the file's order (0 motor_plate .. 50 nut_M3_motor_face_4): re-check them if the file is rebuilt with other parts; this one: housing, sun, motor, bearings and bolts (ride link C); 2026-11-25 (gearbox session, Mike's change: motor on standoffs, dog-bone coupling): 39 motor_hub, 40 dog_bone, 41-44 standoffs, 45 grub screw, 46 hub insert added here (ride link C, like 4 input_shaft); 2026-11-27 (gearbox session, Mike: PLA standoffs swapped for nuts, motor heat): 41-44 now M3 nuts in the plate pockets, 47-50 M3 nuts on the motor face, added here; the motor block did not move (z -45.2..-2.2); 10 the motor block stays out (j4_motor_scene.py's NEMA 17 stands in for it)"
   },
   {
    "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\herringbone\\step\\assembly.step",
@@ -508,6 +512,21 @@
    "name": "J4 motor NEMA 17 x 23 (x -600)",
    "by": "j4_motor_scene.py",
    "note": "2026-11-24 Mike: \"an actual model of a NEMA 17\" for the wrist motor - his NEMA 17 x 23 (nema17.py) in place of the herringbone assembly's plain block (its solid 10, 'motor_17HE08', left out of 'J4 herringbone (x -600)')"
+  },
+  {
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\link_shell\\studio\\link_A_shell.step",
+   "name": "link A shell",
+   "note": "2 mm snap-on cover, +y / -y halves (gearbox session's link_shell.py; reads the links, changes nothing); studio frame as the link files, so no offset. Added 2026-11-30 at the gearbox session's ask, Mike approved"
+  },
+  {
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\link_shell\\studio\\link_B_shell.step",
+   "name": "link B shell",
+   "note": "2 mm snap-on cover, +y / -y halves (gearbox session's link_shell.py; reads the links, changes nothing); studio frame as the link files, so no offset. Added 2026-11-30 at the gearbox session's ask, Mike approved"
+  },
+  {
+   "path": "E:\\Ender Pro Upgrade Files\\Mikes_creations\\robo_chess\\link_shell\\studio\\link_C_shell.step",
+   "name": "link C shell",
+   "note": "2 mm snap-on cover, +y / -y halves (gearbox session's link_shell.py; reads the links, changes nothing); studio frame as the link files, so no offset. Added 2026-11-30 at the gearbox session's ask, Mike approved"
   }
  ],
  "joints": [
@@ -548,6 +567,7 @@
    "max": 147.3,
    "models": [
     "link A",
+    "link A shell",
     "chain drive J1 compact (on link A) screw",
     "chain drive J1 compact (on link A) motor pulley",
     "chain drive J1 compact (on link A) nut",
@@ -576,6 +596,7 @@
    "max": 4.6,
    "models": [
     "link B",
+    "link B shell",
     "chain drive J2 (link B) screw",
     "chain drive J2 (link B) motor pulley",
     "chain drive J2 (link B) nut",
@@ -602,6 +623,7 @@
    "max": 4.6,
    "models": [
     "link C",
+    "link C shell",
     "J4 herringbone (x -600)",
     "J4 motor NEMA 17 x 23 (x -600)",
     "chain drive J3 (link C) screw",
@@ -739,7 +761,7 @@
    },
    "J1 shoulder": {
     "v": 33.0,
-    "a": 176,
+    "a": 168,
     "ratio": 74.604,
     "eff": 0.82,
     "pullout": 0.4949,
@@ -749,7 +771,7 @@
    },
    "J2 elbow": {
     "v": 64.8,
-    "a": 280,
+    "a": 267,
     "ratio": 39.789,
     "eff": 0.82,
     "pullout": 0.4,
@@ -814,27 +836,27 @@
      {
       "joint": 3,
       "name": "J3",
-      "m": 1.9657,
+      "m": 1.9781,
       "at": [
-       94.5,
-       24.2
+       95.1,
+       24.1
       ],
-      "r": 75.1
+      "r": 75.3
      },
      {
       "joint": 4,
       "name": "J4 wrist",
-      "m": 0.332,
+      "m": 0.3352,
       "at": [
        -5.6,
-       -53.6
+       -53.1
       ],
-      "r": 51.4
+      "r": 51.5
      }
     ],
-    "bodies_why": "2026-11-22 tools/arm_mass.py --write: every solid of the chain-drive arm at its own centre (main's parts + the chaindrive studio's screws, nuts, pulleys and chains; covers and cables ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side with the claw."
+    "bodies_why": "2026-11-22 tools/arm_mass.py --write: every solid of the chain-drive arm at its own centre (main's parts + the chaindrive studio's screws, nuts, pulleys and chains; covers and cables ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side with the claw. 2026-11-29 (Mike: 'make sure it's capable of making that speed'): the chain drives' screws, nuts and chains counted once (main's joints carry them now; they were in twice, 7.1 kg) and J4's NEMA 17 x 23 counted (200 g): 5.70 kg as printed + a king."
    },
-   "why_chain": "2026-11-22 (Mike: 'the correct expected accel and decel we can get out of that at speeds'): the chain-drive arm, tools/arm_mass.py --write then tools/motor_speed.py --write. Every part weighed (5.7 kg beyond the shoulder + a king); J1 74.6:1 (SFU1204 + 32T:60T), J2 / J3 39.8:1 (60T:60T), swivel 27:1; efficiency 0.82 ESTIMATED. 2026-11-23: J4 the herringbone planetary, 5.25:1 at ~0.91 (was the 37:1 cycloid at 0.65), the arm 5.5 kg. Each joint's cruise is the motor rpm that makes a typical move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its torque allows ~460."
+   "why_chain": "2026-11-22 (Mike: 'the correct expected accel and decel we can get out of that at speeds'): the chain-drive arm, tools/arm_mass.py --write then tools/motor_speed.py --write. Every part weighed (5.7 kg beyond the shoulder + a king); J1 74.6:1 (SFU1204 + 32T:60T), J2 / J3 39.8:1 (60T:60T), swivel 27:1; efficiency 0.82 ESTIMATED. 2026-11-23: J4 the herringbone planetary, 5.25:1 at ~0.91 (was the 37:1 cycloid at 0.65), the arm 5.5 kg. Each joint's cruise is the motor rpm that makes a typical move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its torque allows ~460. 2026-11-29 (Mike: 'make sure it's capable of making that speed' / 'fix their animation speeds'): rerun on the corrected weigh-in (arm_mass.py counted the chain drives' moving parts twice and missed J4's motor), 5.70 kg as printed + a king: J1 a 176 -> 168, J2 280 -> 267, cruise speeds unchanged. These assume RATED current (2 A on the 48 / 60 mm motors): at a TMC2209's ~1.4 A the shoulder holds its worst pose only x1.20 and the elbow x1.06 at a crawl."
   },
   "park": {
    "why": "2026-11-09 Mike: tool-changer dock (park_dock.py). Grip points (design) for the moves; 'pose' = the parked joint angles (the IK's own there: J4 level with J1, J2 = J3), which the arm assumes at power-up.",
@@ -3493,6 +3515,53 @@
  "print_color": "#b9bcc2",
  "colors": [
   {
+   "match": "^link [ABC] shell / ",
+   "color": "#dbdee3",
+   "by": "link_shell.py",
+   "why": "the gearbox session's light grey for the covers; first, so the '(printed' rule below doesn't take them"
+  },
+  {
+   "match": "^swivel chain \\(fixed\\) / swivel base",
+   "color": "#b9bcc2",
+   "by": "swivel_chain.py",
+   "why": "Mike 2026-11-21: 'make it the same color as the rest of the body parts' ('motor plate' in its name hit the NEMA|motor rule)"
+  },
+  {
+   "match": "^swivel chain cover / swivel cover",
+   "color": "#b9bcc2",
+   "by": "swivel_chain.py",
+   "why": "2026-11-29: the -y half rendered black ('the motor side' in its name hit the NEMA|motor rule)"
+  },
+  {
+   "match": "^swivel chain [^/]*/ M3 x 4 x 5 inserts",
+   "color": "#c9a03a",
+   "by": "swivel_chain.py",
+   "why": "brass, as the herringbone's inserts"
+  },
+  {
+   "match": "^swivel chain [^/]*/ (M3 x .*screws|#8 x|#4 x)",
+   "color": "#2a2c30",
+   "by": "swivel_chain.py",
+   "why": "black screws, as the herringbone's"
+  },
+  {
+   "match": "^swivel chain \\(fixed\\) / jackshaft eccentric",
+   "color": "#e2e5e9",
+   "by": "swivel_chain.py",
+   "why": "Mike 2026-11-21: the cam tube and its tower lighter (the tower's faces are coloured in the STEP)"
+  },
+  {
+   "match": "^swivel chain yoke / MG996R servo",
+   "color": "#8a8e95",
+   "by": "swivel_chain.py",
+   "why": "the servo grey"
+  },
+  {
+   "match": "^swivel chain yoke / MG996R horn",
+   "color": "#eeeeee",
+   "by": "swivel_chain.py"
+  },
+  {
    "match": "^J4 herringbone.* / motor_17HE08",
    "color": "#2a2c30"
   },
@@ -3511,29 +3580,6 @@
   {
    "match": "^J4 herringbone.* / ",
    "color": "#b9bcc2"
-  },
-  {
-   "match": "^swivel chain \\(fixed\\) / swivel base",
-   "color": "#b9bcc2",
-   "by": "swivel_chain.py",
-   "why": "Mike 2026-11-21: 'make it the same color as the rest of the body parts' ('motor plate' in its name hit the NEMA|motor rule)"
-  },
-  {
-   "match": "^swivel chain \\(fixed\\) / jackshaft eccentric",
-   "color": "#e2e5e9",
-   "by": "swivel_chain.py",
-   "why": "Mike 2026-11-21: the cam tube and its tower lighter (the tower's faces are coloured in the STEP)"
-  },
-  {
-   "match": "^swivel chain yoke / MG996R servo",
-   "color": "#8a8e95",
-   "by": "swivel_chain.py",
-   "why": "the servo grey"
-  },
-  {
-   "match": "^swivel chain yoke / MG996R horn",
-   "color": "#eeeeee",
-   "by": "swivel_chain.py"
   },
   {
    "match": "^claw servo / servo \\(MG996R",

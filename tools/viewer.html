@@ -3910,6 +3910,12 @@ function pct(a, q) { const b = Float32Array.from(a).sort(); return b[Math.min(b.
 function feaPartFor(name) {
   return parts.find(p => (models[p.model] && models[p.model].name === name)) || parts.find(p => p.name === name);
 }
+// the parts a result covers: one part, or (a chain-drive link, 2026-11-29) its printed pieces, all in one model
+function feaPartsFor(res) {
+  if (!res.parts) { const p = feaPartFor(res.part); return p ? [p] : []; }
+  const want = new Set(res.parts);
+  return parts.filter(p => models[p.model] && models[p.model].name === res.model && want.has(p.name));
+}
 async function feaInit() {
   if (STATIC) return;                          // the load test needs the studio's server (a web copy would ask the site for it)
   try {
@@ -3981,18 +3987,20 @@ async function feaLoad(v) {
 function feaDetach() {
   if (FEA.mesh) { if (FEA.mesh.parent) FEA.mesh.parent.remove(FEA.mesh); FEA.mesh.geometry.dispose(); FEA.mesh.material.dispose(); FEA.mesh = null; }
   if (FEA.hot) { if (FEA.hot.parent) FEA.hot.parent.remove(FEA.hot); FEA.hot = null; }
-  if (FEA.part && FEA.part.mesh) FEA.part.mesh.visible = true;
-  FEA.part = null;
+  (FEA.parts || []).forEach(q => { if (q.mesh) q.mesh.visible = true; });
+  (FEA.covers || []).forEach(([q, was]) => { q.group.visible = was; });
+  FEA.part = null; FEA.parts = null; FEA.covers = null;
   $('legend').style.display = 'none';
 }
 function feaAttach() {
   feaDetach();
   const res = FEA.res;
   if (!res || !$('feaShow').checked) return;
-  const p = feaPartFor(res.part);
-  if (!p) { $('feaState').textContent = 'that part is not in the scene'; return; }
+  const ps = feaPartsFor(res), p = ps[0];
+  if (!p || (res.parts && ps.length !== res.parts.length)) { $('feaState').textContent = 'that part is not in the scene'; return; }
   // a result is only painted on the shape it was worked out for (the part's volume then and now)
-  if (!res.volume || !p.vol || Math.abs(p.vol - res.volume) > 0.001 * p.vol) {
+  const vol = ps.reduce((a, q) => a + (q.vol || 0), 0);
+  if (!res.volume || !vol || Math.abs(vol - res.volume) > 0.001 * vol) {
     if (!FEA.running) { $('feaState').textContent = 'the part has changed since this test: Run it again'; $('feaState').className = 'bad'; }
     return;
   }
@@ -4004,9 +4012,13 @@ function feaAttach() {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.7, metalness: 0,
     side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
   FEA.mesh = new THREE.Mesh(g, m); FEA.mesh.renderOrder = 99999;
-  FEA.part = p;
-  p.group.add(FEA.mesh);
-  p.mesh.visible = false;                       // the result takes the part's place; its edges stay (the unbent shape)
+  FEA.part = p; FEA.parts = ps;
+  p.group.add(FEA.mesh);                        // a link's pieces all ride its joint: the first one's group carries it
+  ps.forEach(q => { q.mesh.visible = false; }); // the result takes the parts' place; their edges stay (the unbent shape)
+  // 2026-11-30: the link's snap-on shell ("link A shell", the gearbox session's link_shell.py) would hide the colours -
+  // it steps aside while the result shows, and comes back as it was
+  FEA.covers = res.model ? parts.filter(q => models[q.model] && models[q.model].name === res.model + ' shell')
+                                .map(q => { const was = q.group.visible; q.group.visible = false; return [q, was]; }) : [];
   // the hot spot: a small ring that shows through
   const off = p.offset || [0, 0, 0], h = res.max_stress_at;
   FEA.hot = new THREE.Mesh(new THREE.SphereGeometry(2.2, 20, 14),
@@ -4056,7 +4068,13 @@ function feaReadout() {
   const rows = [
     ['Hottest spot', `<b class="${cls}">${r.max_stress.toFixed(1)} MPa</b> in ${r.hot_where || 'the part'}`],
     ['Safety', `<b class="${cls}">×${sf.toFixed(2)}</b> <span class="muted">(${r.material.strength} MPa ${r.material.name})</span>`],
-    ...(r.has_claw === false ? [
+    ...(r.y_down ? [                            // a chain-drive link (its studio frame: y down, z the joint axes)
+      [`${r.point} drops`, `<b>${f1(r.drop)} mm</b>, sideways ${f1(r.side)} mm`],
+      [`${r.point} tips`, `<b>${r.tip_deg.toFixed(2)}°</b> in the arm's plane`],
+      ['Twist', `<b>${r.twist_deg.toFixed(2)}°</b> about the link`],
+      ['Claw moves', `<b>${f1(r.claw_error)} mm</b> <span class="muted">(down ${f1(r.claw_move[1])}, sideways ${f1(r.claw_move[2])}) from this link's give alone</span>`],
+      ...(r.chain_pull !== undefined ? [['Chain', `<span class="muted">pull ${r.chain_pull.toFixed(0)} N on the thrust wall; a chain's strands ${r.t_top.toFixed(0)} / ${r.t_return.toFixed(0)} N</span>`]] : []),
+    ] : r.has_claw === false ? [
       [`${r.point} moves`, `<b>${f1(Math.hypot(...r.elbow_move))} mm</b>`],
       [`${r.point} tilts`, `<b>${(r.tilt_deg ?? 0).toFixed(3)}°</b>`],
       ['Turns', `<b>${r.twist_deg.toFixed(3)}°</b> about its axis`],
@@ -4509,7 +4527,10 @@ function hudUpdate(now) {
 // the arm picks one up like a CNC tool change - down open over it (the spigot finds the hole), grip, lift - and
 // draws: the pen tip on the paper = the grip point PEN_DROP above it, every frame through the IK (claw vertical).
 // The paper covers the 64 squares (the pieces are put away); ink where the tip touches it.
-const PEN_DROP = 20, PEN_UP = 6, PEN_SAFE = 40, STAND_H = 22, PAPER = 480, INK_W = 0.8, INK_STEP = 0.4;
+// INK_W 2026-11-29 (Mike: "make the pen point a little bit fatter ... so it fills up the areas"): 0.8 -> 1.2. Measured on
+// svg_draw.py's own fill lines (0.6 pitch) against the shapes: 0.8 left 2.6-3.6% of the fill bare (thousands of holes),
+// 1.0 left 1.0-1.2%, 1.2 leaves 0.2-0.3%. On paper that's a ~1.2 mm felt tip; a Bic (~0.4) needs --pitch 0.4 instead.
+const PEN_DROP = 20, PEN_UP = 6, PEN_SAFE = 40, STAND_H = 22, PAPER = 480, INK_W = 1.2, INK_STEP = 0.4;
 let PAPER_Y = 231.5;                         // design y of the paper's top: 0.1 over what it lies on (paperRest())
 // Mike 2026-11-06: "Can we add a couple of different pen colors, maybe three different colors? ... switch tools between
 // headings and underlining and in their different formats": three Bics, each in its own adapter, each in its own stand

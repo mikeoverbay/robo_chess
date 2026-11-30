@@ -519,8 +519,8 @@
     0,
     1
    ],
-   "min": -14,
-   "max": 180,
+   "min": 2.5,
+   "max": 147.3,
    "models": [
     "link A",
     "drive J2 (x -200)",
@@ -529,7 +529,8 @@
    ],
    "home": 135,
    "parent": "J0 swivel",
-   "note": "max 180 (2026-11-05): folded further back, link A meets the claw servo box on the column (9.5 mm clear at 180, touching past ~187)"
+   "note": "max 180 (2026-11-05): folded further back, link A meets the claw servo box on the column (9.5 mm clear at 180, touching past ~187)",
+   "limits_note": "2026-11-20 chain drive travel (gearbox session): J1 64 mm nut = 144.8 deg, mid-travel at 74.9 -> 2.5..147.3 (chess 7.6..142.2); J2/J3 48 mm = 108.6 deg, mid at -51.7 -> -106.0..+2.6 (chess -103.4..0)"
   },
   {
    "name": "J2 elbow",
@@ -545,14 +546,15 @@
    ],
    "parent": "J1 shoulder",
    "min": -104,
-   "max": 96,
+   "max": 4.6,
    "models": [
     "link B",
     "drive J3 (x -400)",
     "J3 Hall (link B)",
     "J2 magnet (link B)"
    ],
-   "home": -90
+   "home": -90,
+   "limits_note": "2026-11-20 chain drive nut travel (gearbox session): 48 mm = 108.6 deg, mid -49.7 -> -104.0..+4.6; chess uses -103.6..0 (viewer IK, every square / tray spot, 0..125 up)"
   },
   {
    "name": "J3",
@@ -568,14 +570,15 @@
    ],
    "parent": "J2 elbow",
    "min": -104,
-   "max": 104,
+   "max": 4.6,
    "models": [
     "link C",
     "drive J4 (x -600)",
     "J4 Hall (link C)",
     "J3 magnet (link C)"
    ],
-   "home": -90
+   "home": -90,
+   "limits_note": "2026-11-20 chain drive nut travel (gearbox session): 48 mm = 108.6 deg, mid -49.7 -> -104.0..+4.6; chess uses -103.6..0 (viewer IK, every square / tray spot, 0..125 up)"
   },
   {
    "name": "J4 wrist",
@@ -684,65 +687,60 @@
    0,
    30.6
   ],
-  "board_y": 232,
+  "board_y": 235.0,
   "grab": [
    "claw"
   ],
   "motion": {
    "why": "2026-11-05 (Mike: move as the motors really can, generous S-shaped speed-up / slow-down so nothing wobbles or skips). Joint output speeds deg/s and accelerations deg/s^2. A NEMA 17 keeps ~0.40 N.m at ~300 rpm (24 V, 2 A) = 48.6 deg/s through the 37:1 drive; loaded joints run well under that. Swivel: 4:1 bevel, limited by the arm's inertia (wobble), not torque. | 2026-11-05 (Mike: push the cruise rpm): tools/motor_speed.py - pull-out torque at 24 V vs the worst gravity load anywhere on the board, x1.5 margin, printed-cycloid input capped at 600 rpm until bench-tested: J2 80 deg/s (493 rpm), J3 / J4 95 (586 rpm), J1 45 (277 rpm: its margin at full reach is only x1.13 at ANY speed and the 60 mm motor's coil figures are estimated), swivel 90 (60 rpm at the motor; its ramps, not the motor, limit it). Accelerations unchanged. Measured on the seed-5 game: cruise alone buys ~0.1 min - the moves are short and J1's acceleration sets the pace.",
    "J0 swivel": {
-    "v": 90,
+    "v": 97.8,
     "a": 110,
-    "ratio": 4.0,
-    "mesh": 18,
-    "eff": 0.9,
-    "pullout": 0.4,
-    "rotor": 8.2e-06,
-    "a_cap": 3600.0,
+    "ratio": 27.0,
+    "eff": 0.93,
+    "pullout": 0.3973,
+    "rotor": 9.1e-06,
+    "a_cap": 533.3,
     "motor": "48 mm (17HS19-2004S1)"
    },
    "J1 shoulder": {
-    "v": 45,
-    "a": 40,
-    "ratio": 37.0,
-    "mesh": 38,
-    "eff": 0.65,
-    "pullout": 0.788,
-    "rotor": 1.64e-05,
-    "a_cap": 389.2,
-    "motor": "TEST: two 48 mm 17HS19 (2004D dual shaft + 2004S1), GT2 20T 1:1 belt"
+    "v": 33.0,
+    "a": 168,
+    "ratio": 74.604,
+    "eff": 0.82,
+    "pullout": 0.4949,
+    "rotor": 1.496e-05,
+    "a_cap": 193.0,
+    "motor": "60 mm (73 N.cm, 2 A)"
    },
    "J2 elbow": {
-    "v": 80,
-    "a": 50,
-    "ratio": 37.0,
-    "mesh": 38,
-    "eff": 0.65,
-    "pullout": 0.3463,
-    "rotor": 8.2e-06,
-    "a_cap": 389.2,
+    "v": 64.8,
+    "a": 267,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.4,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
     "motor": "48 mm (17HS19-2004S1)"
    },
    "J3": {
-    "v": 95,
-    "a": 385,
-    "ratio": 37.0,
-    "mesh": 38,
-    "eff": 0.65,
-    "pullout": 0.276,
-    "rotor": 8.2e-06,
-    "a_cap": 389.2,
+    "v": 84.4,
+    "a": 361,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.2938,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
     "motor": "48 mm (17HS19-2004S1)"
    },
    "J4 wrist": {
-    "v": 95,
-    "a": 385,
-    "ratio": 37.0,
-    "mesh": 38,
-    "eff": 0.65,
+    "v": 285.7,
+    "a": 2742,
+    "ratio": 5.25,
+    "eff": 0.91,
     "pullout": 0.1153,
-    "rotor": 2e-06,
-    "a_cap": 389.2,
+    "rotor": 9.38e-06,
+    "a_cap": 2742.9,
     "motor": "23 mm pancake (15.5 N.cm)"
    },
    "dynamics": {
@@ -755,39 +753,83 @@
      "wrist_drive": 0.5,
      "servo_on_b": 0.0,
      "claw": 0.28,
-     "king": 0.075
+     "king": 0.0455
     },
-    "base_i": 0.01
-   }
+    "base_i": 0.00349,
+    "bodies": [
+     {
+      "joint": 1,
+      "name": "J1 shoulder",
+      "m": 1.7384,
+      "at": [
+       75.5,
+       30.9
+      ],
+      "r": 59.9
+     },
+     {
+      "joint": 2,
+      "name": "J2 elbow",
+      "m": 1.6522,
+      "at": [
+       73.3,
+       29.2
+      ],
+      "r": 61.2
+     },
+     {
+      "joint": 3,
+      "name": "J3",
+      "m": 1.9781,
+      "at": [
+       95.1,
+       24.1
+      ],
+      "r": 75.3
+     },
+     {
+      "joint": 4,
+      "name": "J4 wrist",
+      "m": 0.3352,
+      "at": [
+       -5.6,
+       -53.1
+      ],
+      "r": 51.5
+     }
+    ],
+    "bodies_why": "2026-11-22 tools/arm_mass.py --write: every solid of the chain-drive arm at its own centre (main's parts + the chaindrive studio's screws, nuts, pulleys and chains; covers and cables ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side with the claw. 2026-11-29 (Mike: 'make sure it's capable of making that speed'): the chain drives' screws, nuts and chains counted once (main's joints carry them now; they were in twice, 7.1 kg) and J4's NEMA 17 x 23 counted (200 g): 5.70 kg as printed + a king."
+   },
+   "why_chain": "2026-11-22 (Mike: 'the correct expected accel and decel we can get out of that at speeds'): the chain-drive arm, tools/arm_mass.py --write then tools/motor_speed.py --write. Every part weighed (5.7 kg beyond the shoulder + a king); J1 74.6:1 (SFU1204 + 32T:60T), J2 / J3 39.8:1 (60T:60T), swivel 27:1; efficiency 0.82 ESTIMATED. 2026-11-23: J4 the herringbone planetary, 5.25:1 at ~0.91 (was the 37:1 cycloid at 0.65), the arm 5.5 kg. Each joint's cruise is the motor rpm that makes a typical move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its torque allows ~460. 2026-11-29 (Mike: 'make sure it's capable of making that speed' / 'fix their animation speeds'): rerun on the corrected weigh-in (arm_mass.py counted the chain drives' moving parts twice and missed J4's motor), 5.70 kg as printed + a king: J1 a 176 -> 168, J2 280 -> 267, cruise speeds unchanged. These assume RATED current (2 A on the 48 / 60 mm motors): at a TMC2209's ~1.4 A the shoulder holds its worst pose only x1.20 and the elbow x1.06 at a crawl."
   },
   "park": {
    "why": "2026-11-09 Mike: tool-changer dock (park_dock.py). Grip points (design) for the moves; 'pose' = the parked joint angles (the IK's own there: J4 level with J1, J2 = J3), which the arm assumes at power-up.",
    "pose": {
     "J0 swivel": 130.0,
-    "J1 shoulder": 100.079,
-    "J2 elbow": -100.079,
-    "J3": -100.079,
-    "J4 wrist": 145.079
+    "J1 shoulder": 97.47,
+    "J2 elbow": -97.47,
+    "J3": -97.47,
+    "J4 wrist": 142.47
    },
    "seat": [
-    115.38,
+    126.95,
     211.5,
-    -106.9
+    -120.69
    ],
    "lifted": [
-    115.38,
+    126.95,
     200.5,
-    -106.9
+    -120.69
    ],
    "outside": [
-    168.41,
+    179.98,
     200.5,
-    -170.1
+    -183.89
    ],
    "over": [
-    168.41,
+    179.98,
     30.5,
-    -170.1
+    -183.89
    ],
    "lift": 11.0,
    "j4_above_j1": 0.0,
@@ -796,18 +838,19 @@
      112.0,
      160.0
     ],
-    "below_up": 201.5,
+    "below_up": 204.5,
     "note": "the fork, post and foot: no claw below 'below_up' (mm above the board) with J0 in this range except the park moves themselves"
    },
    "startup": {
     "why": "2026-11-09 Mike: \"check if it's sitting in the dock before we try to home it out\" - the dock's Hall (DRV5032FB in the fork's lug) sees the 6x2 magnet in the claw's ring only when the claw is seated.",
     "power_up": [
      "read the dock Hall (several reads, as homing does: 5 Hz sensor)",
-     "MADE = parked: take 'pose' as the joint angles and run the plain home cycle (J1..J4, then J0) - no special moves (Mike 2026-11-09: 'just running a regular home cycle when the arm tilts back, it's going to clear the dock'). Measured 2026-11-10 (dock_homing_check.py, J1 at 0.1 deg): nothing touches the station; closest 0.24 mm at J1 +0.6 deg as the claw flange rises past the pocket wall, 1.0 mm by +1 deg, 6 mm by +4 deg; the J2, J3, J4, J0 stages and the move to home stay >= 20 mm off",
+     "MADE = parked: take 'pose' as the joint angles and run the plain home cycle (J1..J4, then J0) - no special moves (Mike 2026-11-09: 'just running a regular home cycle when the arm tilts back, it's going to clear the dock'). Measured 2026-11-24 with the station 18 further out (dock_homing_check.py; J1 at 0.1 deg to +6, then 1 deg to its overshoot): nothing touches the station; closest 0.26 mm at J1 +0.5 deg as the claw flange rises past the pocket wall, 1.3 mm by +1 deg, then >= 5.3 mm (the claw hub at +11 deg) and 39 mm by +39; the J2, J3, J4, J0 stages and the move to home stay >= 27 mm off (2026-11-10, at the old place: 0.24 mm at +0.6 deg)",
      "CLEAR = not in the dock: the angles are unknown, so no park moves and no blind homing; motors off, say so on the screen, wait for the player (push it into the dock by hand, or choose home-from-here) - to settle with Mike"
     ],
     "parking": "after over -> outside -> lifted -> seat, the dock Hall must read MADE before the arm is called parked (the parked flag is set) and the motors let go; CLEAR there = a missed seat: stop, report"
-   }
+   },
+   "moved": "2026-11-24: grip point 18 further out (reach 197.5, was 179.5) - the station moved straight out to clear the new chain swivel's base, cover and yoke (park_dock.py RHO)"
   }
  },
  "moves": [
@@ -757616,5 +757659,5 @@
    ]
   ]
  },
- "twin_note": "TEST studio (Mike 2026-11-13: 'Save our other work because this is just a test'). Base = arm_base_tube_twin_test.step (twin_motor.py); ik.motion J1 = two 17HS19 (pull-out 0.40 each, the second through the belt at 0.97). Main's scene and files are untouched."
+ "twin_note": "TEST studio (Mike 2026-11-13: 'Save our other work because this is just a test'). Base = arm_base_tube_twin_test.step (twin_motor.py); ik.motion J1 = two 17HS19 (pull-out 0.40 each, the second through the belt at 0.97). Main's scene and files are untouched. | 2026-11-29 (Mike: 'all the other ... servers to match our new speeds'): motion, homing, joint limits, board_y and park are main's; the twin-motor J1 test figures (37:1 cycloid) went with the cycloid."
 }

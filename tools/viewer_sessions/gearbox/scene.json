@@ -807,35 +807,113 @@
   "motion": {
    "why": "2026-11-05 (Mike: move as the motors really can, generous S-shaped speed-up / slow-down so nothing wobbles or skips). Joint output speeds deg/s and accelerations deg/s^2. A NEMA 17 keeps ~0.40 N.m at ~300 rpm (24 V, 2 A) = 48.6 deg/s through the 37:1 drive; loaded joints run well under that. Swivel: 4:1 bevel, limited by the arm's inertia (wobble), not torque. | 2026-11-05 (Mike: push the cruise rpm): tools/motor_speed.py - pull-out torque at 24 V vs the worst gravity load anywhere on the board, x1.5 margin, printed-cycloid input capped at 600 rpm until bench-tested: J2 80 deg/s (493 rpm), J3 / J4 95 (586 rpm), J1 45 (277 rpm: its margin at full reach is only x1.13 at ANY speed and the 60 mm motor's coil figures are estimated), swivel 90 (60 rpm at the motor; its ramps, not the motor, limit it). Accelerations unchanged. Measured on the seed-5 game: cruise alone buys ~0.1 min - the moves are short and J1's acceleration sets the pace.",
    "J0 swivel": {
-    "v": 90,
-    "a": 40,
-    "ratio": 4,
-    "mesh": 18
+    "v": 97.8,
+    "a": 110,
+    "ratio": 27.0,
+    "eff": 0.93,
+    "pullout": 0.3973,
+    "rotor": 9.1e-06,
+    "a_cap": 533.3,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J1 shoulder": {
-    "v": 45,
-    "a": 40,
-    "ratio": 37,
-    "mesh": 38
+    "v": 33.0,
+    "a": 168,
+    "ratio": 74.604,
+    "eff": 0.82,
+    "pullout": 0.4949,
+    "rotor": 1.496e-05,
+    "a_cap": 193.0,
+    "motor": "60 mm (73 N.cm, 2 A)"
    },
    "J2 elbow": {
-    "v": 80,
-    "a": 50,
-    "ratio": 37,
-    "mesh": 38
+    "v": 64.8,
+    "a": 267,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.4,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J3": {
-    "v": 95,
-    "a": 70,
-    "ratio": 37,
-    "mesh": 38
+    "v": 84.4,
+    "a": 361,
+    "ratio": 39.789,
+    "eff": 0.82,
+    "pullout": 0.2938,
+    "rotor": 2.231e-05,
+    "a_cap": 361.9,
+    "motor": "48 mm (17HS19-2004S1)"
    },
    "J4 wrist": {
-    "v": 95,
-    "a": 90,
-    "ratio": 37,
-    "mesh": 38
-   }
+    "v": 285.7,
+    "a": 2742,
+    "ratio": 5.25,
+    "eff": 0.91,
+    "pullout": 0.1153,
+    "rotor": 9.38e-06,
+    "a_cap": 2742.9,
+    "motor": "23 mm pancake (15.5 N.cm)"
+   },
+   "dynamics": {
+    "why": "2026-11-07 Mike: 'speed up the acceleration ... takes forever to get up to speed'. tools/motor_speed.py --write. The viewer's planner times each move with the arm's own dynamics along its path: every joint's torque = sum of m (a - g) . dp/dq over the masses below (+ rotor J R^2 eff q''), kept under pullout x ratio x eff / margin at every sample of the move; a joint's acceleration is never held below its scalar a (today's) nor above a_cap (motor rev/s^2 cap). Masses kg: links as two points (their own m L^2/12), drives at the joints, claw half way down the tool, a king at the grip.",
+    "margin": 1.5,
+    "g": 9.81,
+    "masses": {
+     "link": 0.15,
+     "drive": 0.71,
+     "wrist_drive": 0.5,
+     "servo_on_b": 0.0,
+     "claw": 0.28,
+     "king": 0.0455
+    },
+    "base_i": 0.00349,
+    "bodies": [
+     {
+      "joint": 1,
+      "name": "J1 shoulder",
+      "m": 1.7384,
+      "at": [
+       75.5,
+       30.9
+      ],
+      "r": 59.9
+     },
+     {
+      "joint": 2,
+      "name": "J2 elbow",
+      "m": 1.6522,
+      "at": [
+       73.3,
+       29.2
+      ],
+      "r": 61.2
+     },
+     {
+      "joint": 3,
+      "name": "J3",
+      "m": 1.9781,
+      "at": [
+       95.1,
+       24.1
+      ],
+      "r": 75.3
+     },
+     {
+      "joint": 4,
+      "name": "J4 wrist",
+      "m": 0.3352,
+      "at": [
+       -5.6,
+       -53.1
+      ],
+      "r": 51.5
+     }
+    ],
+    "bodies_why": "2026-11-22 tools/arm_mass.py --write: every solid of the chain-drive arm at its own centre (main's parts + the chaindrive studio's screws, nuts, pulleys and chains; covers and cables ESTIMATED), one body per moving group in its link's frame. Replaces masses.link / drive / wrist_drive / claw where present; masses.king stays. 2026-11-23: J4 is the herringbone planetary (459 g as printed, was the cycloid's 597): housing with link C, carrier side with the claw. 2026-11-29 (Mike: 'make sure it's capable of making that speed'): the chain drives' screws, nuts and chains counted once (main's joints carry them now; they were in twice, 7.1 kg) and J4's NEMA 17 x 23 counted (200 g): 5.70 kg as printed + a king."
+   },
+   "why_chain": "2026-11-22 (Mike: 'the correct expected accel and decel we can get out of that at speeds'): the chain-drive arm, tools/arm_mass.py --write then tools/motor_speed.py --write. Every part weighed (5.7 kg beyond the shoulder + a king); J1 74.6:1 (SFU1204 + 32T:60T), J2 / J3 39.8:1 (60T:60T), swivel 27:1; efficiency 0.82 ESTIMATED. 2026-11-23: J4 the herringbone planetary, 5.25:1 at ~0.91 (was the 37:1 cycloid at 0.65), the arm 5.5 kg. Each joint's cruise is the motor rpm that makes a typical move quickest while the WORST chess pose keeps x1.5 over gravity + inertia + what the motor spins; a = that pose's limit (= deceleration), capped at 40 rev/s^2 at the motor. Elbow at x1.3 (x1.5 now holds with the lighter wrist but leaves only 68 deg/s^2: Mike's call); swivel held at 110 deg/s^2 (wobble) though its torque allows ~460. 2026-11-29 (Mike: 'make sure it's capable of making that speed' / 'fix their animation speeds'): rerun on the corrected weigh-in (arm_mass.py counted the chain drives' moving parts twice and missed J4's motor), 5.70 kg as printed + a king: J1 a 176 -> 168, J2 280 -> 267, cruise speeds unchanged. These assume RATED current (2 A on the 48 / 60 mm motors): at a TMC2209's ~1.4 A the shoulder holds its worst pose only x1.20 and the elbow x1.06 at a crawl."
   }
  },
  "moves": [
@@ -3428,6 +3506,24 @@
    "color": "#b9bcc2",
    "by": "swivel_chain.py",
    "why": "Mike 2026-11-21: 'make it the same color as the rest of the body parts' ('motor plate' in its name hit the NEMA|motor rule)"
+  },
+  {
+   "match": "^swivel chain cover / swivel cover",
+   "color": "#b9bcc2",
+   "by": "swivel_chain.py",
+   "why": "2026-11-29: the -y half rendered black ('the motor side' in its name hit the NEMA|motor rule)"
+  },
+  {
+   "match": "^swivel chain [^/]*/ M3 x 4 x 5 inserts",
+   "color": "#c9a03a",
+   "by": "swivel_chain.py",
+   "why": "brass, as the herringbone's inserts"
+  },
+  {
+   "match": "^swivel chain [^/]*/ (M3 x .*screws|#8 x|#4 x)",
+   "color": "#2a2c30",
+   "by": "swivel_chain.py",
+   "why": "black screws, as the herringbone's"
   },
   {
    "match": "^swivel chain \\(fixed\\) / jackshaft eccentric",
@@ -9897,7 +9993,7 @@
   "reach_ok": true
  },
  "homing": {
-  "why": "2026-11-05 Mike: the Home button runs a CNC-style homing cycle. tools/hall_homing.py: each switch's Hall point and magnet carry a sphere, radius trip/2 - touching = the Hall is made (trip = the distance at which a DRV5032FB, ~4.8 mT, switches over a 6 x 2 magnet). Joints without a switch yet go straight to their home angle first; then each switch: seek (dir) at seek deg/s until it reads made, back off at back until it reads clear + pull_off deg, creep back on at creep: where it reads made is home. The Hall reads the field sample_hz times a second, so it reports up to 1/sample_hz late. Then the arm goes to its home pose. Switches home in list order: shoulder, elbow, J3, wrist, then the turntable.",
+  "why": "2026-11-05 Mike: the Home button runs a CNC-style homing cycle. tools/hall_homing.py: each switch's Hall point and magnet carry a sphere, radius trip/2 - touching = the Hall is made (trip = the distance at which a DRV5032FB, ~4.8 mT, switches over a 6 x 2 magnet). Joints without a switch yet go straight to their home angle first; then each switch: seek (dir) at seek deg/s until it reads made, back off at back (back_slow from just before first contact) until it reads clear + pull_off deg, in again at back_slow and creep back on at creep: where it reads made is home. The Hall reads the field sample_hz times a second, so it reports up to 1/sample_hz late. Then the arm goes to its home pose. Switches home in list order: shoulder, elbow, J3, wrist, then the turntable.",
   "sample_hz": 5.0,
   "park_first": [],
   "switches": [
@@ -9928,12 +10024,13 @@
     "trips_at_deg": 124.989,
     "seek": 45,
     "back": 11.25,
+    "back_slow": 3.82,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 224.0
    },
    {
     "joint": "J2 elbow",
@@ -9962,12 +10059,13 @@
     "trips_at_deg": -79.989,
     "seek": 36.92,
     "back": 9.23,
+    "back_slow": 3.46,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 230.0
    },
    {
     "joint": "J3",
@@ -9994,14 +10092,15 @@
     "dir": -1,
     "centre_deg": -90,
     "trips_at_deg": -79.989,
-    "seek": 42.01,
-    "back": 10.5,
+    "seek": 71.69,
+    "back": 17.92,
+    "back_slow": 4.82,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 238.0
    },
    {
     "joint": "J4 wrist",
@@ -10030,12 +10129,13 @@
     "trips_at_deg": 80.019,
     "seek": 79.85,
     "back": 19.96,
+    "back_slow": 5.09,
     "creep": 0.3247,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 39.7,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 192.0
    },
    {
     "joint": "J0 swivel",
@@ -10064,12 +10164,13 @@
     "trips_at_deg": 89.956,
     "seek": 43.72,
     "back": 10.93,
+    "back_slow": 3.06,
     "creep": 0.2138,
     "hard_stop": 4.0,
     "tol_mm": 0.05,
     "r_hall": 60.3,
     "pull_off": 0.5,
-    "max_travel": 200.0
+    "max_travel": 370.0
    }
   ]
  },

@@ -1,0 +1,74 @@
+base yoke round J1 in the shell's layers: round top r 42.0, column half width 43.1
+J4's turning parts below |y| 43.2: a full disc r 46.0, the claw sweeps -120.0..124.9 deg (C's frame, from J4), reaching r 218
+link A shell +y: 52.4 cm3 (65 g PLA), u 25.1..239.1  v -39.1..55.2  |y| 0.2..47.5  (4 s)
+link A shell -y: 52.4 cm3 (65 g PLA), u 25.1..239.1  v -39.1..55.2  |y| 0.2..47.5  (5 s)
+link B shell +y: 55.5 cm3 (69 g PLA), u 7.8..239.1  v -39.1..55.2  |y| 0.2..47.5  (6 s)
+link B shell -y: 55.5 cm3 (69 g PLA), u 7.8..239.1  v -39.1..55.2  |y| 0.2..47.5  (6 s)
+link C shell +y: 47.7 cm3 (59 g PLA), u 7.8..238.1  v -38.1..55.2  |y| 0.2..47.5  (7 s)
+link C shell -y: 53.5 cm3 (66 g PLA), u 7.8..238.1  v -38.1..55.2  |y| 0.2..47.5  (8 s)
+  print link_A_shell_py: panel down, turned 35.0 deg on the bed: 181.8 x 182.0 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+  print link_A_shell_my: panel down, turned 55.0 deg on the bed: 182.0 x 181.8 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+  print link_B_shell_py: panel down, turned 34.0 deg on the bed: 189.5 x 189.7 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+  print link_B_shell_my: panel down, turned 56.0 deg on the bed: 189.7 x 189.5 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+  print link_C_shell_py: panel down, turned 34.0 deg on the bed: 188.5 x 188.7 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+  print link_C_shell_my: panel down, turned 56.0 deg on the bed: 188.7 x 188.5 x 47.3 (inside the 200 x 200 safe zone; mesh closed True)
+
+checks
+  link A +y half vs its own link: 6 parts within 1.0 mm
+       0.03  : elbow cheek +y (printed; bolts to the link's wall, its boss carries the next link's 25T)
+       0.24  chain_drive_J1c_link_A: link A wall +y (printed)
+       0.50  nk_A: 5 mm lock collar (link A far idler +y; set screw; in its pocket in the cheek, flush)
+       0.50  chain_drive_J1c_link_A: far idler shaft 5 mm (link A +y, free-end wall to link wall)
+       0.52  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+       0.77  led leg cut to 10.7: tapped M5 on the chain line; flat leg on the carrier's recessed side)
+  link A -y half vs its own link: 6 parts within 1.0 mm
+       0.02  : elbow cheek -y (printed; bolts to the link's wall, its boss carries the next link's 25T)
+       0.26  chain_drive_J1c_link_A: link A wall -y (printed)
+       0.50  nk_A: 5 mm lock collar (link A far idler -y; set screw; in its pocket in the cheek, flush)
+       0.50  chain_drive_J1c_link_A: far idler shaft 5 mm (link A -y, free-end wall to link wall)
+       0.52  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+       0.77  led leg cut to 10.7: tapped M5 on the chain line; flat leg on the carrier's recessed side)
+  link B +y half vs its own link: 5 parts within 1.0 mm
+       0.04  k_B: J3 cheek +y (printed; bolts to the link's wall, its boss carries the next link's 25T)
+       0.23  chain_drive_J2_link_B: link B wall +y (printed)
+       0.50  lock collar (link B far idler pin, +y; set screw; in its pocket, flush with the boss face)
+       0.50   steel rod 90 long: collar, boss, wall, idlers, free-end wall, idlers, wall, boss, collar)
+       0.53  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+  link B -y half vs its own link: 5 parts within 1.0 mm
+       0.03  k_B: J3 cheek -y (printed; bolts to the link's wall, its boss carries the next link's 25T)
+       0.22  chain_drive_J2_link_B: link B wall -y (printed)
+       0.50  lock collar (link B far idler pin, -y; set screw; in its pocket, flush with the boss face)
+       0.50   steel rod 90 long: collar, boss, wall, idlers, free-end wall, idlers, wall, boss, collar)
+       0.53  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+  link C +y half vs its own link: 4 parts within 1.0 mm
+       0.24  chain_drive_J3_link_C: link C wall +y (printed)
+       0.50  lock collar (link C far idler pin, +y; set screw; in its pocket, flush with the boss face)
+       0.50   steel rod 90 long: collar, boss, wall, idlers, free-end wall, idlers, wall, boss, collar)
+       0.53  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+  link C -y half vs its own link: 4 parts within 1.0 mm
+       0.09  chain_drive_J3_link_C: link C wall -y (printed)
+       0.50  lock collar (link C far idler pin, -y; set screw; in its pocket, flush with the boss face)
+       0.50   steel rod 90 long: collar, boss, wall, idlers, free-end wall, idlers, wall, boss, collar)
+       0.53  (printed on its side, one piece): floor, top plate, motor mount and gussets, free-end wall
+  J1 2.5..147.3: closest 2.50 mm at 83.5 deg: A shell to oke fork (printed): plate and cheeks; the J1 bosses key into them (swivel chain)
+  J2 -104.0..4.6: closest 1.00 mm at -91.0 deg: A shell to e_J2_link_B: M3 x 4 x 14 shoulder screw, black zinc (link B -y, cover deep x 30)
+  J3 -104.0..4.6: closest 1.00 mm at -91.0 deg: B shell to e_J3_link_C: M3 x 4 x 14 shoulder screw, black zinc (link C +y, cover deep x 30)
+  J4 9.0..171.0: closest 2.00 mm at 76.0 deg: C shell to claw_on_wrist_spread: claw adapter
+
+fitting (each half, by hand, no tools)
+  1 line the half up: its knuckle (A, B) over the next joint's cheek, the peg at the cheek's centre hole; C: the square
+    hole over the J4 motor (+y half) / the ring at the wall's big hole by the wrist (-y half)
+  2 press the window end in: the 3 hooks click over the top edge of the chain-adjust window, the 2 tabs sit on its
+    bottom edge; then press the knuckle until the peg is home (A, B)
+  3 the other half the same way; the top and bottom meet on the centre line (0.4 gap)
+  off: pull the half straight out at the window end (the hooks' 45 deg catch faces let go), then the knuckle
+hooks: 1.6 thick x 8 wide, 12.6 long from the panel, 0.8 catch: 1.2 % bending strain going on (PLA is fine to ~2.5 %)
+peg: D15.9 split in 4, a D16.4 bump: grips the cheek's D16 bore (his printed bores come out small: sand the bump if tight)
+
+print (each half its own plate)
+  - panel DOWN (its outer face on the bed), turned ~35 deg on the bed (the 3MFs are already turned): it is ~232 long
+  - PLA, 0.2 layers, 3-4 walls (2 mm = 5 lines: the panel prints solid), no supports
+  - the R8 edges where the panel meets the bed overhang past 45 deg for their first ~2 mm: turn on Cura's
+    "Make Overhang Printable" (Experimental) or accept a slightly soft bottom edge
+  - the motors stay outside the shells (they run hot; fans go on them later)
+
